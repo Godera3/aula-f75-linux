@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aula-f75-linux"
+version = "1.0.0"
+description = "Linux driver and control tools for the AULA F75 mechanical keyboard (wired USB 258a:010c, wireless dongle 3554:fa09)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Gabriel"}]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "pyusb>=1.2.0",
+]
+
+[project.optional-dependencies]
+gui = ["PyQt6>=6.5.0"]
+
+[project.scripts]
+aula-f75 = "aula_f75.cli_main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aula_f75*"]
+
+[tool.setuptools.package-data]
+aula_f75 = ["fragments/*.bin"]
