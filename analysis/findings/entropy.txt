@@ -1,0 +1,5 @@
+mak.skn                        size=520        entropy=7.633  HIGH (compressed/encrypted)
+OemDrv.exe                     size=2737088    entropy=6.510  MEDIUM
+KB.ini                         size=12246      entropy=3.275  LOW (likely plaintext)
+InitSetup.dll                  size=69000      entropy=6.625  MEDIUM
+uninstall.dll                  size=121792     entropy=2.882  LOW (likely plaintext)

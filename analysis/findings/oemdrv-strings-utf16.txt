@@ -1,0 +1,2471 @@
+Ijjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjj
+jjjjjj
+jjjjjj
+jjjjjj
+jjjjjj
+jjjj
+jjjj
+jjjjj
+jjjjj
+jjjjj
+jjjj
+^jjjj
+jjjj
+^jjjj
+jjjj
+^jjjj
+jjjj
+^jjjj
+jjjj
+jjjj
+jjjj
+jjjj
+jjjjj
+jjjjj
+^!^2^J^`^v^
+AfxWnd90su
+AfxControlBar90su
+AfxMDIFrame90su
+AfxFrameOrView90su
+AfxOleControl90su
+AfxOldWndProc423
+USER32
+YaccParent
+accChildCount
+accChild
+accName
+accValue
+accDescription
+accRole
+accState
+accHelp
+accHelpTopic
+accKeyboardShortcut
+accFocus
+accSelection
+accDefaultAction
+accSelect
+accLocation
+accNavigate
+accHitTest
+accDoDefaultAction
+#32768
+f:\dd\vctools\vc7libs\ship\atlmfc\include\afxwin2.inl
+Afx:%p:%x:%p:%p:%p
+Afx:%p:%x
+commctrl_DragListMsg
+UEdit
+commdlg_SetRGBColor
+commdlg_help
+commdlg_ColorOK
+commdlg_FileNameOK
+commdlg_ShareViolation
+commdlg_LBSelChangedNotify
+STATIC
+LBUTTON
+LLISTBOX
+UCOMBOBOX
+LEDIT
+NSCROLLBAR
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\filecore.cpp
+eShell32.dll
+l + 
+ToolbarWindow32
+SysListView32
+LSysTreeView32
+Nmsctls_updown32
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\winctrl2.cpp
+pSettings
+PreviewPages
+KERNEL32
+Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+NoRun
+NoDrives
+RestrictRun
+NoNetConnectDisconnect
+NoRecentDocsHistory
+NoClose
+Software\Microsoft\Windows\CurrentVersion\Policies\Network
+NoEntireNetwork
+Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+NoPlacesBar
+NoBackButton
+NoFileMru
+ntdll.dll
+kernel32.dll
+%s%s.dll
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\appcore.cpp
+KWorkspace
+\ControlBars
+WindowPlacement
+MainWindowRect
+Flags
+ShowCmd
+\SizingBars
+ControlBarVersion
+Major
+Minor
+KSoftware\Classes\
+Software\
+Lcomctl32.dll
+Lcomdlg32.dll
+Lshell32.dll
+Ltooltips_class32
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\filetxt.cpp
+mfcm90u.dll
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\auxdata.cpp
+Lcombobox
+JSystem
+.INI
+.HLP
+.CHM
+user32.dll
+dwmapi.dll
+USER32.DLL
+UxTheme.dll
+%s:%x:%x:%x:%x
+GDIPlus.dll
+Tahoma
+Segoe UI
+MS Sans Serif
+Arial
+Marlett
+AFX_WM_ON_AFTER_SHELL_COMMAND
+ZAFX_WM_UPDATETOOLTIPS
+LMouseManager
+ContextMenuManager
+Accelerators
+%sKeyboard-%d
+KeyboardManager
+UserToolsManager
+Tools
+W%c%d%c%s
+SOFTWARE\
+Visible
+%s-Bar%d
+%s-Summary
+XPos
+YPos
+MRUWidth
+Docking
+MRUDockID
+MRUDockLeftPos
+MRUDockRightPos
+MRUDockTopPos
+MRUDockBottomPos
+MRUFloatStyle
+MRUFloatXPos
+MRUFloatYPos
+BarID
+Horz
+Floating
+Bars
+ScreenCX
+ScreenCY
+Bar#%d
+MState
+%s-%d
+ControlBars-TearOff
+AFX_WM_POSTSETPREVIEWFRAME
+MOriginalItems
+OrigResetItems
+MAfx:ToolBar
+Buttons
+%sMFCToolBar-%d%x
+%sMFCToolBar-%d
+CommandsUsage
+ShowAllMenusAfterDelay
+MenuShadows
+RecentlyUsedMenus
+MenuAnimation
+LargeIcons
+ShortcutKeys
+Tooltips
+%sMFCToolBarParameters
+MFCToolBars
+TOOLBAR_POPUPMENU
+TOOLBAR_CUSTOMIZE
+TOOLBAR_CREATE
+TOOLBAR_DELETE
+TOOLBAR_CUSTOMIZEHELP
+TOOLBAR_RESETTOOLBAR
+TOOLBAR_RESETMENU
+TOOLBAR_SHOWREGULARMENU
+TOOLBAR_RESETCONTEXTMENU
+TOOLBAR_RESETKEYBAORD
+TOOLBAR_RESETRPROMPT
+MDockingPaneAndPaneDividers
+%sDockingManager-%d
+DockingManagers
+Rebar-%ld
+NToolbarButton%p
+Press
+NMenuUserImages
+CommandsWithoutImages
+%sCommandManager
+ToolBars
+WAdvapi32.dll
+JPNG
+%2\CLSID
+%2\Insertable
+%2\protocol\StdFileEditing\verb\0
+&Edit
+%2\protocol\StdFileEditing\server
+CLSID\%1
+CLSID\%1\ProgID
+CLSID\%1\InprocHandler32
+ole32.dll
+CLSID\%1\LocalServer32
+CLSID\%1\Verb\0
+&Edit,0,2
+CLSID\%1\Verb\1
+&Open,0,2
+CLSID\%1\Insertable
+CLSID\%1\AuxUserType\2
+CLSID\%1\AuxUserType\3
+CLSID\%1\DefaultIcon
+%3,%7
+CLSID\%1\MiscStatus
+CLSID\%1\InProcServer32
+CLSID\%1\DocObject
+%2\DocObject
+CLSID\%1\Printable
+CLSID\%1\DefaultExtension
+%9, %8
+Uf:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\winfrm.cpp
+ReBarWindow32
+OTRACKBAR
+SPIN
+TASKBAR
+TASKBAND
+STARTPANEL
+TREEVIEW
+EXPLORERBAR
+HEADER
+PROGRESS
+REBAR
+STATUS
+TOOLBAR
+WINDOW
+royale
+metallic
+homestead
+normalcolor
+Aero
+Luna
+AFX_WM_CHANGEVISUALMANAGER
+PinState
+MRUWidth
+IsFloating
+RecentRowIndex
+RecentFrameAlignment
+RectRecentDocked
+RectRecentFloat
+%sPane-%d%x
+%sPane-%d
+Afx:ControlBar
+Panes
+PBLUE_
+BLACK_
+AQUA_
+SILVER_
+IDX_OFFICE2007_STYLE
+STYLE_XML
+GradientFillDark
+GradientFillLight
+POPUP
+IDB_OFFICE2007_OUTLOOK_BAR_BACK
+TextPressed
+IDB_OFFICE2007_OUTLOOK_BTN_PAGE
+PAGEBUTTON
+OUTLOOK
+StatusbarActive
+StatusbarInactive
+Active
+Inactive
+HYPERLINK
+IDB_OFFICE2007_RIBBON_KEYTIP_BACK
+KEYTIP
+IDB_OFFICE2007_RIBBON_BORDER_FLOATY
+FLOATY
+IDB_OFFICE2007_RIBBON_BORDER_QAT
+BORDERS
+IDB_OFFICE2007_RIBBON_PROGRESS_INFINITY
+INFINITY
+IDB_OFFICE2007_RIBBON_PROGRESS_NORMAL_EXT
+NORMAL_EXT
+IDB_OFFICE2007_RIBBON_PROGRESS_NORMAL
+IDB_OFFICE2007_RIBBON_PROGRESS_BACK
+IDB_OFFICE2007_RIBBON_SLIDER_BTN_MINUS
+MINUS
+IDB_OFFICE2007_RIBBON_SLIDER_BTN_PLUS
+PLUS
+IDB_OFFICE2007_RIBBON_SLIDER_THUMB
+THUMB
+SLIDER
+IDB_OFFICE2007_RIBBON_BTN_STATUS_PANE
+PANE_BUTTON
+IDB_OFFICE2007_RIBBON_CAPTION_QA_GLASS
+QA_GLASS
+IDB_OFFICE2007_RIBBON_CAPTION_QA
+IDB_OFFICE2007_RIBBON_BTN_PANEL_MAIN
+IDB_OFFICE2007_RIBBON_PANEL_MAIN_BORDER
+IDB_OFFICE2007_RIBBON_PANEL_MAIN
+MAIN
+IDB_OFFICE2007_RIBBON_BTN_MAIN
+MAIN_BUTTON
+IDB_OFFICE2007_RIBBON_CONTEXT_SEPARATOR
+IDB_OFFICE2007_RIBBON_CONTEXT_PANEL_BACK_B
+IDB_OFFICE2007_RIBBON_CONTEXT_PANEL_BACK_T
+CATEGORY_BACK
+CATEGORY_CAPTION
+CATEGORY_TAB
+BTN_DEFAULT
+IDB_OFFICE2007_RIBBON_CONTEXT_V_
+IDB_OFFICE2007_RIBBON_CONTEXT_I_
+IDB_OFFICE2007_RIBBON_CONTEXT_B_
+IDB_OFFICE2007_RIBBON_CONTEXT_G_
+IDB_OFFICE2007_RIBBON_CONTEXT_Y_
+IDB_OFFICE2007_RIBBON_CONTEXT_O_
+IDB_OFFICE2007_RIBBON_CONTEXT_R_
+CONTEXT
+Pressed
+Disabled
+Normal
+IDB_OFFICE2007_RIBBON_BTN_PALETTE_B
+BUTTON_PNL_B
+IDB_OFFICE2007_RIBBON_BTN_PALETTE_M
+BUTTON_PNL_M
+IDB_OFFICE2007_RIBBON_BTN_PALETTE_T
+BUTTON_PNL_T
+IDB_OFFICE2007_RIBBON_BTN_CHECK
+BUTTON_CHECK
+IDB_OFFICE2007_RIBBON_BTN_MENU_V_M
+BUTTON_MENU_V_M
+IDB_OFFICE2007_RIBBON_BTN_MENU_V_C
+BUTTON_MENU_V_C
+IDB_OFFICE2007_RIBBON_BTN_MENU_H_M
+BUTTON_MENU_H_M
+IDB_OFFICE2007_RIBBON_BTN_MENU_H_C
+BUTTON_MENU_H_C
+IDB_OFFICE2007_RIBBON_BTN_DEFAULT_QAT_ICON
+BUTTON_DEFAULT_QAT_ICON
+IDB_OFFICE2007_RIBBON_BTN_DEFAULT_QAT
+BUTTON_DEFAULT_QAT
+IDB_OFFICE2007_RIBBON_BTN_DEFAULT_IMAGE
+BUTTON_DEFAULT_IMAGE
+IDB_OFFICE2007_RIBBON_BTN_DEFAULT_ICON
+BUTTON_DEFAULT_ICON
+IDB_OFFICE2007_RIBBON_BTN_DEFAULT
+IDB_OFFICE2007_RIBBON_BTN_NORMAL_B
+BUTTON_NORMAL_B
+IDB_OFFICE2007_RIBBON_BTN_NORMAL_S
+BUTTON_NORMAL_S
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_L_M
+BUTTON_GROUPMENU_L_M
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_L_C
+BUTTON_GROUPMENU_L_C
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_M_M
+BUTTON_GROUPMENU_M_M
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_M_C
+BUTTON_GROUPMENU_M_C
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_F_M
+BUTTON_GROUPMENU_F_M
+IDB_OFFICE2007_RIBBON_BTN_GROUPMENU_F_C
+BUTTON_GROUPMENU_F_C
+IDB_OFFICE2007_RIBBON_BTN_GROUP_S
+BUTTON_GROUP_S
+IDB_OFFICE2007_RIBBON_BTN_GROUP_L
+BUTTON_GROUP_L
+IDB_OFFICE2007_RIBBON_BTN_GROUP_M
+BUTTON_GROUP_M
+IDB_OFFICE2007_RIBBON_BTN_GROUP_F
+BUTTON_GROUP_F
+IDB_OFFICE2007_RIBBON_PANEL_QAT
+IDB_OFFICE2007_RIBBON_PANEL_SEPARATOR
+SEPARATOR
+IDB_OFFICE2007_RIBBON_BTN_LAUNCH_ICON
+LAUNCH_ICON
+IDB_OFFICE2007_RIBBON_BTN_LAUNCH
+LAUNCH_BTN
+IDB_OFFICE2007_RIBBON_PANEL_BACK_B
+BOTTOM
+IDB_OFFICE2007_RIBBON_PANEL_BACK_T
+BUTTON_DEFAULT
+PANEL
+IDB_OFFICE2007_RIBBON_BTN_PAGE_R
+BUTTON_PAGE_R
+IDB_OFFICE2007_RIBBON_BTN_PAGE_L
+BUTTON_PAGE_L
+IDB_OFFICE2007_RIBBON_CATEGORY_TAB_SEP
+TAB_SEPARATOR
+IDB_OFFICE2007_RIBBON_CATEGORY_TAB
+IDB_OFFICE2007_RIBBON_CATEGORY_BACK
+CATEGORY
+RIBBON
+PressedBorder
+PressedFinish
+PressedStart
+HighlightedBorder
+HighlightedFinish
+HighlightedStart
+NormalBorder
+NormalFinish
+NormalStart
+BorderOuterActive
+BorderOuterNormal
+BorderInnerActive
+BorderInnerNormal
+IDB_OFFICE2007_TAB_FLAT
+FLAT
+IDB_OFFICE2007_TAB_3D
+TextColorInactive
+TextColorActive
+TABS
+IDB_OFFICE2007_TASKPANE_SCROLL_BTN
+SCROLL_BUTTON
+SPECIAL
+AREA
+LightHighlighted
+DarkHighlighted
+LightNormal
+DarkNormal
+GROUP
+TASK
+BtnBorderPressed
+BtnBorderDisabled
+BtnBorderHighlighted
+GradientFinishPressed
+GradientStartPressed
+GradientFinishDisabled
+GradientStartDisabled
+GradientFinishHighlighted
+GradientStartHighlighted
+IDB_OFFICE2007_COMBOBOX_BTN
+IMAGE
+BtnBorderNormal
+GradientFinishNormal
+GradientStartNormal
+BorderPressed
+COMBO
+Selection
+BorderDisabled
+BorderHighlighted
+BorderNormal
+CAPTIONBAR
+TextExtendedDisabled
+IDB_OFFICE2007_STATUSBAR_SIZEBOX
+SIZEBOX
+IDB_OFFICE2007_STATUSBAR_PANEBORDER
+PANEBORDER
+IDB_OFFICE2007_STATUSBAR_BACK_EXT
+BACK_EXT
+IDB_OFFICE2007_STATUSBAR_BACK
+STATUSBAR
+IDB_OFFICE2007_POPUPMENU_RESIZEBAR_ICON_V
+ICON_V
+IDB_OFFICE2007_POPUPMENU_RESIZEBAR_ICON_HVT
+ICON_HVT
+IDB_OFFICE2007_POPUPMENU_RESIZEBAR_ICON_HV
+ICON_HV
+IDB_OFFICE2007_POPUPMENU_RESIZEBAR
+BACK
+RESIZEBAR
+IDB_OFFICE2007_POPUPMENU_BORDER
+POPUPBAR
+IDB_OFFICE2007_MENUBAR_BTN
+MENUBAR
+BottomLineColor
+IDB_OFFICE2007_TOOLBAR_BORDER
+IDB_OFFICE2007_TOOLBAR_BTN
+IDB_OFFICE2007_TEAR
+TEAR
+IDB_OFFICE2007_GRIPPER
+GRIPPER
+CustomizeButtonGradientDark
+CustomizeButtonGradientLight
+GradientVertDark
+GradientVertLight
+GradientDark
+GradientLight
+Bkgnd
+DEFAULT
+BARS
+ImagesColor
+DkGray
+White
+LtGray
+Gray
+Black2
+Black
+COLORS
+TextDisabled
+TextHighlighted
+TextNormal
+IDB_OFFICE2007_MENU_BTN_SCROLL_B
+ScrollBtn_B
+IDB_OFFICE2007_MENU_BTN_SCROLL_T
+ScrollBtn_T
+IDB_OFFICE2007_MENU_BTN_VERT_SEPARATOR
+ButtonBorder
+IDB_OFFICE2007_MENU_BTN_DISABLED
+HighlightedDisabled
+IDB_OFFICE2007_MENU_BTN
+Highlighted
+IDB_OFFICE2007_MENU_ITEM_SHOWALL
+ItemShowAll
+IDB_OFFICE2007_MENU_ITEM_MARKER_R
+ItemRadio
+IDB_OFFICE2007_MENU_ITEM_MARKER_C
+ItemCheck
+IDB_OFFICE2007_MENU_ITEM_BACK
+ItemBack
+BorderSize
+ItemBorder
+GroupText
+GroupBackground
+Separator2
+Separator1
+Border
+Rarely
+MENU
+MainClientArea
+IDB_OFFICE2007_MDICHILDBORDER
+BORDER_MDICHILD
+IDB_OFFICE2007_MAINBORDER
+IDB_OFFICE2007_SYS_BTN_BACK
+IDB_OFFICE2007_SYS_BTN_MINIMIZE
+IDB_OFFICE2007_SYS_BTN_MAXIMIZE
+IDB_OFFICE2007_SYS_BTN_RESTORE
+IDB_OFFICE2007_SYS_BTN_CLOSE
+IconSize
+ConstSize
+SMALL
+NORMAL
+BUTTONS
+IDB_OFFICE2007_MAINBORDER_CAPTION
+BORDER
+TextCenter
+InactiveTitleText
+ActiveTitleText
+InactiveText
+ActiveText
+InactiveFinish
+InactiveStart
+ActiveFinish
+ActiveStart
+FONT
+CAPTION
+MAINWND
+TOOLTIP
+MenuShadowColor
+HighlightText
+Highlight
+PressedButtonBorder
+HighlightCheckedGradientLight
+HighlightCheckedGradientDark
+HighlightDnGradientLight
+HighlightDnGradientDark
+HighlightGradientLight
+HighlightGradientDark
+FloatToolBarBorder
+BarLight
+BarDkShadow
+BarShadow
+InactiveCaptionText
+InactiveCaption
+CaptionText
+ActiveCaption
+BarFace
+BarText
+GLOBALS
+ID_PREFIX
+TYPE
+NUMBER
+VERSION
+STYLE
+QAFX
+QAfx:MiniFrame
+DUMMY
+MSG_CHECKEMPTYMINIFRAME
+Q    
+&%d %s
+Recent File
+UButton
+Static
+NMenuShowDelay
+WAFX_WM_POSTRECALCLAYOUT
+AFX_WM_ON_CHANGE_RIBBON_CATEGORY
+AFX_WM_ON_RIBBON_CUSTOMIZE
+AFX_WM_ON_HIGHLIGHT_RIBBON_LIST_ITEM
+AFX_WM_ON_BEFORE_SHOW_RIBBON_ITEM_MENU
+MFCRibbons
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\viewcore.cpp
+Afx:Slider
+Rmdiclient
+RMDITabsState
+%sMDIClientArea-%d
+MDIClientArea
+AFX_WM_ON_MOVETOTABGROUP
+MenuBar
+RAfx:TabWnd
+AFX_WM_ON_HSCROLL
+AFX_WM_GETDRAGBOUNDS
+AFX_WM_ON_DRAGCOMPLETE
+AFX_WM_ON_TABGROUPMOUSEMOVE
+AFX_WM_ON_CANCELTABMOVE
+AFX_WM_ON_MOVETABCOMPLETE
+AFX_WM_ON_PRESS_CLOSE_BUTTON
+SOpen
+Execute
+CMFCToolBarMenuButton
+WINDOW_HELP
+ControlPane
+IsVisible
+%sBasePane-%d%x
+%sBasePane-%d
+BasePanes
+Afx:DockPane
+JAFX_WM_ON_RENAME_TAB
+AFX_WM_ONCHANGE_ACTIVE_TAB
+AFX_WM_ON_MOVE_TAB
+AFX_WM_ON_CHANGING_ACTIVE_TAB
+AFX_WM_ON_GET_TAB_TOOLTIP
+TDragDelay
+windows
+DragMinDist
+NMenuCommand
+MenuPopup
+L%sMFCOutlookBar-%d%x
+%sMFCOutlookBar-%d
+MFCOutlookBars
+MFCOutlookCustomPages
+URichEdit Text and Objects
+Rich Text Format
+FileNameW
+FileName
+Link Source Descriptor
+Object Descriptor
+Link Source
+Embed Source
+Embedded Object
+ObjectLink
+OwnerLink
+Native
+N   
+Close
+Alt, 
+Caption Bar
+VSwitch
+BarName
+%sDockablePaneAdapter-%d%x
+%sDockablePaneAdapter-%d
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\oleipfrm.cpp
+NHex={%02X,%02X,%02X}
+QForward
+Other Tasks Pane
+%c%c
+WDoubleClick
+Xgroup
+1&0 %s
+GRADIENT_ANGLE
+COLOR_BORDER
+COLOR_TEXT
+COLOR_FILLGRADIENT
+COLOR_FILL
+BOLD_LABEL
+ROUNDED_CORNERS
+MAX_DESC_WIDTH
+DRAW_SEPARATOR
+DRAW_DESCRIPTION
+DRAW_ICON
+BALLON
+PREMLTCHECK
+TRANSPARENT
+INTERIOR
+SIDES
+CORNERS
+WEIGHT
+QUALITY
+CHARSET
+FACENAME
+FALSE
+TRUE
+RIGHTBOTTOM
+RIGHTTOP
+LEFTBOTTOM
+LEFTTOP
+RIGHT
+LEFT
+HEIGHT
+WIDTH
+OFFSET
+RECT
+SIZE
+POINT
+JCLEARTYPE_NATURAL
+CLEARTYPE
+ANTIALIASED
+NONANTIALIASED
+PROOF
+DRAFT
+BLACK
+ULTRABOLD
+DEMIBOLD
+REGULAR
+ULTRALIGHT
+HEAVY
+EXTRABOLD
+BOLD
+SEMIBOLD
+MEDIUM
+LIGHT
+EXTRALIGHT
+THIN
+DONTCARE
+Can't create context menu!
+AfxClosePending
+RichEdit20W
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\array_s.cpp
+f:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\olestrm.cpp
+MOther
+X????
+YDragScrollInterval
+DragScrollDelay
+DragScrollInset
+Yf:\dd\vctools\vc7libs\ship\atlmfc\src\mfc\oledrop2.cpp
+RGB(%d, %d, %d)
+YTOOLBAR__GETDOCUMENTCOLORS
+Settings
+%sMFCTasksPane-%d%x
+%sMFCTasksPane-%d
+ZTasks Pane
+MFCTasksPanes
+ZMS UI Gothic
+Zcommdlg_FindReplace
+mscoree.dll
+KERNEL32.DLL
+UTF-8
+UTF-16LE
+UNICODE
+(null)
+         (((((                  H
+         h((((                  H
+                                 H
+`The time range has reached its maximum
+InitByMacro: key(vk=0x%x) has no release action
+InitByMacro Err: Key %s(vk=0x%x) has no release action
+InitByMacro Err: nActionNum=%d, pMacro->nItemNum=%d
+C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\atlmfc\include\afxwin1.inl
+Exception thrown in destructor
+%s (%s:%d)
+%s (%s:%d)
+`%sskins\btn_tip.png
+UStart apply thread
+Start Apply: hDevice=0x%x, nFlag=0x%x, nData=0x%x
+     Settings failed!      
+Error
+Apply Over
+thread exit
+%sskins\%s
+OemDrvMsgTopWindow
+`%sskins\slider2.png
+%sskins\colorwheel.png
+# %06X
+EBY  
+Open Log failed
+%02u:%02u.%03u   
+%s\Log.txt
+%02x 
+%02x%s
+`bracket_left.png
+%sskins\icon18x18\%s
+bracket_right.png
+icon_kb_nr.png
+%sskins\other\%s
+icon_kb_dn.png
+icon_ms_nr.png
+icon_ms_dn.png
+`DPI
+CKeyMSDlg::LoadSkins pSensorCfg=0
+slider.png
+combo4_nr.png
+CheckDPI %d
+MarkDPI %d
+CDpiDlg::SetUI nLevel=%d
+MS Shell Dlg
+`%sskins\mouse\dpigrid_nr.png
+%sskins\mouse\dpigrid_dn.png
+%sskins\mouse\DpiGridXY_nr.png
+%sskins\mouse\DpiGridXY_dn.png
+Uclear_dev_by_path: name=%s, dev=0x%x, path=%s
+COemDrvDlg::FindOurDevice
+Dev[%02d]: id=%04x_%04x, UP%xU%xF%dI%dO%dR%d
+lstDEV[%d]: id=%04x_%04x, wireless id=%04x_%04x, fw=%d
+FindOurDevice: %s is single wireless, continue
+Device OUT: %s, %s
+FindOurDevice: %s is wire and still active, continue
+Free wireless object: %s
+Find wired: vid=%04x, pid=%04x, name=%s, dev=%s
+bRunAsAdmin=%x, nDevNum=%d
+Exit and run as admin, bAsAdmin=%x
+-admin
+OnComboPlugOut: %s
+OnComboPlugOut: path match failed
+Watcher_Thread_3632 start, hDev=%x, bBT=%x
+Watcher_Thread_3632: failed, hDev=%x
+Watcher_Thread_3632 recv: 
+Watcher_Thread_3632: device connected, hDev=%x
+Watcher_Thread_3632: GetPSD_3632 Err, hDev=%x
+Watcher_Thread_3632 eixt, hDev=%x
+Watcher_Thread_Mouse start, hDev=%x
+Watcher_Thread_Mouse: szDevPath=%s
+Watcher_Thread_Mouse: Open device failed
+Watcher_Thread_Mouse: failed
+Watcher_Thread_Mouse recv: 
+Watcher_Thread_Mouse: device connected, hDev=%x
+Watcher_Thread_Mouse: OnNewDongle return %x
+Watcher_Thread_Mouse: send WM_NEW_WIRELESS to hwnd=%x
+Watcher_Thread_Mouse: GetPSD Err
+Watcher_Thread_Mouse: clear szDevPath=%s
+Watcher_Thread_Mouse eixt, hDev=%x
+start to find wireless ----
+end find wireless %d----
+match %d: nVal=%x, id=%04x_%04x, UP%xU%xF%dI%dO%dR%d
+found our wireless: nTy=%x, nID=%x, nVal=%x, id=%04x_%04x
+Combo: bOnline[2]=%x, %x
+IsOurWireless dev has init
+IsOurWireless dev has monitor
+IsOurWireless open dev failed
+OnNewDongle: Find new wireless, vid_pid=%04x_%04x, bBT=%x, nPsd=%02x,%02x,%02x,%02x,%02x,%02x
+OnNewDongle: it's unsupported device
+OnNewDongle: pDEV=%s
+OnNewDongle: pDEV->pHidDev->m_bWireless=%d, pDEV->bBT=%d
+OnNewDongle: CHidDev object has init, ignore this dongle
+OnNewDongle: new error
+OnNewCombo: nDevTy=%x
+OnNewCombo: open err=%x
+OnNewCombo: GetPSD failed
+OnNewCombo: can't find dev, devPsd=%x %x %x %x %x %x
+OnNewCombo: init ok, pDEV=%x(%s)
+`pickfundlg.png
+pickfundlg.png missed
+exit_nr.png
+exit_ov.png
+button_nr.png
+combo2_nr.png
+The value of key is invalid
+U%sDev\ms\
+%sDev\kb\
+%s%s
+%s%s\
+Key%d 
+ Key%d 
+Warning
+Key%d 
+ Key%d 
+%sCfg.ini
+Debug
+UIDebug
+Title
+UpdateDir
+UpdateByLocal
+Suwnd
+BtnTips
+ApplyNow
+ForceNoisy
+FontName
+appdir
+APPDATA=NULL
+szOnlyShow
+TrayIcon
+GoWithNoDev
+ExitOnPlugOut
+DrawLine
+EnableYun
+MacLayout
+ReactionEffect
+MacroInsertMask
+WaitTm
+ImgKey
+PageDeflate
+ShowDevNameInPage
+ShowMacroDir
+LongMute
+ShowDevList
+ShowMacro
+ShowColorHEX
+Rotating
+ItemH
+NaviW
+ProListW
+ProListTxtOffset
+clrTxtColor
+clrBtnTxtNr
+clrBtnTxtOv
+clrBtnTxtDn
+clrMenuTxtNr
+clrMenuTxtOv
+clrMenuNr
+clrMenuOv
+clrMenuFrame
+clrListBoxBkg
+clrListBoxBkgItem
+clrListBoxTextDn
+clrBkg
+clrMask
+clrMaskFill
+clrEdit
+clrEdit2
+clrThumb
+clrLine
+clrBarNr
+clrBarOv
+clrTime
+clrFunTextCheck
+clrActionViewItemNr
+clrActionViewItemDn
+clrActionViewTitle
+clrRecordBkg
+clrComment
+FontSize
+clrMasking
+ptNavi
+rcWeb
+rcWebBtn
+rcKeyList
+Lang%d
+Lang%d is invalidate
+FwVerNeedToUpdate
+ForceUpdate
+MacroBufferSize
+Sensor
+ShowLED
+ShowDpiColor
+ShowEffect
+ShowPower
+ShowPowerText
+RATE
+RGBIndex
+DPIRGBIndex
+ShowSleep
+SleepTime
+SleepUI
+SleepHW
+SleepUI!=SleepHW
+Debounce
+DebounceUI
+DebounceHW
+ptKeyMarkDlg
+ptKey
+LedMask
+ShowModeSW
+ShowRGBSw
+Enhance
+ShowSys
+OnBoardNum
+ShowColorAddDec
+ApplyDpiForClick
+ChangeDpiColor
+SteadyLEDPos
+SendTimeOnOpenKB
+KeyMask
+CmdReset
+SyncMask
+ShowSideKeySw
+ShowMusic
+LightBarNum
+LightBarLedNum
+LightBarLedPos%d
+EffectNum
+LedOpt%d
+MDNUM
+KEYH
+Mark%d
+K%d_%d
+SENSOR_%d
+DpiUILevels
+DEFLEVEL
+DPIH
+ShowLOD
+LodUI
+LodHW
+DPIRANGEALIAS
+DPIRANGE
+Wrong DPIRANGE
+DPISET
+Unassigned %x value for dev: %s
+DPIHW
+DPISET Num != DPIHW Num
+Wrong default dpi value %d for sensor %04x
+Name
+VID_Wireless
+PID_Wireless
+Psd2
+ShortName
+Unassigned VID or PID for ini: %s
+ShowScreen
+MaxLoopCnt
+MaxDelay
+MaxAction
+clrKeyOv
+clrKeyDn
+clrKeyHasFunc
+Speed
+SpeedHW
+SpeedUI!=SpeedHW
+Light
+LightHW
+LightUI!=LightHW
+SideLightNum
+ptKB
+LedParam
+LedParam: wrong light >= pVar->nLightNum
+LedParam: wrong speed >= pVar->nSpeedNum
+UnRectKey
+EnterPt[0]!=EnterPt[Last] 
+ShowAutoDetect
+CfgVal
+KbLayout
+KbDrawType
+FillKeyWhenHasFunc
+RespireType
+KbLanguage
+SyncKB
+LightBarMusicCmd
+ShowRtEffect
+ShowDebounce
+RandomVal
+MusicUI
+MaxFnNum
+MatrixLen
+LayerMask
+ChannelMask
+MusicMask
+MaxEftKeyIndex
+DefLedIndex
+WheelMode
+FnAlign
+ShowTapTip
+ShowSideLED
+ShowDevTy
+FnNotToSet
+IC2481
+XYDirect
+SubFw
+VirtualKB
+RoundGrid
+ShowGameTip
+DefSideLedIndex
+ShowKbOption
+ResetItem
+KeyLineStart
+KnobIndex
+NaviInx
+LightBarLedPos
+KeyNotToSet
+KeyNotToSetColor
+SendSysParam
+RGBScreen
+MaxScreenFrame
+LatticeW
+DrawLatticeLine
+DrawFrameTime
+siScreen
+FrameViewPos
+FrameViewPos
+R G B Index Error
+GameRGBIndex
+clrGmKey RGB Index Error
+MusicRGBIndex
+Music RGB Index Error
+GaoshouIndex
+GaoshouGroupNum
+StartGp
+clrGaoshou
+GaoshouKey%d
+SideLedOpt%d
+ReadKeyboardKeys: Data parse error for K%d
+Wrong matrix index value!
+%s\KB.ini
+: %s
+ReadLayer: Data parse error for K%d
+GetSenosr: nSensor=0x%x, nValue=%d
+Error: OpenDeviceInterface: malloc failed
+Error: SetupDiGetInterfaceDeviceDetail failed
+HidFind: find 0 id dev: %s
+KHacheck_dn.png
+check_nr.png
+dStart modify psd ------
+modify psd success
+DownLoadProfile
+download profile error
+download profile success
+size check err, nSize=%d, sizeof(ST_PROFILE)=%d
+md5 check err: szMD5=%s, pRecord->szMD5=%s
+sign check err: CFG_NUMBER=%x
+DeleteProfile
+delete profile error
+tfeedback error
+sname
+device
+time
+server respond is null
+||||
+aCKBColorDlg::GetKeyOnSameLine nNum>nKey
+a%sskins\icon18x18\fileicon.png
+ms_left
+ms_right
+ms_mid
+ms_forward
+ms_backward
+%sskins\fun55x55\%s.png
+media_player
+media_play
+media_mute
+media_stop
+media_prev
+media_next
+media_volinc
+media_voldec
+media_home
+media_cal
+media_email
+media_computer
+media_briup
+media_bridn
+adv_closewindow
+adv_lock
+adv_run
+adv_zoomin
+adv_zoomout
+adv_desktop
+adv_task
+adv_undo
+adv_save
+adv_lockwin
+adv_lockall
+adv_reset
+adv_disable
+upload.png
+new_dn.png
+new_nr.png
+new_ov.png
+del_dn.png
+del_nr.png
+del_ov.png
+rename_dn.png
+rename_nr.png
+rename_ov.png
+import_dn.png
+import_nr.png
+import_ov.png
+export_dn.png
+export_nr.png
+export_ov.png
+button01_ov.png
+button01_nr.png
+button01_dn.png
+save_dn.png
+save_ov.png
+save_nr.png
+reset_dn.png
+reset_ov.png
+reset_nr.png
+Dot_Selected.png
+dir_open.png
+dir_close.png
+radio_dn.png
+radio_nr.png
+Ctrl
+Shift
+bcf(*.bcf)|*.bcf|
+*.bcf
+.bcf
+Open profile file failed. error=0x%x
+Read profile file failed. error=0x%x
+Start import: %s, size=%d
+read macro: %s, id=%x, size=%d
+    add macro: %s
+%s.bcf
+Create profile failed.
+Start export: %s, size=%d
+write macro: %s, id=%x, size=%d
+data_to_text failed
+Error: szData too small
+CRC err: 0x01
+CRC err: 0x02
+Start submit profile ------
+Error: CalMacroSize not implemented
+CKeyDlg::OnButtonSet pNew->dwFunID=%X, pNew->dwMacroID=%X
+CKeyDlg::OnButtonSet pMacro=%X(%s)
+combo
+key_shift
+key_shift_r
+key_ctrl
+key_ctrl_r
+key_alt
+key_alt_r
+key_win
+key_fn
+key_fn2
+key_mul
+key_add
+key_sub
+key_decimal
+key_div
+key_k45
+key_oem4
+key_oem6
+key_oem5
+key_oem1
+key_oem7
+key_comma
+key_period
+key_oem2
+key_oem3
+key_plus
+key_minus
+key_f%d
+key_
+media_pause
+media_volup
+media_voldn
+media_explorer
+media_task
+media_favor
+disable
+ms_dbclick
+ms_rdbclick
+ms_su
+ms_sd
+macro
+%sskins\funico\%s.png
+a%sskins\Mouse\number%d.png
+sw_dn.png
+sw_nr.png
+%s\mouse_nr.png
+%s\mouse_dn.png
+Mouse
+DPI +
+DPI -
+Wrong Ex Key Index
+a%s\Text\%s\led.xml
+tc_kb_led%d
+config
+led_nr.png
+combo3_nr.png
+paoma_unit.txt
+stream_unit.txt
+fixon_unit.txt
+breath_unit.txt
+rain_unit.txt
+wheel_unit.txt
+shadow_unit.txt
+perfect_unit.txt
+windmill_unit.txt
+flower_unit.txt
+rotate_unit.txt
+%s\Cartoon
+%sCartoon\%d
+%s\%s
+Init_KeyUnit_Color: 
+clrUnit[]
+Init_KeyUnit_Color: 
+Init_KeyUnit Error
+aprogress_nr.png
+progress_ov.png
+aadd_nr.png
+add_ov.png
+sub_nr.png
+sub_ov.png
+lightup_dn.png
+lightup_nr.png
+lightdown_dn.png
+lightdown_nr.png
+Uedit
+auser_logon: psd is not md5
+pStart logon ------
+Logon success
+U%sskins\
+a%d%%
+%sskins\other\action1.png
+%sskins\other\action2.png
+%sskins\other\time.png
+record_nr.png
+stop_nr.png
+icon18x18\del_nr.png
+bracket_left_ov.png
+Tips: Key %s(0x%x) has no release action
+amacro_nr.png
+main_nr.png
+macico.png
+maclst.png
+share_nr.png
+edit_nr.png
+copy_nr.png
+copy_ov.png
+%sskins\other\mac_keyup.png
+%sskins\other\mac_keydn.png
+The maximum directory depth has been reached
+%s - copy
+OnSave: pMacroToEdit=%x(id=%x), pNew=%x(id=%x)
+OnSave: free %x
+mcr(*.mcr)|*.mcr|
+.mcr
+Export failed, error=%d
+*.mcr
+Open macro file error=0x%x
+Read macro file error=0x%x
+This is not a macro file
+MakeSureFolderExist: create dir %s, err=0x%x
+UUTF-16BE
+UTF-16LE
+0900936iso-ir-581028598iso_8859-81201255iso_8859-8-i1200932cswindows31j
+1028597iso_8859-7
+1028596iso_8859-6
+1028595iso_8859-5
+1028594iso_8859-40851932x-euc-jp1128605iso-8859-15
+1028593iso_8859-3
+1028592iso_8859-20628605latin90701200unicode
+1028591iso_8859-10601252x-ansi
+1110006x-mac-greek1100874iso-8859-11
+1828595csisolatincyrillic
+0628599latin5
+0628594latin41420423x-ebcdic-greek1901140x-ebcdic-cp-us-euro
+0628593latin3
+0628592latin20851936x-euc-cn1120285x-ebcdic-uk0565001utf-8
+0700936chinese0565000utf-70720127csascii0628591latin1
+0600949euc-kr
+0628597greek81201258windows-1258
+1201257windows-12570738598logical
+1201256windows-12560651932euc-jp
+1201255windows-1255
+2701143x-ebcdic-finlandsweden-euro1201254windows-1254
+0801251x-cp12511201253windows-12531400949ks_c_5601_19871528599iso_8859-9:1989
+0801250x-cp12501201252windows-1252
+1201251windows-12511528598iso_8859-8:1988
+1201250windows-12502301149x-ebcdic-icelandic-euro
+0600950csbig51528597iso_8859-7:19872001147x-ebcdic-france-euro
+1528596iso_8859-6:19871528595iso_8859-5:19882220277x-ebcdic-denmarknorway
+1528594iso_8859-4:19880651936euc-cn
+1528593iso_8859-3:19880520105x-ia5
+1000936csgb2312802450930x-ebcdic-japaneseandkana
+1528592iso_8859-2:1987
+0601256cp12561052936hz-gb-23121528591iso_8859-1:1987
+0810029x-mac-ce0900949ks_c_5601
+0601026cp1026
+1500936csiso58gb2312800828595cyrillic
+0720866cskoi8r1528597csisolatingreek
+2101143x-ebcdic-germany-euro1210003x-mac-korean
+1210005x-mac-hebrew
+0600936gb2312
+0900936gb2312-801028599iso-8859-91101201unicodefffe
+1238598iso-8859-8-i1028598iso-8859-81520424x-ebcdic-hebrew1650222_iso-2022-jp$sio
+1028597iso-8859-73250933x-ebcdic-koreanandkoreanextended
+1028596iso-8859-6
+1028595iso-8859-5
+1028594iso-8859-40528593csiso1565000csunicode11utf7
+0828597elot_9280800932ms_kanji1028593iso-8859-30801252iso-ir-6
+1028592iso-8859-21310081x-mac-turkish
+1028591iso-8859-1
+0621866koi8-u
+2220278x-ebcdic-finlandsweden2850933x-ebcdic-japaneseanduscanada1620905x-ebcdic-turkish1150225iso-2022-kr
+0800950x-x-big51510079x-mac-icelandic
+0620866koi8-r
+1150220iso-2022-jp1100874windows-874
+1820873x-ebcdic-icelandic
+1501143x-ebcdic-france1200037ebcdic-cp-us1520108x-ia5-norwegian
+1128595csisolatin50700874dos-874
+1128594csisolatin40700874tis-620
+1100437codepage4370201252us
+1128592csisolatin20700862dos-862
+0420866koi82520290x-ebcdic-japanesekatakana1400949ks_c_5601-1989
+1400949ks_c_5601-19871965001x-unicode-2-0-utf-8
+0528597greek1965000x-unicode-2-0-utf-7
+1210004x-mac-arabic0500866cp8660700949ksc5601
+0700720dos-720
+0528591cp819
+1500420x-ebcdic-arabic
+0520127ascii0520127cp367
+0500852cp8520500870cp870
+1320000x-chinese-cns0500437cp437
+1628598csisolatinhebrew
+0829001x-europa1620273x-ebcdic-germany
+1951932cseucpkdfmtjapanese0501361johab0910000macintosh
+1057007x-iscii-or1150225csiso2022kr
+4551932extended_unix_code_packed_format_for_japanese0900932shift_jis
+1765001unicode-1-1-utf-81765001unicode-2-0-utf-8
+1150221csiso2022jp1765000unicode-1-1-utf-7
+0500775cp5000628598visual3321025x-ebcdic-cyrillicserbianbulgarian
+0400950big52650935x-ebcdic-simplifiedchinese1057010x-iscii-gu
+1057005x-iscii-te1300949csksc56011987
+0800936gb2312800721866koi8-ru
+1000932x-ms-cp932
+1057004x-iscii-ta
+2320833x-ebcdic-koreanextended1057006x-iscii-as
+1220106x-ia5-german
+0928592iso8859-21057011x-iscii-pa1000949iso-ir-1490820127us-ascii
+1901144x-ebcdic-italy-euro1028599iso-ir-1480928591iso8859-1
+1028598iso-ir-138
+1000936gb_2312-801057009x-iscii-ma1128605iso_8859-15
+1028596iso-ir-1272420880x-ebcdic-cyrillicrussian1028593iso-ir-109
+1028595iso-ir-1440520866koi8r1028597iso-ir-1261057008x-iscii-ka
+1628596csisolatinarabic1710008x-mac-chinesesimp
+1057002x-iscii-de0600949korean
+1901145x-ebcdic-spain-euro1620127iso_646.irv:1991
+1057003x-iscii-be
+0628598hebrew
+0800708asmo-7081028594iso-ir-1101028592iso-ir-101
+1028591iso-ir-100
+1320838x-ebcdic-thai
+2000875x-ebcdic-greekmodern3350939x-ebcdic-japaneseandjapaneselatin0601200utf-16
+0551932x-euc1250221_iso-2022-jp1000932csshiftjis
+0500437cspc8
+0600869ibm869
+1710002x-mac-chinesetrad
+0600866ibm8662750937x-ebcdic-traditionalchinese0600857ibm8571020127iso-ir-6us
+0600775ibm775
+1410007x-mac-cyrillic1601146x-ebcdic-uk-euro1320107x-ia5-swedish0628591ibm819
+1420002x-chinese-eten0320866koi0600737ibm737
+0620127ibm367
+0600852ibm8520600861ibm861
+0800949ksc_56010600437ibm437
+0600850ibm850
+0920127iso646-us
+0800936csgb23120228605l9
+0700950cn-big50900932shift-jis
+0228595l5
+0628596arabic0228594l42701142x-ebcdic-denmarknorway-euro
+1420280x-ebcdic-italy0228593l3
+0228592l20300936gbk0300437437
+0228591l1
+0600932x-sjis
+0500936cn-gb0828597ecma-118
+1410001x-mac-japanese
+0751949cseuckr1420127ansi_x3.4-19681420127ansi_x3.4-1986
+0828596ecma-1141420284x-ebcdic-spain
+2701148x-ebcdic-international-euro1028599iso_8859-9
+68240permil
+50913alpha50202ecirc70933upsilon50945alpha50234ecirc70965upsilon
+60218uacute69829hearts60250uacute
+60352scaron60353scaron
+50915gamma60190frac3450947gamma58465image58730radic
+50198aelig50194acirc60210ograve50226acirc50230aelig60242ograve
+50184cedil60188frac14
+60211oacute60213otilde60189frac1260183middot60243oacute60245otilde
+60209ntilde68704forall58711nabla60241ntilde69824spades
+60166brvbar
+60204igrave68230hellip60236igrave
+60205iacute60237iacute
+60200egrave60232egrave
+70917epsilon70949epsilon
+60201eacute60233eacute60962sigmaf
+60192agrave60224agrave
+70927omicron60247divide70959omicron
+60193aacute60195atilde60225aacute60227atilde
+78501alefsym
+80977thetasym
+68225dagger68224dagger
+20925nu20957nu
+20924mu20956mu
+20926xi28744or20958xi
+20060lt
+60199ccedil60231ccedil
+60923lambda20062gt60955lambda
+20928pi20960pi38205zwj
+28715ni
+38835sup
+39674loz28800ne38721sum
+30173shy
+28804le
+30172not
+30982piv
+28805ge30168uml
+30936psi30968psi30165yen
+38747int38206lrm38207rlm
+30932tau38834sub30964tau
+30929rho30961rho38764sim
+38746cup68756there4
+40034quot48204zwnj
+40376yuml40255yuml
+30208eth30934phi40220uuml30240eth30966phi40252uuml
+48733prop
+30038amp30174reg
+40214ouml40246ouml48839supe
+30919eta30951eta
+40169copy48364euro
+48901sdot48657uarr48593uarr
+38736ang48836nsub58217rsquo
+40207iuml40239iuml48706part48869perp48658rarr48594rarr
+30935chi38745cap30967chi48194ensp
+38743and48195emsp48719prod
+40918zeta40950zeta
+40203euml40039apos40235euml48712isin40160nbsp
+30176deg58216lsquo40186ordm
+48656larr48592larr58853oplus
+40196auml40228auml48226bull40167sect48838sube
+40921iota58709empty48660harr48596harr40953iota
+58707exist40170ordf
+40162cent58722minus
+50222thorn48659darr48595darr40402fnof58221rdquo50254thorn
+58776asymp58801equiv49002rang58218sbquo
+48773cong50223szlig50978upsih
+58713notin50187raquo
+40182para50163pound48476real
+58220ldquo40175macr
+49001lang
+40710circ
+50171laquo50215times
+40914beta40946beta
+58243prime60177plusmn58242prime
+58222bdquo
+58629crarr50181micro
+59827clubs60191iquest68250rsaquo
+58260frasl68727lowast
+58254oline
+50920theta50219ucirc50952theta50251ucirc
+50161iexcl
+58734infin68201thinsp
+68249lsaquo
+50180acute68971rfloor50732tilde
+50197aring50931sigma50229aring50963sigma
+50338oelig50212ocirc50244ocirc50339oelig58482trade
+68855otimes58969rceil
+59830diams58211ndash
+50922kappa60164curren50954kappa58212mdash40179sup3
+68970lfloor40178sup2
+40185sup1
+50916delta50206icirc50948delta50238icirc68472weierp
+50937omega60221yacute58968lceil50969omega60253yacute
+60216oslash60217ugrave60248oslash60249ugrave
+ =/[]
+ANSI 
+UTF-8
+encoding
+head
+html
+meta
+http-equiv
+Content-Type
+content
+charset
+Root element has sibling
+No root element
+Empty document
+No start tag for end tag '
+' at offset 
+End tag '
+ does not match start tag '
+Element '
+ not ended
+<>=\/?!"';
+Doctype
+Element tag
+Element end tag
+CDATA Section
+Processing instruction
+Comment
+ at offset 
+ unterminated
+Incorrect 
+tag name character
+! tag
+comment tag
+UTF-32
+UTF-16
+ BOM +
+length %d 
+(%d nulls removed) 
+endian swap 
+0 length 
+(used UTF-8 detection) 
+to %d wide chars 
+UControl Panel\Desktop
+amsg_nr.png
+Check_dn.png
+Check_nr.png
+L-Ctrl
+L-Alt
+L-Shift
+L-Win
+R-Ctrl
+R-Alt
+R-Shift
+R-Win
+Info
+am_nItemNum<=0
+Scale num too much
+a%2.1f
+tc_music_mode%d
+music_nr.png
+%sskins\audio_bar.png
+CMusicDlg::StartMusic bStart=%d
+Etc_config
+tc_exit
+tc_restore
+tc_web
+tc_ok
+tc_cancel
+tc_apply
+tc_tm
+tc_debounce_tips
+tc_tap_bar_tips
+tc_tap_tips
+tc_tap_tips2
+tc_led_tips
+tc_slow
+tc_fast
+tc_fn2
+tc_k45
+tc_direct
+tc_direct_left
+tc_direct_right
+tc_direct_up
+tc_direct_down
+tc_direct_in
+tc_direct_out
+tc_direct_cw
+tc_direct_ccw
+tc_macro_msg1
+tc_macro_msg2
+tc_macro_msg3
+tc_macro_msg4
+tc_macro_msg5
+tc_macro_msg6
+tc_macro_msg7
+tc_macro_msg8
+tc_macro_msg9
+tc_macro_msg10
+tc_macro_msg11
+tc_macro_msg12
+tc_macro_msg13
+tc_macro_msg14
+tc_macro_msg15
+tc_macro_msg16
+tc_macro_msg17
+tc_macro_msg18
+tc_macro_msg19
+tc_macro_msg20
+tc_macro_msg21
+tc_macro_msg22
+tc_macro_msg23
+tc_macro_msg24
+tc_macro_msg25
+tc_msfun
+tc_click
+tc_menu
+tc_middle
+tc_forward
+tc_back
+tc_dbclick
+tc_rdbclick
+tc_scrollup
+tc_scrolldown
+tc_tilt_l
+tc_tilt_r
+tc_mac_def
+tc_key_off
+tc_player
+tc_PL
+tc_stop
+tc_pre_media
+tc_next_media
+tc_vol_up
+tc_vol_dw
+tc_mute
+tc_briup
+tc_bridn
+tc_kbmedia_mail
+tc_kbmedia_main
+tc_kbmedia_explore
+tc_kbmedia_cal
+tc_kbmedia_favor
+tc_kbmedia_msel
+tc_msg%d
+Canceling
+The device responds slowly and may have wireless interference. Please keep the keyboard and receiver as close as possible.
+tc_ms%d
+tc_ms_led%d
+tc_kb%d
+tc_update%d
+tc_kb_side_led%d
+tc_kb_side%d
+tc_game%d
+tc_yun%d
+tc_cmd%d
+tc_music%d
+tc_rteffect_mode%d
+tc_rteffect%d
+tc_ex%d
+tc_sf%d
+tc_screen%d
+tc_vkb%d
+tc_navi_tip%d
+tc_layer_tip%d
+anotify.png
+aopen skn file err
+Error: nOffset=%d, nSize=%d
+%sskins/mak.skn
+IfMatch: szText=%s, tc_title=%s
+IfMatch return 0
+Send WM_SHOWDRV to(%s), hWnd=0x%x
+Local AppWizard-Generated Applications
+--------------------------------------------------
+Launch %04d-%d-%d %d:%d, ver=%x, AppTitle=%s
+nArgs=%d
+szArglist[1]=%s
+CreateMutex m_hMutex=0, Err=%d
+CreateMutex Err=%d
+Driver exit
+KDestroyWindow
+OnExit
+aOnShowDrv: hWnd=%x
+LogOnThread: logon info is null
+DISPLAY
+appico.ico
+Load Icon err=%x
+menusub_ov.png
+menusub_nr.png
+menu_ov.png
+menu_nr.png
+%sskins\wait.gif
+wait.gif not found
+xScreen=%d, yScreen=%d, hWnd=0x%x
+Use font: %s, fontSize=%d,%d,%d,%d - %d,%d,%d,%d
+Font %s not exist!!!
+OnInitDialog: nDevNum=%d, Suwnd=%d, hwnd=%x
+Dev/kb folder not exist
+OnInitDialog
+MyProgressDlg..
+pVar->nDefLedIndex=%d
+%d %%
+Load skins failed.
+user.png
+min_nr.png
+min_ov.png
+BatteryEmpty.png
+OnNewWirelessIN pNew=%x, name=%s
+OnNewWirelessIN
+OnNewDevice: pNew=%x, name=%s, mode=%s, from=%s, 
+OnNewDevice: Create SettingDlg for %s
+InitScreenParamThread start
+OnCurDevChanged: pDEV=%x, pDEV->pHidDev=%x
+OnCurDevChanged: %s, mode=%s
+VID_
+PID_
+OnDeviceChange(%s): %s
+OnDeviceChange: path_string_to_id err
+OnDeviceChange: not our dev
+OnDeviceChange: set timer
+OnDeviceChange: show welcome
+FindDevTimer: m_nRetryFind=%d
+Device IN: vid=%04x, pid=%04x, name=%s
+OnTimer
+FindDevTimer: KillTimer
+FindDevTimer: show welcome
+OnTimer: TIMER_SYNC
+OnTimer: name=%s, pDev=%x, pHidDev=%x, handle=%x, m_bSyncOK=%d, fw=%d
+OnTimer: name=%s, pDev=%x, pHidDev=0
+OnTimer: send WM_NEW_WIRELESS
+open
+%stext.xml
+%stext\%s\text.xml
+ %s 
+%slang.ini
+LangIndex
+OnDeviceBehavior: Buffer=%x %x, Dev=%s(%x), pCurDev=%x
+pOtherDEV=%x, m_bOnline=%x
+nCurDpiLevel invalid, DpiLevel=%d
+SetBattery: nPower=%x, bCharging=%d
+aBatteryFull.png
+BatteryCharging.png
+Charging.png
+Can't find Charging.png!!!
+a%sskins\slider.png
+combo_nr.png
+%s     %s
+2.4G
+%s     V%X.%X.%X    ( %s )
+%s     V%X.%X.%X
+%s     %d%%
+%d ms
+%d %s
+User click reset
+Update by user click: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x
+%s\%s.lnk
+%sappico.ico
+Drv file size wrong= %d
+Fw file size wrong=%d
+UpdateThread: wrong param
+UpdateThread: gVar.szUpdateDir is null
+UpdateThread return
+UpdateThread Start, UpdateType=%d, UpdatByUserClick=%d....
+Start check driver
+Local Drv Ver=0x%x, Net Drv Ver=0x%x
+Driver need to update
+Download: %s
+Download DRV Err=0x%x
+%s already exists
+Err: bUpdateByLocal=1
+Err: pParam->pDev->pHidDev=0
+Start check FW, nLocalFwVer=%x, szUID=%s
+no device need update
+device %d need update, inx=%d
+Download FW Err=0x%x
+init_update_cfg
+update_version.xml
+http://120.79.152.79/update/
+%s%s/%s
+Download %s
+url is not exist
+not connect to inet
+Download Err=0x%x
+Load XML Failed
+version
+file
+cfgUPD: nDrvVer=0x%x, szDrvUrl=%s
+cfgUPD.Dev[%d]: nFwVer=0x%x, UID=%s, szUrl=%s
+%s?ram=%d%d%d%d%d%d%d
+aCProgressDlg::OnCancelOK
+ProgressDlg skin loss
+CProgressDlg::DestroyWindow
+CProgressDlg::OnSetPos = %d
+CProgressDlg: cancel by user
+UWrong rect num
+Wrong POINT num
+%s - %s
+%s - %d
+Back
+Enter
+Pause
+CapsLk
+Space
+PgUp
+PgDn
+Home
+Left
+Right
+Down
+Select
+Print
+Help
+Num0
+Num1
+Num2
+Num3
+Num4
+Num5
+Num6
+Num7
+Num8
+Num9
+Num *
+Num +
+Num -
+Num .
+Num /
+NumLk
+ScrollLk
+L_Shift
+R_Shift
+L_Ctrl
+R_Ctrl
+L_Alt
+R_Alt
+L_Win
+R_Win
+k151
+k150
+k131
+k132
+k133
+NewSmallPngButton3. file %s not exist
+Warrning
+%s\%s\
+Mk AppData=%s
+CreateDirectory err=%d
+User32.dll
+%s\Update.exe
+runas
+Start register ------
+register success
+aCRotatingDlg: load gif failed
+wait.gif
+%seffect.dse
+Open dse file err=%d
+Load dse: ReadFile err=%d
+Save dse: CreateFile err=%d
+Save pro: WriteFile err=%d
+aWASD
+dse(*.dse)|*.dse|
+.dse
+*.dse
+Open dse file error=0x%x
+Read dse file error=0x%x
+This is not a dse file
+PlayThread Start...
+-----
+Set real data failed
+SendEData failed
+PlayThread Exit...
+CalcThread Start...
+CalcThread Exit...
+CRTEffectDlg::SInitEffect_Snow stream_unit.txt not found
+CRTEffectDlg::SInitEffect_Fou flower_unit.txt not found
+CRTEffectDlg::SInitEffect_Stream stream_unit.txt not found
+CRTEffectDlg::SInitEffect_Xy wheel_unit.txt not found
+^%sprofile.dct
+aSysParam_Thread start:  nSendSysParam=%d, nSyncMask=0x%x
+SysParam_Thread exit
+File is not exist: %s
+CSettingKBDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bForceUpdate=%x, bWired=%d
+%s\keyimg.png
+load keyimg.png failed
+%s\ledimg.png
+%sskins\other\kbico.png
+%sskins\icon18x18\ico1.png
+navi1_dn.png
+navi1_nr.png
+navi2_dn.png
+navi2_nr.png
+navi3_dn.png
+navi3_nr.png
+navi6_dn.png
+navi6_nr.png
+navi5_dn.png
+navi5_nr.png
+navi4_dn.png
+navi4_nr.png
+navi7_dn.png
+navi7_nr.png
+navi9_dn.png
+navi9_nr.png
+navi8_dn.png
+navi8_nr.png
+aCSettingMSDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bWired=%d
+load mouse_nr.png failed
+%sskins\other\msico.png
+%sskins\navi50x50\navi9_nr.png
+a%d / %d
+sMyStrStrIA nCnt=%d
+parsing err: 112
+Reverse parsing failed
+Wrong MagicNumber: %x
+data_to_text failed, md5
+MD5 unmatched
+macro download err
+convert record count err
+can't find record count
+username
+text
+software
+uuid
+download
+a%02x
+text_to_data err, szNumber=%s
+Error: 0x0904
+uuid err
+submit success
+GFree node: id=%x, name=%s
+Free data: id=%x, name=%s
+mac.dct
+save_macro_to_file err=%d
+save_node_list failed
+Error Value: GaoshouKey[%d][%d]=0x%x
+Open pro file err=%d
+Load pro: ReadFile err=%d
+Save pro: CreateFile err=%d
+%sgSetting.dct
+open gsetting file err=%d
+load gsetting: ReadFile err=%d
+save gsetting: CreateFile err=%d
+save gsetting: WriteFile err=%d
+%sRegister.dct
+open register file err=%d
+load register: ReadFile err=%d
+save register: WriteFile err=%d
+Delete
+NoRemove
+ForceRemove
+a%d mm
+%x Hz
+U\Processor Information(_Total)\% Processor Utility
+\Processor Information(_Total)\% Processor Time
+CoCreateInstance Err, hr=%x
+get_system_volume Err, hr=%x, pDevice=%x
+get_system_volume Err, hr=%x, pEndpointVolume=%x
+a%s:  %s
+^%s   %d
+Comm
+Modify
+Keypad
+vkb.png
+load virtualkb.png failed.
+%svkb.ini
+virtualkb.png size too largee
+LShift
+RShift
+LCtrl
+RCtrl
+LAlt
+RAlt
+LWin
+RWin
+a..........
+welcome.png
+init_key_color_unit_by_txt
+Wrong text!
+Wrong color value!
+InitEffect_Rain: nUintNum>MAX_KEY_UNIT
+ix=%d
+Set light bar music data failed
+caps
+back
+enter
+space
+space2
+shift
+ctrl
+rshift
+rctrl
+rwin
+ralt
+left
+right
+down
+home
+pgup
+pgdn
+print
+scroll
+pause
+numlock
+numenter
+num1
+num2
+num3
+num4
+num5
+num6
+num7
+num8
+num9
+num0
+num-
+num+
+num*
+num/
+num.
+player
+playpause
+stop
+prev
+next
+vol+
+vol-
+mute
+mycomputer
+screen+
+screen-
+k107
+text_to_vk: wrong string=%ws, file=%s
+%s\ET
+%sET\%d
+%s\flower.txt
+init_flower failed
+%s\stream_h.txt
+init_stream failed
+%s\audiobar.txt
+init_audiobar failed
+%s\happy.txt
+Set music real data failed
+Color=%06x, Key=
+Music: 
+!!!!!!!!!!!nKIndex>200
+Music_Theard Exit
+init_audiobar: Err, %s = %x
+image/png
+Audio device changed, Re StartRec
+--------RecordAudioStream--------
+GetDefaultAudioEndpoint Err, hr=%x, pDevice=%x
+szDevID= %s
+Get IAudioEndpointVolume Err, hr=%x
+Activate Err, hr=%x
+GetMixFormat Err, hr=%x
+GetMixFormat: wFormatTag=0x%x, wBitsPerSample=%d, nSamplesPerSec=%d, nBlockAlign=%d, nAvgBytesPerSec=%d, nChannels=%d
+AD_FLOAT
+KSDATAFORMAT_SUBTYPE_PCM
+WAVE_FORMAT_PCM
+IsFormatSupported, hr=%x
+pwfxBackup: wFormatTag=0x%x, wBitsPerSample=%d, nSamplesPerSec=%d, nBlockAlign=%d, nAvgBytesPerSec=%d, nChannels=%d
+AUDCLNT_E_UNSUPPORTED_FORMAT 0
+After modify: wFormatTag=0x%x, wBitsPerSample=%d, nSamplesPerSec=%d, nBlockAlign=%d, nAvgBytesPerSec=%d, nChannels=%d
+Initialize Err, hr=%x
+AUDCLNT_E_UNSUPPORTED_FORMAT
+Initialize 2 Err, hr=%x
+AUDCLNT_E_UNSUPPORTED_FORMAT 2
+E_INVALIDARG
+AUDCLNT_E_SERVICE_NOT_RUNNING
+GetBufferSize Err, hr=%x
+GetService Err, hr=%x
+GetDevicePeriod Err, hr=%x
+Start Err, hr=%x
+Start capture, nDataType=%d, nFFTSize=%d
+GetNextPacketSize err, hr=0x%x
+GetBuffer err, hr=0x%x
+nAudioSize=%d, numFramesAvailable=%d
+ReleaseBuffer err, hr=0x%x
+RecordAudioStream exit
+m_nNumSamples=%d is not 2^n
+FFT::Compute
+GetAudioData err, m_nNumSamples=%d, nChannels=%d, wBitsPerSample=%d
+IServiceThread_3632 Start...
+hObject[1] is signal
+WaitForMultipleObjects failed. err=%d
+ServiceThread ReadFile Err=%d
+ServiceThread_3632 Exit
+Read(3632): 
+m_bOnline = %x
+CDev3632::ClearHandle
+CDev3632::FindHIDDevice for %s
+FW Version=0x%x
+CDev3632::AccessData param err, m_hDev=%x, nBytesToWrite=%d
+CDev3632::AccessData Online=0, cmd=0x%x, package=%d, return
+!! CDev3632::AccessData: send package %d err=0x%x
+CDev3632::AccessData: abort by user, cmd=0x%x
+!! CDev3632::AccessData: package index err, cmd=0x%x, send=0x%x, in=0x%x
+CDev3632::AccessData Online=0, cmd=0x%x, package=%d, no more retry, return
+timeout
+!! CDev3632::AccessData: %s err, cmd=0x%x, package=%d
+!! CDev3632::AccessData: read err, cmd=0x%x, nRet=%d, package=%d
+CDev3632::SendCMD Online=0, cmd=0x%x, return
+!!CDev3632::SendCMD: send err=0x%x, cmd=0x%x
+CDev3632::SendCMD: abort by user, cmd=0x%x
+CDrv3632::SendCMD ignore index(%d) for cmd(0x%x)
+CDev3632::SendCMD: wrong data format, cmd=0x%x, nPackageNum=%d, Buffer[3]=%d
+CDev3632::SendCMD Online=0, cmd=0x%x, inx=%d, no more retry, return
+!!CDev3632::SendCMD: timeout, hDev=%x, cmd=0x%x, inx=%d
+!!CDev3632::SendCMD: read err, hDev=%x, cmd=0x%x, inx=%d
+CDev3632::SetMatrix layer=%d
+CDev3632::GetMatrix layer=%d
+WriteMacroData %d
+CDev3632::SetMacro
+SetMacro failed
+CDev3632::SetLED
+SetLED failed
+CDev3632::GetLED
+CDev3632::SetOnBoard
+SetOnBoard failed
+CDev3632::GetOnBoard
+GetOnBoard failed
+SetGame failed
+SetLedRgbTab failed
+CDev3632::SetScreenParam failed
+CDev3632::SendSelfData failed
+CDev3632::ReadPower failed
+CDev3632::ReadPower  %d, %d
+ResetDevice failed
+GetData_3632 Err=0x%x, hDev=%x
+GetData_3632 Err, dev is plugout, hDev=%x
+SendData_3632 TimeOut
+SendData_3632 Err=0x%x
+!! SendCMD_3632: send err=0x%x, cmd=0x%x
+SendCMD_3632: cmd unmatch for cmd=0x%x, nRetCmd=0x%x, package_index=%d, reread it
+SendCMD_3632: CRC check err for cmd=0x%x, redo it
+SendCMD_3632: read length unmatch, cmd=0x%x, recvBytes=%d, nSize=%d
+!! SendCMD_3632: timeout, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d
+!! SendCMD_3632: read err, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d
+SetRealData failed
+CDev3632::ApplySetting: hWnd=%x, nFlag=%x, bBT=%x
+ICDev916KB::FindHIDDevice for %s, hDev=%x, hCmd=%x, hMusic=%x, bMedia=%d, id=%04x_%04x
+Psd unmatch: gVar.nPsd=%x,%x,%x,%x,%x,%x, nDevPsd=%x,%x,%x,%x,%x,%x
+GetVersionNumber failed!
+SendCommand Err=%d
+GetCommand Err=%d
+GetPassword: Send Err
+GetPassword: GET Err
+SendMusicData Err=0x%x
+keyinfo_to_hardware_code can't find macro id 0x%x
+StMacro_To_HdMacro: get wrong hid
+FillMatrix (nMatrixNum=%d, nMaxFnNum=%d, bSyncKB=%d) ---------------------------------------
+Read matrix err, bSyncKB=1
+Matrix (Load)-------------------------
+Get Invaild keycode, key index=%d, MatrixInx=%d
+Key[%d][%d] Set To Macro NULL
+Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d, nMatrixInx=%d
+Matrix inx warning
+Err: no buffer id to assign!!
+New assign bufferID= %d
+Matrix[%d][%d] = 0x%08x
+Key Matrix----------------------------
+Fn Matrix (Single key func)----------------------------
+Fn Matrix (Fn Combo key func)----------------------------
+CDev916KB::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, nFw=%d
+Macro(0x%X):
+SetMacroData(%x) error, err=0x%x
+FillMatrix Err
+Matrix (Save)-------------------------
+SetKeyMatrix error, err=0x%x
+Cfg(Load-Global): 
+Cfg(Load-Pro1): 
+rgbTab: 
+SetLedRgbTab error
+ColorGroup[%d]: 
+SetLedMatrix(0x%X), err=0x%x
+Cfg(Save-Global): 
+Cfg(Save-Pro1): 
+SetProfile error, err=0x%x
+IRead(Combo): 
+%s bOnline=%x
+ServiceThread_Combo(%s) Start...
+ServiceThread_Combo open err=0x%x
+ServiceThread_Combo: hObject[1] is signal
+ServiceThread_Combo: WaitForMultipleObjects err=%d
+ServiceThread_Combo ReadFile Err=%d
+ServiceThread_Combo(%s) exit
+CDevComboFilm::ClearHandle
+CDevComboFilm::FindHIDDevice for %s
+CDevComboFilm::SyncCfg
+SyncCfg: GetLED Err: read valid data, retry now
+SyncCfg: GetLED Err
+SyncCfg: nSensor=%d, nCurLevel=%d
+SyncCfg: UnSupport Sensor 0x%04x
+SyncCfg: GetLED failed
+SyncCfg: nCurOnBoard=%d
+SyncCfg: Get Wrong OnBoard!!
+SyncCfg: GetOnBoard failed
+CDevComboFilm::SendData param err, m_hDev=%x, nBytesToWrite=%d
+!! CDevComboFilm::SendData: send package %d err=0x%x
+!! CDevComboFilm::SendData: %s err, cmd=0x%x, package=%d
+!! CDevComboFilm::SendData: read err, cmd=0x%x, nRet=%d, package=%d
+!! ReadData: send err=0x%x, cmd=0x%x
+!! ReadData: timeout, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d
+!! ReadData: read err, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d
+CDevComboFilm::SetMatrix layer=%d
+CDevComboFilm::GetMatrix layer=%d
+CDevComboFilm::SetMacro
+CDevComboFilm::SetLED
+CDevComboFilm::GetLED
+CDevComboFilm::SetOnBoard
+CDevComboFilm::GetOnBoard
+CDevComboFilm::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, bBT=%x
+IServiceThread_G5 Start...
+ServiceThread_G5: hObject[1] is signal
+WaitForMultipleObjects Err=%d
+ServiceThread_G5 Err=%d
+ServiceThread_G5 Exit
+Read(Wired): 
+CDevG5KB::FindHIDDevice CreateFile %s
+CDevG5KB::FindHIDDevice for %s, hDev=%x, nFw=%d, id=%04x_%04x
+CDevG5KB::FindHIDDevice bFindMedida=%x, bFindWireless=%x
+CDevG5KB::AccessData Param err, hDev=%x
+CDevG5KB::AccessData nOper err
+CDevG5KB::AccessData err=%d
+CDevG5KB::AccessData read err=%d
+GetMacro failed
+GetLED failed
+GetGame failed
+GetRealData failed
+GetLedRgbTab failed
+SetScreenParam failed
+GetPassword failed
+CDevG5KB::ReadPower failed
+CDevG5KB::ReadPower  %d, %d
+Invaild keycode, Layer=%d, Key[%d](Major=%x, Minor=%x, Combo{modify=%x, vk1=%x, vk2=%x}, Parameter=%x), MatrixInx=%d, 
+Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d
+!!!!Macro buffer too small
+New Assign Buffer_ID= %d
+!!!!nTotalSize!=nAddr
+Key Layer%d ---------------------
+ResetItem:
+Cfg[%d]=%02x
+FillCfg_LowDaly: Cfg[2](Debounce)=%d, Cfg[8](Tap)=%d, Cfg[9](Sleep)=%d
+nWheelMode=%d
+SideLED: mode=%d, nLight=%d, nSpeed=%d, nColor=%d
+Cfg[%d] = 0x%x
+CDevG5KB::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, nFw=%d, nMatrixLen=%d, bApplyNoDev=%d
+Reset using cmd
+nMacroBufferSize > sizeof(bMacro)
+nKeyDirty=0x%x, nMacroNum=%d, nNeedWriteMacro=%d
+SetMatrix Err, layer=%d
+Macro data: (total size=%d)
+Macro[%d]: addr=0x%x(%d), size=0x%x(%d include name size), name=
+, data=
+bDirtyFlag = 0x%x
+Cfg(Load): 
+!!!Failed, Get wrong led profile data.
+!!!Get wrong led profile data, retry now.
+Cfg(Save): 
+CDevG5KB::AccessData_Page Param err
+Send: 
+CDevG5KB::AccessData_Page err=%d
+CDevG5KB::AccessData_Page send package %d ok, dataUnit=%d
+CDevG5KB::AccessData_Page send this page, Buffer=%x %x %x %x %x
+CDevG5KB::AccessData_Page timeout, k=%d
+CDevG5KB::AccessData_Page cancel by user
+SetGIFParam: nGifIndex=%d, nFrameNum=%d, nGifDelay=%d
+SetGIFParam failed
+SetGIFParam WaitData: 
+SetGIFParam: respond unmatch
+SetGIFParam: timeout
+IDevG5MS_ServiceThread Start...
+DevG5MS_ServiceThread hObject[1] is signal
+WaitForMultipleObjects failed. err=%d
+DevG5MS_ServiceThread ReadFile Err=%d
+DevG5MS_ServiceThread Exit
+CDevG5MS::Read: 
+CreateFile err=%d
+Psd unmatch: cfg=%x,%x,%x,%x,%x,%x, dev=%x,%x,%x,%x,%x,%x
+Psd unmatch 2: cfg=%x,%x,%x,%x,%x,%x, dev=%x,%x,%x,%x,%x,%x
+Wired
+Wireless
+CDevG5MS::FindHIDDevice for %s, hDev=%x (%s), id=%04x_%04x
+SyncCfg: FW Version=0x%x
+SyncCfg: GetVersionNumber failed!
+SyncCfg(load):
+SyncCfg: nSensor=%d, nCurLevel=%d, SyncMask=0x%x
+SyncCfg: nCurHZ=%x
+SyncCfg: nCurLOD=%x
+CDevG5MS::AccessData Param err, hDev=%x
+AccessData CRC err for nCmdID=%x, retry now
+AccessData: GetFeature Failed, cmd id unmatch, Buffer[2]=%x, bBuf[2]=%x
+AccessData: GetFeature nErr=%d, nCmdID=%x
+AccessData: SetFeature nErr=%d, nCmdID=%x
+AccessData: retry SetFeature now
+SetOnBoard failed, nOnBoard=%d
+SendSelfData failed
+GetPower failed
+CDevG5MS::ReadPower  %d
+Reset failed
+GetOnline failed
+GetOnline = %d
+ReadData_Mouse Err=0x%x, hDev=%x
+ReadData_Mouse Err, dev is plugout, hDev=%x
+Get Invaild keycode, nModes=%d, keyindex=%d, MatrixInx=%d, dwFunID=0x%08x
+FillGeneral param err
+-------- FillGeneral --------
+nCurLevel=%d, nNumOfLevel=%d
+DPI-X: 
+DPI-Y: 
+DPI-COLOR: 
+bGeneral[74] = 0x%x
+CDevG5MS::ApplySetting: hDev=%x, hWnd=%x, nFlag=%x
+Reset
+nMacroBufferSize > hwParam.nMacroBufferSize
+nMacroNum=%d, nNeedWriteMacro=%d, nKeyDirty=0x%x, nModeNum=%d, hwParam.nMacroBufferSize=%d, nMacroBufferSize=%d
+SetMatrix(%d) Error
+Cfg(load):
+nCurMode = %d
+LED: 
+submit_post: CAutoMem malloc err
+submit_post: send_http err
+submit_post: server respond %d-----
+bBurnScreen: not optimize!
+BurnScreen: nFIndex[]=
+BurnScreenThread: nFILen=%d, nFrameNum=%d, gVar.nDrawFrameTime=%d, m_nGIFDelay=%d
+SetGIFParam: dev offline
+SetGIFParam: cancel by user
+SetGIFParam: dev not ack, retry
+BurnScreen, cancel by user
+BurnScreen: send frame %d -------------
+WriteBitmap Failed
+Jimage/gif
+bs%d.gif
+Image Files|*.png;*.jpg;*bmp;*gif||
+bCScreenDlg:  CreateDirectory err=%d
+screen.gif
+%s  (%d %s)
+screen_nr.png
+Image Files|*.png;*.jpg;*bmp||
+%s %d
+bpng(*.png)|*.png|
+NewPNG
+.png
+gif(*.gif)|*.gif|
+NewGIF
+.gif
+%s\screen.gif
+%sscreen.gif
+%sgif_list.gcc
+(c@c
+Apartment
+Both
+Free
+MS Shell Dlg
+MS Shell Dlg
+MS Shell Dlg
+MS Shell Dlg
+MS Shell Dlg
+MS Shell Dlg
+&New 
+Cancel
+&Help
+MS Shell Dlg
+&About OemDrv...
+Open
+Save As
+All Files (*.*)
+Untitled
+an unnamed file
+&Hide
+No error message is available.#Attempted an unsupported operation.$A required resource was unavailable.
+Out of memory.
+An unknown error has occurred.!Encountered an improper argument.
+Incorrect filename.
+Failed to open document.
+Failed to save document.
+Save changes to %1? Failed to create empty document.
+The file is too large to open.
+Could not start print job.
+Failed to launch help.
+Internal application error.
+Command failed.)Insufficient memory to perform operation.PSystem registry entries have been removed and the INI file (if any) was deleted.BNot all of the system registry entries (or INI file) were removed.FThis program requires the file %s, which was not found on this system.tThis program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+Enter an integer.
+Enter a number.#Enter an integer between %1 and %2.!Enter a number between %1 and %2.!Enter no more than %1 characters.
+Select a button.#Enter an integer between 0 and 255.
+Enter a positive integer.
+Enter a date and/or time.
+Enter a currency.
+Enter a GUID.
+Enter a time.
+Enter a date.
+Unexpected file format.O%1
+Cannot find this file.
+Verify that the correct path and file name are given.
+Destination disk drive is full.5Unable to read from %1, it is opened by someone else.AUnable to write to %1, it is read-only or opened by someone else.1Encountered an unexpected error while reading %1.1Encountered an unexpected error while writing %1.
+%1: %2
+Continue running script?
+Dispatch exception: %1
+#Unable to read write-only property.#Unable to write read-only property.
+#Unable to load mail system support.
+Mail system DLL is invalid.!Send Mail failed to send message.
+No error occurred.-An unknown error occurred while accessing %1.
+%1 was not found.
+%1 contains an incorrect path.8Could not open %1 because there are too many open files.
+Access to %1 was denied.0An incorrect file handle was associated with %1.8Could not remove %1 because it is the current directory.2Could not create %1 because the directory is full.
+Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while accessing %1.
+Disk full while accessing %1.$Attempted to access %1 past its end.
+No error occurred.-An unknown error occurred while accessing %1.%Attempted to write to the reading %1.$Attempted to access %1 past its end.&Attempted to read from the writing %1.
+%1 has a bad format."%1 contained an unexpected object. %1 contains an incorrect schema.
+pixels
+Uncheck
+Check
+Mixed
+VS_VERSION_INFO
+StringFileInfo
+040904e4
+FileVersion
+1, 0, 0, 0
+ProductVersion
+1, 0, 0, 0
+VarFileInfo
+Translation

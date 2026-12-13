@@ -1,0 +1,23 @@
+Binary: 2737088 bytes
+  .text      RVA=0x00001000 raw=0x00000400 size=0x001e0400
+  .rdata     RVA=0x001e2000 raw=0x001e0800 size=0x0006a000
+  .data      RVA=0x0024c000 raw=0x0024a800 size=0x00007200
+  .rsrc      RVA=0x00273000 raw=0x00251a00 size=0x00018200
+  .reloc     RVA=0x0028c000 raw=0x00269c00 size=0x0002f600
+
+template                      off        rva   hits   nearby bytes
+paoma_unit.txt         NOT FOUND
+stream_unit.txt        NOT FOUND
+fixon_unit.txt         NOT FOUND
+breath_unit.txt        NOT FOUND
+rain_unit.txt          NOT FOUND
+wheel_unit.txt         NOT FOUND
+shadow_unit.txt        NOT FOUND
+perfect_unit.txt       NOT FOUND
+windmill_unit.txt      NOT FOUND
+flower_unit.txt        NOT FOUND
+rotate_unit.txt        NOT FOUND
+stream_h.txt           NOT FOUND
+flower.txt             NOT FOUND
+happy.txt              NOT FOUND
+audiobar.txt           NOT FOUND

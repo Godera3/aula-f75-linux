@@ -1,0 +1,6 @@
+  UVar3 = GetPrivateProfileIntW(L"OPT",L"FwVerNeedToUpdate",0,param_1);
+  UVar5 = GetPrivateProfileIntW(L"OPT",L"FwVerNeedToUpdate",0,param_1);
+        (*DAT_0065e3e4)(L"Update by user click: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x",
+                    (*DAT_0065e3e4)(L"Download FW Err=0x%x\n");
+      (*DAT_0065e3e4)(L"CSettingKBDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bForceUpdate=%x, bWired=%d"
+      (*DAT_0065e3e4)(L"CSettingMSDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bWired=%d",

@@ -1,0 +1,186 @@
+Processing /home/gabriel/aula-findings/matches-5aa5.txt for pattern 5aa5
+  Match line: 379195
+    FUNCTION_INFO: '0:'
+      No function found for match line 379195 or function line is 0
+  Match line: 379218
+    FUNCTION_INFO: '0:'
+      No function found for match line 379218 or function line is 0
+  Match line: 379220
+    FUNCTION_INFO: '0:'
+      No function found for match line 379220 or function line is 0
+  Match line: 379228
+    FUNCTION_INFO: '0:'
+      No function found for match line 379228 or function line is 0
+  Match line: 379232
+    FUNCTION_INFO: '0:'
+      No function found for match line 379232 or function line is 0
+  Match line: 379250
+    FUNCTION_INFO: '0:'
+      No function found for match line 379250 or function line is 0
+  Match line: 379271
+    FUNCTION_INFO: '0:'
+      No function found for match line 379271 or function line is 0
+  Match line: 379273
+    FUNCTION_INFO: '0:'
+      No function found for match line 379273 or function line is 0
+  Match line: 379281
+    FUNCTION_INFO: '0:'
+      No function found for match line 379281 or function line is 0
+Processing /home/gabriel/aula-findings/matches-firmware.txt for pattern FwVerNeedToUpdate|Download FW
+  Match line: 11013
+    FUNCTION_INFO: '0:'
+      No function found for match line 11013 or function line is 0
+  Match line: 11907
+    FUNCTION_INFO: '0:'
+      No function found for match line 11907 or function line is 0
+  Match line: 65575
+    FUNCTION_INFO: '0:'
+      No function found for match line 65575 or function line is 0
+  Match line: 66286
+    FUNCTION_INFO: '0:'
+      No function found for match line 66286 or function line is 0
+  Match line: 76156
+    FUNCTION_INFO: '0:'
+      No function found for match line 76156 or function line is 0
+  Match line: 78048
+    FUNCTION_INFO: '0:'
+      No function found for match line 78048 or function line is 0
+Processing /home/gabriel/aula-findings/matches-hid.txt for pattern HidD_SetFeature|HidD_GetFeature
+  Match line: 100399
+    FUNCTION_INFO: '0:'
+      No function found for match line 100399 or function line is 0
+  Match line: 100431
+    FUNCTION_INFO: '0:'
+      No function found for match line 100431 or function line is 0
+  Match line: 100859
+    FUNCTION_INFO: '0:'
+      No function found for match line 100859 or function line is 0
+  Match line: 103506
+    FUNCTION_INFO: '0:'
+      No function found for match line 103506 or function line is 0
+  Match line: 103518
+    FUNCTION_INFO: '0:'
+      No function found for match line 103518 or function line is 0
+  Match line: 103621
+    FUNCTION_INFO: '0:'
+      No function found for match line 103621 or function line is 0
+  Match line: 103632
+    FUNCTION_INFO: '0:'
+      No function found for match line 103632 or function line is 0
+  Match line: 103742
+    FUNCTION_INFO: '0:'
+      No function found for match line 103742 or function line is 0
+  Match line: 103753
+    FUNCTION_INFO: '0:'
+      No function found for match line 103753 or function line is 0
+  Match line: 103863
+    FUNCTION_INFO: '0:'
+      No function found for match line 103863 or function line is 0
+  Match line: 103874
+    FUNCTION_INFO: '0:'
+      No function found for match line 103874 or function line is 0
+  Match line: 103987
+    FUNCTION_INFO: '0:'
+      No function found for match line 103987 or function line is 0
+  Match line: 103998
+    FUNCTION_INFO: '0:'
+      No function found for match line 103998 or function line is 0
+  Match line: 104084
+    FUNCTION_INFO: '0:'
+      No function found for match line 104084 or function line is 0
+  Match line: 104095
+    FUNCTION_INFO: '0:'
+      No function found for match line 104095 or function line is 0
+  Match line: 104201
+    FUNCTION_INFO: '0:'
+      No function found for match line 104201 or function line is 0
+  Match line: 104212
+    FUNCTION_INFO: '0:'
+      No function found for match line 104212 or function line is 0
+  Match line: 104332
+    FUNCTION_INFO: '0:'
+      No function found for match line 104332 or function line is 0
+  Match line: 104343
+    FUNCTION_INFO: '0:'
+      No function found for match line 104343 or function line is 0
+  Match line: 104416
+    FUNCTION_INFO: '0:'
+      No function found for match line 104416 or function line is 0
+  Match line: 104427
+    FUNCTION_INFO: '0:'
+      No function found for match line 104427 or function line is 0
+  Match line: 106376
+    FUNCTION_INFO: '0:'
+      No function found for match line 106376 or function line is 0
+  Match line: 107148
+    FUNCTION_INFO: '0:'
+      No function found for match line 107148 or function line is 0
+  Match line: 107162
+    FUNCTION_INFO: '0:'
+      No function found for match line 107162 or function line is 0
+  Match line: 107284
+    FUNCTION_INFO: '0:'
+      No function found for match line 107284 or function line is 0
+  Match line: 107298
+    FUNCTION_INFO: '0:'
+      No function found for match line 107298 or function line is 0
+  Match line: 107429
+    FUNCTION_INFO: '0:'
+      No function found for match line 107429 or function line is 0
+  Match line: 107443
+    FUNCTION_INFO: '0:'
+      No function found for match line 107443 or function line is 0
+  Match line: 107575
+    FUNCTION_INFO: '0:'
+      No function found for match line 107575 or function line is 0
+  Match line: 107589
+    FUNCTION_INFO: '0:'
+      No function found for match line 107589 or function line is 0
+  Match line: 107713
+    FUNCTION_INFO: '0:'
+      No function found for match line 107713 or function line is 0
+  Match line: 107727
+    FUNCTION_INFO: '0:'
+      No function found for match line 107727 or function line is 0
+  Match line: 107863
+    FUNCTION_INFO: '0:'
+      No function found for match line 107863 or function line is 0
+  Match line: 107877
+    FUNCTION_INFO: '0:'
+      No function found for match line 107877 or function line is 0
+  Match line: 107985
+    FUNCTION_INFO: '0:'
+      No function found for match line 107985 or function line is 0
+  Match line: 107999
+    FUNCTION_INFO: '0:'
+      No function found for match line 107999 or function line is 0
+  Match line: 108093
+    FUNCTION_INFO: '0:'
+      No function found for match line 108093 or function line is 0
+  Match line: 108107
+    FUNCTION_INFO: '0:'
+      No function found for match line 108107 or function line is 0
+  Match line: 108223
+    FUNCTION_INFO: '0:'
+      No function found for match line 108223 or function line is 0
+  Match line: 108237
+    FUNCTION_INFO: '0:'
+      No function found for match line 108237 or function line is 0
+  Match line: 415398
+    FUNCTION_INFO: '0:'
+      No function found for match line 415398 or function line is 0
+  Match line: 415400
+    FUNCTION_INFO: '0:'
+      No function found for match line 415400 or function line is 0
+  Match line: 415405
+    FUNCTION_INFO: '0:'
+      No function found for match line 415405 or function line is 0
+  Match line: 415411
+    FUNCTION_INFO: '0:'
+      No function found for match line 415411 or function line is 0
+  Match line: 415413
+    FUNCTION_INFO: '0:'
+      No function found for match line 415413 or function line is 0
+  Match line: 415418
+    FUNCTION_INFO: '0:'
+      No function found for match line 415418 or function line is 0

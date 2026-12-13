@@ -1,0 +1,142 @@
+### URLs (from all string sets) ###
+http://120.79.152.79/update/
+http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+http://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_
+http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+http://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0
+http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+http://crl.comodoca.com/AAACertificateServices.crl04
+http://crl.comodoca.com/AAACertificateServices.crl06
+http://crl.comodo.net/AAACertificateServices.crl0
+http://crl.sectigo.com/SectigoPublicCodeSigningCAEVR36.crl0
+http://crl.sectigo.com/SectigoPublicCodeSigningRootR46.crl0
+http://crt.sectigo.com/SectigoPublicCodeSigningCAEVR36.crt0
+http://crt.sectigo.com/SectigoPublicCodeSigningRootR46.p7c0
+http://ocsp.comodoca.com0
+http://ocsp.digicert.com0
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.sectigo.com0
+http://ocsp.sectigo.com00
+http://%s/feedback.php
+http://%s/logon.php
+http://%s/modifypsd.php
+http://%s/queryprofile.php?username=%s
+http://%s/queryprofile.php?username=%s&delete=%s
+http://%s/queryprofile.php?username=%s&download=%s
+http://%s/queryprofile.php?username=%s&profile=%s
+http://%s/register.php
+http://%s/%s
+https://sectigo.com/CPS0
+http://%s/submitmacro.php
+http://%s/submitprofile.php
+
+### Network APIs ###
+0http://crl.comodo.net/AAACertificateServices.crl0
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl.comodoca.com/AAACertificateServices.crl04
+2http://crl.comodoca.com/AAACertificateServices.crl06
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+AccessData: GetFeature Failed, cmd id unmatch, Buffer[2]=%x, bBuf[2]=%x
+AccessData: GetFeature nErr=%d, nCmdID=%x
+aCKBColorDlg::GetKeyOnSameLine nNum>nKey
+AFX_WM_GETDRAGBOUNDS
+AFX_WM_ON_GET_TAB_TOOLTIP
+AFX_WM_POSTSETPREVIEWFRAME
+aSysParam_Thread start:  nSendSysParam=%d, nSyncMask=0x%x
+.?AUIDropTarget@@
+.?AVCCmdTarget@@
+.?AVCMFCTabDropTarget@@
+.?AVCMFCToolBarDropTarget@@
+.?AVCOleDropTarget@@
+.?AVDownloadProgress@@
+.?AVXDropTarget@COleDropTarget@@
+BurnScreen: send frame %d -------------
+CCmdTarget
+!! CDev3632::AccessData: package index err, cmd=0x%x, send=0x%x, in=0x%x
+!! CDev3632::AccessData: send package %d err=0x%x
+CDev3632::GetLED
+CDev3632::GetMatrix layer=%d
+CDev3632::GetOnBoard
+CDev3632::SendCMD: abort by user, cmd=0x%x
+CDev3632::SendCMD Online=0, cmd=0x%x, inx=%d, no more retry, return
+CDev3632::SendCMD Online=0, cmd=0x%x, return
+!!CDev3632::SendCMD: read err, hDev=%x, cmd=0x%x, inx=%d
+!!CDev3632::SendCMD: send err=0x%x, cmd=0x%x
+!!CDev3632::SendCMD: timeout, hDev=%x, cmd=0x%x, inx=%d
+CDev3632::SendCMD: wrong data format, cmd=0x%x, nPackageNum=%d, Buffer[3]=%d
+CDev3632::SendSelfData failed
+CDevComboFilm::GetLED
+CDevComboFilm::GetMatrix layer=%d
+CDevComboFilm::GetOnBoard
+CDevComboFilm::SendData param err, m_hDev=%x, nBytesToWrite=%d
+!! CDevComboFilm::SendData: read err, cmd=0x%x, nRet=%d, package=%d
+!! CDevComboFilm::SendData: send package %d err=0x%x
+!! CDevComboFilm::SendData: %s err, cmd=0x%x, package=%d
+CDevG5KB::AccessData_Page send package %d ok, dataUnit=%d
+CDevG5KB::AccessData_Page send this page, Buffer=%x %x %x %x %x
+CDrv3632::SendCMD ignore index(%d) for cmd(0x%x)
+CoGetClassObject
+DllGetVersion
+download
+Download DRV Err=0x%x
+Download Err=0x%x
+Download FW Err=0x%x
+DownLoadProfile
+download profile error
+download profile success
+Download %s
+Download: %s
+Error: SetupDiGetInterfaceDeviceDetail failed
+!!!Failed, Get wrong led profile data.
+FlsGetValue
+GdipBitmapGetPixel
+GdipGetAllPropertyItems
+GdipGetDC
+GdipGetGenericFontFamilySansSerif
+GdipGetImageEncoders
+GdipGetImageEncodersSize
+GdipGetImageGraphicsContext
+GdipGetImageHeight
+GdipGetImagePalette
+GdipGetImagePaletteSize
+GdipGetImagePixelFormat
+GdipGetImageWidth
+GdipGetPropertySize
+GdipImageGetFrameCount
+GdipImageGetFrameDimensionsCount
+GdipImageGetFrameDimensionsList
+GdipSaveImageToFile
+GetACP
+GetActiveWindow
+GetAsyncKeyState
+
+### Suspicious endpoints (php, cgi, api, .com, .cn) ###
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl.comodoca.com/AAACertificateServices.crl04
+2http://crl.comodoca.com/AAACertificateServices.crl06
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+:http://crl.sectigo.com/SectigoPublicCodeSigningCAEVR36.crl0{
+:http://crl.sectigo.com/SectigoPublicCodeSigningRootR46.crl0{
+:http://crt.sectigo.com/SectigoPublicCodeSigningCAEVR36.crt0#
+:http://crt.sectigo.com/SectigoPublicCodeSigningRootR46.p7c0#
+http://%s/feedback.php
+http://%s/logon.php
+http://%s/modifypsd.php
+http://%s/queryprofile.php?username=%s
+http://%s/queryprofile.php?username=%s&delete=%s
+http://%s/queryprofile.php?username=%s&download=%s
+http://%s/queryprofile.php?username=%s&profile=%s
+http://%s/register.php
+https://sectigo.com/CPS0
+http://%s/submitmacro.php
+http://%s/submitprofile.php
+Nhttp://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0 
+Qhttp://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_
+querysharemacro.php?start=%d&range=%d
+querysharemacro.php?uuid=%s
