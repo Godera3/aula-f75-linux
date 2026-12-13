@@ -1,0 +1,217 @@
+### Effect keywords (UTF-16) ###
+ActiveStart
+aSysParam_Thread start:  nSendSysParam=%d, nSyncMask=0x%x
+Audio device changed, Re StartRec
+breath_unit.txt
+CalcThread Start...
+CMusicDlg::StartMusic bStart=%d
+Could not start print job.
+CRTEffectDlg::SInitEffect_Fou flower_unit.txt not found
+CRTEffectDlg::SInitEffect_Xy wheel_unit.txt not found
+ does not match start tag '
+dStart modify psd ------
+fixon_unit.txt
+flower_unit.txt
+GradientStartDisabled
+GradientStartHighlighted
+GradientStartNormal
+GradientStartPressed
+HighlightedStart
+IDevG5MS_ServiceThread Start...
+InactiveStart
+init_audiobar: Err, %s = %x
+init_audiobar failed
+init_flower failed
+InitScreenParamThread start
+IServiceThread_3632 Start...
+IServiceThread_G5 Start...
+KeyLineStart
+NormalStart
+No start tag for end tag '
+nWheelMode=%d
+PlayThread Start...
+PressedStart
+pStart logon ------
+ReactionEffect
+RespireType
+%s\audiobar.txt
+ServiceThread_Combo(%s) Start...
+%s\flower.txt
+%s\happy.txt
+%sskins\colorwheel.png
+%s\stream_h.txt
+Start Apply: hDevice=0x%x, nFlag=0x%x, nData=0x%x
+Start capture, nDataType=%d, nFFTSize=%d
+Start check driver
+Start check FW, nLocalFwVer=%x, szUID=%s
+Start Err, hr=%x
+Start export: %s, size=%d
+StartGp
+Start import: %s, size=%d
+STARTPANEL
+Start register ------
+Start submit profile ------
+start to find wireless ----
+UpdateThread Start, UpdateType=%d, UpdatByUserClick=%d....
+UStart apply thread
+Watcher_Thread_3632 start, hDev=%x, bBT=%x
+Watcher_Thread_Mouse start, hDev=%x
+WheelMode
+wheel_unit.txt
+windmill_unit.txt
+
+### Effect keywords (ASCII) ###
+ActiveStart
+aSysParam_Thread start:  nSendSysParam=%d, nSyncMask=0x%x
+Audio device changed, Re StartRec
+breath_unit.txt
+CalcThread Start...
+CMusicDlg::StartMusic bStart=%d
+Could not start print job.
+CRTEffectDlg::SInitEffect_Fou flower_unit.txt not found
+CRTEffectDlg::SInitEffect_Xy wheel_unit.txt not found
+ does not match start tag '
+dStart modify psd ------
+fixon_unit.txt
+flower_unit.txt
+GdiplusStartup
+GetStartupInfoA
+GetStartupInfoW
+GradientStartDisabled
+GradientStartHighlighted
+GradientStartNormal
+GradientStartPressed
+HighlightedStart
+IDevG5MS_ServiceThread Start...
+InactiveStart
+init_audiobar: Err, %s = %x
+init_audiobar failed
+init_flower failed
+InitScreenParamThread start
+IServiceThread_3632 Start...
+IServiceThread_G5 Start...
+KeyLineStart
+NormalStart
+No start tag for end tag '
+nWheelMode=%d
+PlayThread Start...
+PressedStart
+pStart logon ------
+querysharemacro.php?start=%d&range=%d
+ReactionEffect
+RespireType
+%s\audiobar.txt
+ServiceThread_Combo(%s) Start...
+%s\flower.txt
+%s\happy.txt
+%sskins\colorwheel.png
+%s\stream_h.txt
+Start Apply: hDevice=0x%x, nFlag=0x%x, nData=0x%x
+Start capture, nDataType=%d, nFFTSize=%d
+Start check driver
+Start check FW, nLocalFwVer=%x, szUID=%s
+Start Err, hr=%x
+Start export: %s, size=%d
+StartGp
+Start import: %s, size=%d
+STARTPANEL
+Start register ------
+Start submit profile ------
+start to find wireless ----
+UpdateThread Start, UpdateType=%d, UpdatByUserClick=%d....
+UStart apply thread
+Watcher_Thread_3632 start, hDev=%x, bBT=%x
+Watcher_Thread_Mouse start, hDev=%x
+WheelMode
+wheel_unit.txt
+windmill_unit.txt
+!!WSAStartup failed: %d
+
+### UI feature keywords ###
+aCSettingMSDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bWired=%d
+    add macro: %s
+amacro_nr.png
+Audio device changed, Re StartRec
+.?AVCAudioClient@@
+.?AVCMacroDlg@@
+.?AVCPickMacroDlg@@
+can't find record count
+CDev3632::GetMatrix layer=%d
+CDev3632::SetMacro
+CDev3632::SetMatrix layer=%d
+CDevComboFilm::GetMatrix layer=%d
+CDevComboFilm::SetMacro
+CDevComboFilm::SetMatrix layer=%d
+CKeyDlg::OnButtonSet pMacro=%X(%s)
+CKeyDlg::OnButtonSet pNew->dwFunID=%X, pNew->dwMacroID=%X
+clrRecordBkg
+CMacroDlg
+convert record count err
+CPickMacroDlg
+Create profile failed.
+CSettingKBDlg: pHidDev->m_nVer=%x, pDev->nFwVerNeedToUpdate=%x, bForceUpdate=%x, bWired=%d
+DeleteProfile
+delete profile error
+device %d need update, inx=%d
+DownLoadProfile
+download profile error
+download profile success
+Driver need to update
+Err: bUpdateByLocal=1
+Error: CalMacroSize not implemented
+!!!Failed, Get wrong led profile data.
+find %d profile record
+ForceUpdate
+FwVerNeedToUpdate
+GetAudioData err, m_nNumSamples=%d, nChannels=%d, wBitsPerSample=%d
+GetDefaultAudioEndpoint Err, hr=%x, pDevice=%x
+Get IAudioEndpointVolume Err, hr=%x
+GetMacro failed
+GetPrivateProfileIntW
+GetPrivateProfileStringW
+GetProfileIntW
+GetUpdateRect
+!!!Get wrong led profile data, retry now.
+http://120.79.152.79/update/
+http://%s/queryprofile.php?username=%s
+http://%s/queryprofile.php?username=%s&delete=%s
+http://%s/queryprofile.php?username=%s&download=%s
+http://%s/queryprofile.php?username=%s&profile=%s
+http://%s/submitmacro.php
+http://%s/submitprofile.php
+init_audiobar: Err, %s = %x
+init_audiobar failed
+InitByMacro Err: Key %s(vk=0x%x) has no release action
+InitByMacro Err: nActionNum=%d, pMacro->nItemNum=%d
+InitByMacro: key(vk=0x%x) has no release action
+init_update_cfg
+Invaild keycode, Layer=%d, Key[%d](Major=%x, Minor=%x, Combo{modify=%x, vk1=%x, vk2=%x}, Parameter=%x), MatrixInx=%d, 
+Key[%d][%d] Set To Macro NULL
+Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d
+Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d, nMatrixInx=%d
+keyinfo_to_hardware_code can't find macro id 0x%x
+Key Layer%d ---------------------
+LayerMask
+LockWindowUpdate
+macro
+Macro(0x%X):
+MacroBufferSize
+!!!!Macro buffer too small
+Macro[%d]: addr=0x%x(%d), size=0x%x(%d include name size), name=
+Macro data: (total size=%d)
+macro download err
+MacroInsertMask
+md5 check err: szMD5=%s, pRecord->szMD5=%s
+media_player
+nAudioSize=%d, numFramesAvailable=%d
+nKeyDirty=0x%x, nMacroNum=%d, nNeedWriteMacro=%d
+nMacroBufferSize > hwParam.nMacroBufferSize
+nMacroBufferSize > sizeof(bMacro)
+nMacroNum=%d, nNeedWriteMacro=%d, nKeyDirty=0x%x, nModeNum=%d, hwParam.nMacroBufferSize=%d, nMacroBufferSize=%d
+
+### Registry keys ###
+RegOpenKeyExW
+RegOpenKeyW
+RegQueryValueExW
+RegQueryValueW
+RegSetValueExW

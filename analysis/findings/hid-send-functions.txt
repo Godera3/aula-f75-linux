@@ -1,0 +1,46 @@
+    cVar1 = HidD_SetFeature(param_3);
+    cVar1 = HidD_GetFeature(param_3,param_2,param_4 + 1);
+    cVar2 = HidD_SetFeature(iVar1,&local_204,0x17e);
+          cVar1 = HidD_SetFeature(local_220,&local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_220,&local_20c,0x208);
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+        cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+        cVar1 = HidD_SetFeature(local_218,local_20c,0x208);
+      cVar1 = HidD_GetFeature(local_218,local_20c,0x208);
+        cVar2 = HidD_SetFeature(local_21c,local_20c,0x208);
+      cVar2 = HidD_GetFeature(local_21c,local_20c,0x208);
+                cVar1 = HidD_SetFeature(local_22c,acStack_20c,0x208);
+        cVar3 = HidD_SetFeature(local_424,local_414,0x208);
+              cVar3 = HidD_GetFeature(local_424,local_414 + 0x208,0x208);
+          cVar3 = HidD_SetFeature(local_420,local_414,0x208);
+              cVar3 = HidD_GetFeature(unaff_EBP,local_414 + 0x1fc,0x208);
+        cVar3 = HidD_SetFeature(local_420,local_414,0x208);
+            cVar3 = HidD_GetFeature(unaff_EBX,local_414 + 0x1fc,0x208);
+          cVar3 = HidD_SetFeature(local_420,local_414,0x208);
+              cVar3 = HidD_GetFeature(unaff_EBP,local_414 + 0x1fc,0x208);
+          cVar4 = HidD_SetFeature(local_420,local_414,0x208);
+              cVar4 = HidD_GetFeature(unaff_EBP,local_414 + 0x1fc,0x208);
+        cVar3 = HidD_SetFeature(local_420,local_414,0x208);
+            cVar3 = HidD_GetFeature(unaff_EBX,local_414 + 0x1fc,0x208);
+        cVar3 = HidD_SetFeature(local_420,local_414,0x208);
+            cVar3 = HidD_GetFeature(unaff_EBP,local_414 + 0x1fc,0x208);
+          cVar4 = HidD_SetFeature(local_41c,local_414,0x208);
+              cVar4 = HidD_GetFeature(local_428,local_414 + 0x1fc,0x208);
+          cVar3 = HidD_SetFeature(local_41c,local_414,0x208);
+              cVar3 = HidD_GetFeature(unaff_EBP,local_414 + 0x1fc,0x208);
+FUNCTION: HidD_SetFeature @ 005ca028
+void HidD_SetFeature(void)
+  HidD_SetFeature();
+FUNCTION: HidD_GetFeature @ 005ca02e
+void HidD_GetFeature(void)
+  HidD_GetFeature();

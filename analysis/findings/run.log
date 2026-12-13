@@ -1,0 +1,29 @@
+=== Extraction started: Thu Nov 12 02:07:42 PM +04 2026 ===
+[1/8] Extracting strings...
+[2/8] PE structure and imports...
+[3/8] Network surface...
+[4/8] HID surface...
+[5/8] Feature and effect strings...
+[6/8] Config file analysis...
+[7/8] Entropy analysis...
+[8/8] Template analysis...
+=== Analysis complete: Thu Nov 12 02:07:42 PM +04 2026 ===
+=== Files written: ===
+total 6456
+drwxrwxr-x   2 gabriel gabriel    4096 Nov 12 14:07 .
+drwxr-x---+ 43 gabriel gabriel    4096 Nov 12 14:07 ..
+-rw-rw-r--   1 gabriel gabriel    4723 Nov 12 14:07 config-analysis.txt
+-rw-rw-r--   1 gabriel gabriel     398 Nov 12 14:07 entropy.txt
+-rw-rw-r--   1 gabriel gabriel    5895 Nov 12 14:07 oemdrv-features.txt
+-rw-rw-r--   1 gabriel gabriel 3095735 Nov 12 14:07 oemdrv-full.txt
+-rw-rw-r--   1 gabriel gabriel     109 Nov 12 14:07 oemdrv-hash.txt
+-rw-rw-r--   1 gabriel gabriel     613 Nov 12 14:07 oemdrv-hid.txt
+-rw-rw-r--   1 gabriel gabriel 3094882 Nov 12 14:07 oemdrv-imports.txt
+-rw-rw-r--   1 gabriel gabriel    5336 Nov 12 14:07 oemdrv-network.txt
+-rw-rw-r--   1 gabriel gabriel     729 Nov 12 14:07 oemdrv-sections.txt
+-rw-rw-r--   1 gabriel gabriel   85504 Nov 12 14:07 oemdrv-strings-8.txt
+-rw-rw-r--   1 gabriel gabriel  171352 Nov 12 14:07 oemdrv-strings.txt
+-rw-rw-r--   1 gabriel gabriel   47681 Nov 12 14:07 oemdrv-strings-utf16-8.txt
+-rw-rw-r--   1 gabriel gabriel   50926 Nov 12 14:07 oemdrv-strings-utf16.txt
+-rw-rw-r--   1 gabriel gabriel     369 Nov 12 14:07 run.log
+-rw-rw-r--   1 gabriel gabriel    1220 Nov 12 14:07 templates.txt

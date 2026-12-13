@@ -1,0 +1,9 @@
+FUNCTION: OnLButtonDown @ 005aa51f
+FUNCTION: FUN_005aa552 @ 005aa552
+undefined4 FUN_005aa552(void)
+FUNCTION: FUN_005aa558 @ 005aa558
+void FUN_005aa558(void)
+FUNCTION: HLS2Int @ 005aa58d
+FUNCTION: FUN_005aa5b5 @ 005aa5b5
+undefined ** FUN_005aa5b5(void)
+FUNCTION: CMFCCustomColorsPropertyPage @ 005aa5bb

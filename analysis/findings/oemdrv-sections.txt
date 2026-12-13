@@ -1,0 +1,15 @@
+
+/home/gabriel/aula-unpacked/app/OemDrv.exe:     file format pei-i386
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         001e02c9  00401000  00401000  00000400  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .rdata        00069f94  005e2000  005e2000  001e0800  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .data         00007200  0064c000  0064c000  0024a800  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  3 .rsrc         00018180  00673000  00673000  00251a00  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .reloc        0002f4bc  0068c000  0068c000  00269c00  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA

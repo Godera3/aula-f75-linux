@@ -1,0 +1,455 @@
+FUNCTION: FUN_004955a0 @ 004955a0
+
+undefined4 __fastcall
+FUN_004955a0(undefined1 param_1,size_t param_2,undefined4 param_3,void *param_4)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  undefined1 *unaff_ESI;
+  int iVar3;
+  
+  *unaff_ESI = 0;
+  if (param_4 == (void *)0x0) {
+    return 0;
+  }
+  *unaff_ESI = param_1;
+  _memcpy(unaff_ESI + 1,param_4,param_2);
+  iVar3 = 3;
+  do {
+    cVar1 = HidD_SetFeature(param_3);
+    if (cVar1 != '\0') {
+      return 1;
+    }
+    iVar3 = iVar3 + -1;
+    Sleep(200);
+  } while (0 < iVar3);
+  DVar2 = GetLastError();
+  (*DAT_0065e3e4)(L"SendCommand Err=%d",DVar2);
+  return 0;
+}
+
+
+
+FUNCTION: FUN_00495630 @ 00495630
+
+undefined4 __fastcall
+FUN_00495630(undefined1 param_1,undefined1 *param_2,undefined4 param_3,size_t param_4)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  void *unaff_EBX;
+  int iVar3;
+  
+  *param_2 = 0;
+  if (unaff_EBX == (void *)0x0) {
+    return 0;
+  }
+  *param_2 = param_1;
+  iVar3 = 3;
+  do {
+    cVar1 = HidD_GetFeature(param_3,param_2,param_4 + 1);
+    if (cVar1 != '\0') {
+      _memcpy(unaff_EBX,param_2 + 1,param_4);
+      return 1;
+    }
+    iVar3 = iVar3 + -1;
+    Sleep(200);
+  } while (0 < iVar3);
+  DVar2 = GetLastError();
+  (*DAT_0065e3e4)(L"GetCommand Err=%d",DVar2);
+  return 0;
+}
+
+
+
+FUNCTION: FUN_004956c0 @ 004956c0
+
+void __thiscall FUN_004956c0(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 unaff_EDI;
+  char local_414;
+  undefined4 local_413;
+  undefined1 uStack_40f;
+  undefined1 uStack_40e;
+  undefined1 uStack_40d;
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_414;
+  uStack_40f = 0;
+  uStack_40e = 0;
+  uStack_40d = 0;
+  local_414 = '\x05';
+  local_413 = 0x81;
+  _memset(local_40b,0,0x407);
+  iVar1 = FUN_004955a0(unaff_EDI,&local_414);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"GetPassword: Send Err");
+  }
+  else {
+    Sleep(*(DWORD *)(param_1 + 0x2a0));
+    _memset(local_40b,0,0x407);
+    iVar1 = FUN_00495630(unaff_EDI,7);
+    if (iVar1 == 0) {
+      (*DAT_0065e3e4)(L"GetPassword: GET Err");
+    }
+    else if (local_414 == '\x01') {
+      *param_2 = local_413;
+      *(ushort *)(param_2 + 1) = CONCAT11(uStack_40e,uStack_40f);
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_414);
+  return;
+}
+
+
+
+FUNCTION: FUN_004957c0 @ 004957c0
+
+void __fastcall FUN_004957c0(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_824 [4];
+  undefined1 local_820;
+  undefined1 local_81f;
+  undefined1 local_81e [5];
+  undefined4 local_819 [256];
+  undefined1 local_417 [1035];
+  uint local_c;
+  
+  local_c = DAT_00650674 ^ (uint)auStack_824;
+  local_820 = 3;
+  _memset(local_81e,0,0x405);
+  uVar1 = *(undefined4 *)(param_1 + 0x290);
+  local_81f = 0xb6;
+  puVar3 = local_819;
+  for (iVar2 = 0x3f; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar3 = *param_2;
+    param_2 = param_2 + 1;
+    puVar3 = puVar3 + 1;
+  }
+  *(undefined2 *)puVar3 = *(undefined2 *)param_2;
+  _memset(local_417,0,0x407);
+  FUN_004955a0(uVar1,&local_820);
+  __security_check_cookie(local_c ^ (uint)auStack_824);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495860 @ 00495860
+
+void __thiscall FUN_00495860(undefined4 *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 local_81c;
+  undefined1 local_81b;
+  undefined1 local_81a;
+  undefined1 local_819;
+  undefined1 local_818;
+  undefined1 local_817;
+  char local_814;
+  undefined1 local_813 [6];
+  undefined4 local_80d [256];
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_81c;
+  uVar1 = *(undefined4 *)(param_2 + 0x294);
+  local_81c = 0x83;
+  local_81a = 0;
+  local_819 = 0;
+  local_818 = 0;
+  local_817 = 0;
+  local_81b = 0xb6;
+  _memset(local_813,0,0x407);
+  iVar2 = FUN_004955a0(uVar1,&local_81c);
+  if (iVar2 != 0) {
+    Sleep(*(DWORD *)(param_2 + 0x2a0));
+    uVar1 = *(undefined4 *)(param_2 + 0x290);
+    _memset(local_40b,0,0x407);
+    iVar2 = FUN_00495630(uVar1,0x407);
+    if ((iVar2 != 0) && (local_814 == -0x7d)) {
+      puVar3 = local_80d;
+      for (iVar2 = 0x3f; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *param_1 = *puVar3;
+        puVar3 = puVar3 + 1;
+        param_1 = param_1 + 1;
+      }
+      *(undefined2 *)param_1 = *(undefined2 *)puVar3;
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_81c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495950 @ 00495950
+
+void __thiscall FUN_00495950(int param_1,undefined1 param_2)
+
+{
+  undefined4 uVar1;
+  void *unaff_EDI;
+  undefined1 local_814;
+  undefined1 local_813;
+  undefined1 local_812;
+  undefined1 local_811;
+  undefined1 local_810;
+  undefined1 local_80f;
+  undefined1 local_80e;
+  undefined1 local_80d [1026];
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_814;
+  local_814 = 9;
+  local_812 = 0;
+  local_811 = 0x40;
+  local_810 = 0;
+  local_80f = 0;
+  local_80e = 0;
+  _memset(local_80d,0,0x400);
+  local_813 = param_2;
+  _memcpy(local_80d,unaff_EDI,0x400);
+  uVar1 = *(undefined4 *)(param_1 + 0x290);
+  _memset(local_40b,0,0x407);
+  FUN_004955a0(uVar1,&local_814);
+  __security_check_cookie(local_4 ^ (uint)&local_814);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495a10 @ 00495a10
+
+void __fastcall FUN_00495a10(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_824 [4];
+  undefined1 local_820;
+  undefined1 local_81f;
+  undefined1 local_81e;
+  undefined1 local_81d;
+  undefined1 local_81c;
+  undefined1 local_81b;
+  undefined1 local_81a;
+  undefined4 local_819 [256];
+  undefined1 local_417 [1035];
+  uint local_c;
+  
+  local_c = DAT_00650674 ^ (uint)auStack_824;
+  local_820 = 4;
+  local_81f = 0xd4;
+  local_81e = 0;
+  local_81d = 0x40;
+  local_81c = 0;
+  local_81b = 0;
+  local_81a = 0;
+  _memset(local_819,0,0x400);
+  uVar1 = *(undefined4 *)(param_1 + 0x290);
+  puVar3 = local_819;
+  for (iVar2 = 0x100; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar3 = *param_2;
+    param_2 = param_2 + 1;
+    puVar3 = puVar3 + 1;
+  }
+  _memset(local_417,0,0x407);
+  FUN_004955a0(uVar1,&local_820);
+  __security_check_cookie(local_c ^ (uint)auStack_824);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495ad0 @ 00495ad0
+
+void __thiscall FUN_00495ad0(undefined4 *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 local_81c;
+  undefined1 local_81b;
+  undefined1 local_81a;
+  undefined1 local_819;
+  undefined1 local_818;
+  undefined1 local_817;
+  undefined1 local_813 [6];
+  undefined4 local_80d [256];
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_81c;
+  uVar1 = *(undefined4 *)(param_2 + 0x294);
+  local_81c = 0x84;
+  local_81b = 0xd4;
+  local_81a = 0;
+  local_819 = 0;
+  local_818 = 0;
+  local_817 = 0;
+  _memset(local_813,0,0x407);
+  iVar2 = FUN_004955a0(uVar1,&local_81c);
+  if (iVar2 != 0) {
+    Sleep(*(DWORD *)(param_2 + 0x2a0));
+    uVar1 = *(undefined4 *)(param_2 + 0x290);
+    _memset(local_40b,0,0x407);
+    iVar2 = FUN_00495630(uVar1,0x407);
+    if (iVar2 != 0) {
+      puVar3 = local_80d;
+      for (iVar2 = 0x100; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *param_1 = *puVar3;
+        puVar3 = puVar3 + 1;
+        param_1 = param_1 + 1;
+      }
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_81c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495bc0 @ 00495bc0
+
+void __thiscall FUN_00495bc0(int param_1,void *param_2,size_t param_3)
+
+{
+  undefined4 uVar1;
+  undefined1 local_814;
+  undefined1 local_813;
+  undefined1 local_812;
+  undefined1 local_811;
+  undefined1 local_810;
+  undefined1 local_80f;
+  undefined1 local_80e;
+  undefined1 local_80d [1026];
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_814;
+  if ((int)param_3 < 0x401) {
+    local_814 = 8;
+    local_813 = 0xb8;
+    local_812 = 0;
+    local_811 = 0x40;
+    local_810 = 0;
+    local_80f = 0;
+    local_80e = 0;
+    _memset(local_80d,0,0x400);
+    _memcpy(local_80d,param_2,param_3);
+    uVar1 = *(undefined4 *)(param_1 + 0x290);
+    _memset(local_40b,0,0x407);
+    FUN_004955a0(uVar1,&local_814);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_814);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495c90 @ 00495c90
+
+void __thiscall FUN_00495c90(int param_1,void *param_2,size_t param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 local_81c;
+  undefined1 local_81b;
+  undefined1 local_81a;
+  undefined1 local_819;
+  undefined1 local_818;
+  undefined1 local_817;
+  char local_814;
+  undefined1 local_813 [6];
+  undefined1 local_80d [1026];
+  undefined1 local_40b [1031];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_81c;
+  if ((int)param_3 < 0x401) {
+    uVar1 = *(undefined4 *)(param_1 + 0x294);
+    local_81c = 0x88;
+    local_81b = 0xb8;
+    local_81a = 0;
+    local_819 = 0;
+    local_818 = 0;
+    local_817 = 0;
+    _memset(local_813,0,0x407);
+    iVar2 = FUN_004955a0(uVar1,&local_81c);
+    if (iVar2 != 0) {
+      Sleep(*(DWORD *)(param_1 + 0x2a0));
+      uVar1 = *(undefined4 *)(param_1 + 0x290);
+      _memset(local_40b,0,0x407);
+      iVar2 = FUN_00495630(uVar1,0x407);
+      if ((iVar2 != 0) && (local_814 == -0x78)) {
+        _memcpy(param_2,local_80d,param_3);
+      }
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_81c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495da0 @ 00495da0
+
+void __fastcall FUN_00495da0(int param_1,undefined4 *param_2,undefined1 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined1 auStack_824 [4];
+  undefined1 local_820;
+  undefined1 local_81f;
+  undefined1 local_81e;
+  undefined1 local_81d;
+  undefined1 local_81c;
+  undefined1 local_81b;
+  undefined1 local_81a;
+  undefined4 local_819 [256];
+  undefined1 local_417 [1035];
+  uint local_c;
+  
+  local_c = DAT_00650674 ^ (uint)auStack_824;
+  local_820 = 5;
+  local_81e = 0;
+  local_81d = 0x40;
+  local_81c = 0;
+  local_81b = 0;
+  local_81a = 0;
+  _memset(local_819,0,0x400);
+  uVar1 = *(undefined4 *)(param_1 + 0x290);
+  local_81f = param_3;
+  puVar3 = local_819;
+  for (iVar2 = 0x100; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar3 = *param_2;
+    param_2 = param_2 + 1;
+    puVar3 = puVar3 + 1;
+  }
+  _memset(local_417,0,0x407);
+  FUN_004955a0(uVar1,&local_820);
+  __security_check_cookie(local_c ^ (uint)auStack_824);
+  return;
+}
+
+
+

@@ -1,0 +1,37 @@
+### fixon_unit.txt (Cartoon, ANSI/GBK) ###
+;每一行是一个按键单元，文件必须以ansi格式保存，按键名称不区分大小写
+;若只有某些行指定了颜色，则驱动会给未指定颜色的单元自动计算过渡色
+o:255,0,0
+9,0,i,k,l,p
+f8,8,u,j,m,<,>,;,[,-
+f7,7,y,h,n,?,',],=,f9
+f6,6,t,g,b,ralt,f10
+f5,5,r,f,v,space,fn,app,rshift,enter,|,back,f11:0,255,0
+f4,4,e,d,c,rctrl
+f3,3,w,s,x,left,up,pgup,pgdn,del,f12
+f2,2,q,a,z,alt,down,end
+f1,1,esc,~,ctrl,tab,caps,shift,k45,win,right:0,0,255
+
+
+### ET template file list ###
+total 24
+drwxrwxr-x 2 gabriel gabriel 4096 Nov 12 14:04 .
+drwxrwxr-x 4 gabriel gabriel 4096 Nov 12 14:04 ..
+-rw-rw-r-- 1 gabriel gabriel  264 Jul 10  2025 audiobar.txt
+-rw-rw-r-- 1 gabriel gabriel  233 Jul 10  2025 flower.txt
+-rw-rw-r-- 1 gabriel gabriel  209 Jul 10  2025 happy.txt
+-rw-rw-r-- 1 gabriel gabriel  262 Sep  9  2023 stream_h.txt
+
+### ET templates: zone-count per file ###
+--- audiobar.txt ---
+  lines: 10
+  zone groupings (colon-separated): 9
+--- flower.txt ---
+  lines: 9
+  zone groupings (colon-separated): 0
+--- happy.txt ---
+  lines: 4
+  zone groupings (colon-separated): 3
+--- stream_h.txt ---
+  lines: 13
+  zone groupings (colon-separated): 0

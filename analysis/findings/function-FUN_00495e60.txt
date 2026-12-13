@@ -1,0 +1,5432 @@
+FUNCTION: FUN_00495e60 @ 00495e60
+
+void __thiscall FUN_00495e60(int param_1,void *param_2,size_t param_3)
+
+{
+  int iVar1;
+  char cVar2;
+  DWORD DVar3;
+  undefined1 local_204;
+  undefined1 local_203;
+  undefined1 local_202;
+  undefined1 local_201;
+  undefined1 local_200 [508];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_204;
+  if (((param_2 != (void *)0x0) && ((int)param_3 < 0x17b)) &&
+     (iVar1 = *(int *)(param_1 + 0x298), iVar1 != 0)) {
+    local_204 = 8;
+    local_203 = 10;
+    local_202 = 0x7a;
+    local_201 = 1;
+    _memset(local_200,0,0x1fc);
+    _memcpy(local_200,param_2,param_3);
+    cVar2 = HidD_SetFeature(iVar1,&local_204,0x17e);
+    if (cVar2 == '\0') {
+      DVar3 = GetLastError();
+      (*DAT_0065e3e4)(L"SendMusicData Err=0x%x",DVar3);
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_204);
+  return;
+}
+
+
+
+FUNCTION: FUN_00495f20 @ 00495f20
+
+uint FUN_00495f20(uint *param_1)
+
+{
+  byte bVar1;
+  char cVar2;
+  uint uVar3;
+  uint uVar4;
+  byte bVar5;
+  undefined8 uVar6;
+  uint uStack_4;
+  
+  uVar3 = (int)*param_1 >> 0x18 & 0xff;
+  uVar4 = *param_1 & 0xffffff;
+  uStack_4 = 0;
+  if (uVar3 == 1) {
+    switch(uVar4) {
+    case 0x11:
+      return 0xf0000007;
+    case 0x12:
+      return 0xf2000007;
+    case 0x13:
+      return 0xf1000007;
+    case 0x14:
+      return 0xf3000007;
+    case 0x15:
+      return 0xf4000007;
+    }
+  }
+  else if ((uVar3 == 4) || (uVar3 == 3)) {
+    switch(uVar4) {
+    case 0x21:
+switchD_0049605c_caseD_88:
+      return 0x83010004;
+    case 0x22:
+switchD_0049605c_caseD_89:
+      return 0xcd000004;
+    case 0x23:
+switchD_0049605c_caseD_8a:
+      return 0xb7000004;
+    case 0x24:
+switchD_0049605c_caseD_8b:
+      return 0xb6000004;
+    case 0x25:
+switchD_0049605c_caseD_8c:
+      return 0xb5000004;
+    case 0x26:
+switchD_0049605c_caseD_8d:
+      return 0xe9000004;
+    case 0x27:
+switchD_0049605c_caseD_8e:
+      return 0xea000004;
+    case 0x28:
+switchD_0049605c_caseD_8f:
+      return 0xe2000004;
+    case 0x29:
+      return 0x6f000004;
+    case 0x2a:
+      return 0x70000004;
+    case 0x30:
+      return 0x8a010004;
+    case 0x31:
+switchD_0049605c_caseD_99:
+      return 0x92010004;
+    case 0x32:
+switchD_0049605c_caseD_9a:
+      return 0x94010004;
+    case 0x33:
+      return 0x21020004;
+    case 0x34:
+switchD_0049605c_caseD_9b:
+      return 0x23020004;
+    case 0x35:
+      return 0x24020004;
+    case 0x36:
+      return 0x25020004;
+    case 0x37:
+      return 0x26020004;
+    case 0x38:
+      return 0x27020004;
+    case 0x39:
+      return 0x2a020004;
+    }
+  }
+  else {
+    if (uVar3 == 2) {
+      bVar1 = (byte)param_1[1];
+      if (bVar1 == 0) {
+        if (*(char *)((int)param_1 + 5) == -6) {
+          return 0x20;
+        }
+        if (*(char *)((int)param_1 + 5) == -5) {
+          return 0x20010000;
+        }
+      }
+      else if (*(char *)((int)param_1 + 5) == '\0') {
+        switch(bVar1) {
+        case 1:
+          return 0xe0000006;
+        case 2:
+          return 0xe1000006;
+        default:
+          return 0;
+        case 4:
+          return 0xe2000006;
+        case 8:
+        case 0x80:
+          return 0xe3000006;
+        case 0x10:
+          return 0xe4000006;
+        case 0x20:
+          return 0xe5000006;
+        case 0x40:
+          return 0xe6000006;
+        }
+      }
+      switch(*(undefined1 *)((int)param_1 + 5)) {
+      case 0x88:
+        goto switchD_0049605c_caseD_88;
+      case 0x89:
+        goto switchD_0049605c_caseD_89;
+      case 0x8a:
+        goto switchD_0049605c_caseD_8a;
+      case 0x8b:
+        goto switchD_0049605c_caseD_8b;
+      case 0x8c:
+        goto switchD_0049605c_caseD_8c;
+      case 0x8d:
+        goto switchD_0049605c_caseD_8d;
+      case 0x8e:
+        goto switchD_0049605c_caseD_8e;
+      case 0x8f:
+        goto switchD_0049605c_caseD_8f;
+      default:
+        uVar3 = FUN_00482180();
+        bVar5 = (bVar1 & 1) != 0;
+        if ((bVar1 & 2) != 0) {
+          bVar5 = bVar5 | 2;
+        }
+        if ((bVar1 & 4) != 0) {
+          bVar5 = bVar5 | 4;
+        }
+        if ((bVar1 & 8) != 0) {
+          bVar5 = bVar5 | 8;
+        }
+        if ((bVar1 & 0x10) != 0) {
+          bVar5 = bVar5 | 0x10;
+        }
+        if ((bVar1 & 0x20) != 0) {
+          bVar5 = bVar5 | 0x20;
+        }
+        if ((bVar1 & 0x40) != 0) {
+          bVar5 = bVar5 | 0x40;
+        }
+        if ((char)bVar1 < '\0') {
+          bVar5 = bVar5 | 0x80;
+        }
+        return ((uVar3 & 0xff) << 8 | (uint)bVar5) << 0x10;
+      case 0x99:
+        goto switchD_0049605c_caseD_99;
+      case 0x9a:
+        goto switchD_0049605c_caseD_9a;
+      case 0x9b:
+        goto switchD_0049605c_caseD_9b;
+      }
+    }
+    if (uVar3 == 5) {
+      uVar6 = FUN_00479f30();
+      if ((int)uVar6 != 0) {
+        cVar2 = *(char *)((int)param_1 + 0xf);
+        if (cVar2 == '\0') {
+          return 0x10010;
+        }
+        if (cVar2 != '\x02') {
+          if (cVar2 == '\x01') {
+            uStack_4 = 0x2000000;
+          }
+          return (uStack_4 >> 0x18) << 0x10 | 0x10;
+        }
+        return 0x40010;
+      }
+      (*DAT_0065e3e4)(L"keyinfo_to_hardware_code can\'t find macro id 0x%x",
+                      (int)((ulonglong)uVar6 >> 0x20));
+    }
+    else if (uVar3 == 6) {
+      switch(uVar4) {
+      case 0x43:
+        return 0x1d010000;
+      case 0x48:
+        return 0x16010000;
+      case 0x51:
+        return 0x3d040000;
+      case 0x52:
+        return 0xf080000;
+      case 0x54:
+        return 0x15080000;
+      case 0x55:
+        return 0x7080000;
+      case 0x56:
+        return 0x2e010000;
+      case 0x57:
+        return 0x2d010000;
+      case 0x5a:
+        return 0x4c050000;
+      case 0xa2:
+        return 0;
+      }
+    }
+    else {
+      if (uVar3 == 9) {
+        if (uVar4 != 0) {
+          uVar3 = FUN_00468420();
+          return uVar3;
+        }
+LAB_00496263:
+        return param_1[2];
+      }
+      if (uVar3 == 8) {
+        if (uVar4 == 0xa2) {
+          return 0;
+        }
+        if (uVar4 == 0xad) goto LAB_00496263;
+      }
+    }
+  }
+  return 0xffffffff;
+}
+
+
+
+FUNCTION: FUN_004964e0 @ 004964e0
+
+void FUN_004964e0(int param_1,void *param_2)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  byte bVar3;
+  int iVar4;
+  byte bVar5;
+  uint uVar6;
+  ushort *puVar7;
+  int iVar8;
+  bool bVar9;
+  void *local_20c;
+  int local_208;
+  byte local_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_20c;
+  local_20c = param_2;
+  if ((param_1 == 0) || (param_2 == (void *)0x0)) {
+    __security_check_cookie(local_4 ^ (uint)&local_20c);
+    return;
+  }
+  _memset(local_204 + 1,0,0x1ff);
+  local_204[0] = 0;
+  local_204[1] = 1;
+  iVar8 = 2;
+  if (0 < *(int *)(param_1 + 0x58)) {
+    local_208 = 0;
+    puVar7 = (ushort *)(param_1 + 0x5c);
+    do {
+      uVar1 = *puVar7;
+      local_208 = local_208 + 1;
+      if (uVar1 == 0) break;
+      uVar2 = *(uint *)(puVar7 + 2);
+      if (uVar2 < 0x80) {
+        bVar9 = SBORROW4(iVar8,0x7e);
+        iVar4 = -0x7e;
+      }
+      else {
+        bVar9 = SBORROW4(iVar8,0x7a);
+        iVar4 = -0x7a;
+      }
+      if (bVar9 == iVar8 + iVar4 < 0) break;
+      if (puVar7[1] == 0) {
+        local_204[iVar8] = 0x80;
+      }
+      else {
+        local_204[iVar8] = 0;
+      }
+      switch(uVar1) {
+      case 0x10:
+      case 0xa0:
+        bVar5 = 0xe1;
+        break;
+      case 0x11:
+      case 0xa2:
+        bVar5 = 0xe0;
+        break;
+      case 0x12:
+      case 0xa4:
+        bVar5 = 0xe2;
+        break;
+      default:
+        iVar4 = 0;
+        do {
+          if ((byte)(&DAT_0061a289)[iVar4 * 2] == uVar1) {
+            bVar5 = (&DAT_0061a288)[iVar4 * 2];
+            goto LAB_00496616;
+          }
+          iVar4 = iVar4 + 1;
+        } while (iVar4 < 0x73);
+        bVar5 = 0;
+LAB_00496616:
+        if (bVar5 != 0) break;
+        (*DAT_0065e3e4)(L"StMacro_To_HdMacro: get wrong hid");
+        goto LAB_00496680;
+      case 0x5b:
+        bVar5 = 0xe3;
+        break;
+      case 0x5c:
+        bVar5 = 0xe7;
+        break;
+      case 0xa1:
+        bVar5 = 0xe5;
+        break;
+      case 0xa3:
+        bVar5 = 0xe4;
+        break;
+      case 0xa5:
+        bVar5 = 0xe6;
+        break;
+      case 0xf0:
+        bVar5 = 0xf0;
+        break;
+      case 0xf1:
+        bVar5 = 0xf1;
+        break;
+      case 0xf2:
+        bVar5 = 0xf2;
+      }
+      if (uVar2 < 0x80) {
+        if (uVar2 < 4) {
+          local_204[iVar8] = local_204[iVar8] | 3;
+          local_204[iVar8 + 1] = bVar5;
+          iVar8 = iVar8 + 2;
+        }
+        else {
+          local_204[iVar8] = local_204[iVar8] | (byte)puVar7[2];
+          local_204[iVar8 + 1] = bVar5;
+          iVar8 = iVar8 + 2;
+        }
+      }
+      else {
+        uVar6 = uVar2 / 100 & 0xffff;
+        bVar3 = (byte)((ulonglong)uVar2 % 100);
+        if (bVar3 < 3) {
+          bVar3 = 3;
+        }
+        local_204[iVar8] = local_204[iVar8] | bVar3;
+        local_204[iVar8 + 1] = bVar5;
+        local_204[iVar8 + 2] = 0;
+        local_204[iVar8 + 3] = 3;
+        local_204[iVar8 + 4] = (byte)(uVar6 >> 8);
+        local_204[iVar8 + 5] = (byte)uVar6;
+        iVar8 = iVar8 + 6;
+      }
+LAB_00496680:
+      puVar7 = puVar7 + 6;
+    } while (local_208 < *(int *)(param_1 + 0x58));
+  }
+  _memcpy(local_20c,local_204,0x80);
+  __security_check_cookie(local_4 ^ (uint)&local_20c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00496800 @ 00496800
+
+void __thiscall FUN_00496800(int *param_1,undefined4 param_2)
+
+{
+  (**(code **)(*param_1 + 0x9c))(param_2,0);
+  return;
+}
+
+
+
+FUNCTION: FUN_00496820 @ 00496820
+
+/* WARNING: Function: __alloca_probe replaced with injection: alloca_probe */
+
+void __fastcall
+FUN_00496820(undefined4 param_1,int *param_2,int *param_3,int param_4,undefined4 *param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  int *extraout_ECX;
+  int *piVar6;
+  byte *pbVar7;
+  undefined4 *puVar8;
+  undefined4 *puVar9;
+  undefined8 uVar10;
+  byte *pbStack_1428;
+  int *local_1424;
+  int iStack_1420;
+  undefined1 *puStack_141c;
+  int *local_1418;
+  int *piStack_1414;
+  int *local_1410;
+  undefined4 *local_140c;
+  void *local_1408;
+  undefined4 local_1404;
+  int aiStack_11f4 [124];
+  undefined1 auStack_1004 [4096];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&pbStack_1428;
+  local_140c = param_5;
+  iVar2 = *(int *)(param_3[4] + 0x24);
+  local_1418 = param_3;
+  local_1410 = param_2;
+  _memset(&local_1404,0,0x400);
+  local_1424 = (int *)(uint)*(byte *)(iVar2 + 0x2f93);
+  (*DAT_0065e3e4)(L"FillMatrix (nMatrixNum=%d, nMaxFnNum=%d, bSyncKB=%d) ---------------------------------------"
+                  ,0x84,local_1424,1);
+  if (param_3[0xa4] != 0) {
+    iVar1 = FUN_00495ad0(param_3);
+    if ((iVar1 == 0) && (DAT_00659b10 == 0)) {
+      FUN_00449770(L"Read matrix err, bSyncKB=1");
+      goto LAB_00496b81;
+    }
+    (*DAT_0065e3e4)(L"Matrix (Load)-------------------------");
+    FUN_00496ba0();
+    Sleep(0x1e);
+  }
+  piVar6 = (int *)(param_4 + 0x38);
+  iVar1 = 0;
+  pbVar7 = (byte *)(iVar2 + 0x24);
+  pbStack_1428 = pbVar7;
+  piStack_1414 = piVar6;
+  do {
+    if (*piVar6 != 0) {
+      iVar2 = (**(code **)(*local_1418 + 0x98))(piVar6,0);
+      uVar4 = (uint)*pbVar7;
+      if ((iVar2 == -1) || (0x83 < uVar4)) {
+        FUN_00449770(L"Get Invaild keycode, key index=%d, MatrixInx=%d",iVar1,uVar4);
+      }
+      else if (*(char *)(&local_1404 + uVar4) == '\x02') {
+        iVar5 = (int)*(char *)((int)&local_1404 + uVar4 * 4 + 3);
+        if ((-1 < iVar5) && (iVar5 < (int)local_1424)) {
+          aiStack_11f4[iVar5] = iVar2;
+        }
+      }
+      else {
+        (&local_1404)[uVar4] = iVar2;
+      }
+    }
+    iVar1 = iVar1 + 1;
+    piVar6 = piVar6 + 4;
+    pbVar7 = pbVar7 + 0x10;
+  } while (iVar1 < 0x84);
+  _memset(auStack_1004,0,0x1000);
+  iVar1 = 0;
+  puStack_141c = auStack_1004;
+  iStack_1420 = 0;
+  iVar2 = 1;
+  local_1424 = piStack_1414;
+  do {
+    if (*(char *)((int)local_1424 + 3) != '\x05') goto LAB_00496b0e;
+    iVar5 = local_1424[1];
+    iVar3 = DAT_006709a8;
+    if (iVar5 != -0xff00) {
+      if (*(int *)(DAT_006709a8 + 0x10) != 0) {
+        for (piVar6 = *(int **)(*(int *)(DAT_006709a8 + 0x10) + 0x10); piVar6 != (int *)0x0;
+            piVar6 = (int *)piVar6[1]) {
+          iVar3 = *piVar6;
+          if (iVar3 != 0) {
+            if (*(int *)(iVar3 + 4) == iVar5) goto LAB_00496a0e;
+            if (*(int *)(iVar3 + 0x10) != 0) {
+              uVar10 = FUN_00479c80(*(int *)(iVar3 + 0x10),iVar5);
+              iVar5 = (int)((ulonglong)uVar10 >> 0x20);
+              iVar3 = (int)uVar10;
+              piVar6 = extraout_ECX;
+              if (iVar3 != 0) goto LAB_00496a12;
+            }
+          }
+        }
+      }
+      iVar3 = 0;
+    }
+LAB_00496a0e:
+    if (iVar3 == 0) {
+LAB_00496a19:
+      (*DAT_0065e3e4)(L"Key[%d][%d] Set To Macro NULL",0,iVar1);
+    }
+    else {
+LAB_00496a12:
+      iVar5 = *(int *)(iVar3 + 0x14);
+      if (iVar5 == 0) goto LAB_00496a19;
+      uVar4 = (uint)*pbStack_1428;
+      (*DAT_0065e3e4)(L"Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d, nMatrixInx=%d",0,
+                      iVar1,iVar5 + 0x14,*(undefined4 *)(iVar5 + 4),*(undefined4 *)(iVar5 + 0x50),
+                      uVar4);
+      if (uVar4 < 0x84) {
+        if (*(int *)(iVar5 + 0x50) < 1) {
+          if (0x20 < iVar2) {
+            (*DAT_0065e3e4)(L"Err: no buffer id to assign!!");
+            goto LAB_00496b0e;
+          }
+          *(int *)(iVar5 + 0x50) = iVar2;
+          iVar2 = iVar2 + 1;
+          (*DAT_0065e3e4)(L"New assign bufferID= %d",*(undefined4 *)(iVar5 + 0x50));
+          (**(code **)(*local_1418 + 0x9c))(iVar5,puStack_141c);
+          puStack_141c = puStack_141c + 0x80;
+          iStack_1420 = iStack_1420 + 1;
+        }
+        if ((char)(&local_1404)[uVar4] == '\x02') {
+          uVar4 = ((int)(&local_1404)[uVar4] >> 0x18) + 0x84;
+        }
+        iVar5 = *(int *)(iVar5 + 0x50);
+        *(undefined1 *)((int)&local_1404 + uVar4 * 4 + 3) = 0;
+        (&local_1404)[uVar4] = (&local_1404)[uVar4] | iVar5 * 0x1000000 - 0x1000000U;
+        (*DAT_0065e3e4)(L"Matrix[%d][%d] = 0x%08x",0,uVar4,(&local_1404)[uVar4]);
+      }
+      else {
+        MessageBoxW((HWND)0x0,L"Matrix inx warning",L"Warning",0);
+      }
+    }
+LAB_00496b0e:
+    iVar5 = iStack_1420;
+    pbStack_1428 = pbStack_1428 + 0x10;
+    iVar1 = iVar1 + 1;
+    local_1424 = local_1424 + 4;
+  } while (iVar1 < 0x84);
+  puVar8 = &local_1404;
+  puVar9 = local_140c;
+  for (iVar2 = 0x100; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar9 = *puVar8;
+    puVar8 = puVar8 + 1;
+    puVar9 = puVar9 + 1;
+  }
+  if ((0 < iStack_1420) &&
+     (_memcpy(local_1408,auStack_1004,iStack_1420 << 7), local_1410 != (int *)0x0)) {
+    *local_1410 = iVar5;
+  }
+  if (DAT_006709a8 != 0) {
+    FUN_00479f60(*(undefined4 *)(DAT_006709a8 + 0x10));
+  }
+LAB_00496b81:
+  __security_check_cookie(local_4 ^ (uint)&pbStack_1428);
+  return;
+}
+
+
+
+FUNCTION: FUN_00496ba0 @ 00496ba0
+
+void FUN_00496ba0(void)
+
+{
+  int iVar1;
+  int in_EAX;
+  int unaff_EDI;
+  
+  if (DAT_0065e3e0 != 0) {
+    iVar1 = (uint)*(byte *)(*(int *)(*(int *)(in_EAX + 0x10) + 0x24) + 0x2f93) * 4;
+    (*DAT_0065e3e4)(L"Key Matrix----------------------------");
+    FUN_00407e70();
+    (*DAT_0065e3e4)(L"Fn Matrix (Single key func)----------------------------");
+    FUN_00407e70(unaff_EDI + 0x210,iVar1,0x28,4);
+    (*DAT_0065e3e4)(L"Fn Matrix (Fn Combo key func)----------------------------");
+    FUN_00407e70(iVar1 + 0x210 + unaff_EDI,iVar1,0x28,4);
+  }
+  return;
+}
+
+
+
+FUNCTION: FUN_00496c20 @ 00496c20
+
+undefined4 FUN_00496c20(int param_1,int param_2)
+
+{
+  int iVar1;
+  byte bVar2;
+  char cVar3;
+  int iVar4;
+  int in_EAX;
+  int iVar5;
+  byte bVar6;
+  byte *pbVar7;
+  byte *pbVar8;
+  int local_4;
+  
+  iVar4 = *(int *)(*(int *)(in_EAX + 0x10) + 0x24);
+  bVar2 = *(byte *)(param_1 + 0x243c);
+  iVar5 = iVar4 + 0x18;
+  *(bool *)(param_2 + 4) = *(byte *)(iVar4 + 0x2ebc) == bVar2;
+  iVar1 = iVar4 + 0x2fd4 + (uint)bVar2 * 0x28;
+  *(undefined1 *)(param_2 + 5) = *(undefined1 *)(iVar1 + 2);
+  local_4 = 0;
+  *(char *)(param_2 + 6) = *(char *)(iVar4 + 0x2f8e) + *(char *)(param_1 + 0x2440);
+  *(undefined1 *)(param_2 + 0x15) = 0xff;
+  *(undefined1 *)(param_2 + 0x14) = 0xff;
+  if (*(char *)(iVar4 + 0x2f91) != '\0') {
+    pbVar7 = (byte *)(param_2 + 0x16);
+    pbVar8 = (byte *)(param_1 + 0x2f88);
+    do {
+      bVar2 = *(byte *)(pbVar8[1] + 0x2e10 + iVar5);
+      cVar3 = *(char *)(*pbVar8 + 0x2df0 + iVar5);
+      if (pbVar8[2] == 0) {
+        bVar6 = pbVar8[3];
+      }
+      else {
+        bVar6 = *(byte *)(iVar4 + 0x2fa1);
+      }
+      *pbVar7 = bVar6;
+      if (*(char *)(iVar1 + 5) != '\0') {
+        bVar6 = bVar6 & 0xf;
+        if (pbVar8[3] == 2) {
+          bVar6 = bVar6 | 0x80;
+        }
+        *pbVar7 = bVar6;
+      }
+      pbVar7[1] = cVar3 << 4 | bVar2 & 0xf;
+      local_4 = local_4 + 1;
+      pbVar7 = pbVar7 + 2;
+      pbVar8 = pbVar8 + 0x24;
+    } while (local_4 < (int)(uint)*(byte *)(iVar4 + 0x2f91));
+  }
+  if (*(char *)(iVar4 + 0x2da4) != '\0') {
+    if (*(short *)(param_1 + 0x333c) != 0) {
+      *(undefined1 *)(param_2 + 0x11) = 0xff;
+      return 1;
+    }
+    *(undefined1 *)(param_2 + 0x11) =
+         *(undefined1 *)(*(ushort *)(param_1 + 0x333e) + 0x2dd4 + iVar5);
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00496d40 @ 00496d40
+
+/* WARNING: Function: __alloca_probe replaced with injection: alloca_probe */
+
+void __thiscall
+FUN_00496d40(int *param_1,int param_2,HWND param_3,UINT param_4,uint param_5,undefined4 param_6)
+
+{
+  byte bVar1;
+  byte bVar2;
+  undefined4 uVar3;
+  BOOL BVar4;
+  int *piVar5;
+  int iVar6;
+  DWORD DVar7;
+  int iVar8;
+  uint uVar9;
+  int iVar10;
+  undefined4 *puVar11;
+  undefined4 *puVar12;
+  bool bVar13;
+  int *piStack_1cbc;
+  int *local_1cb8;
+  int iStack_1cb4;
+  int *piStack_1cb0;
+  int iStack_1cac;
+  uint uStack_1ca8;
+  HWND local_1ca4;
+  int iStack_1ca0;
+  int local_1c9c;
+  int iStack_1c98;
+  int iStack_1c94;
+  undefined4 uStack_1c90;
+  uint uStack_1c8c;
+  undefined4 auStack_1c88 [4];
+  undefined1 uStack_1c78;
+  undefined1 auStack_1c77 [7];
+  undefined1 auStack_1c70 [248];
+  undefined1 uStack_1b78;
+  undefined1 auStack_1b77 [20];
+  undefined1 auStack_1b63 [1003];
+  undefined4 uStack_1778;
+  int aiStack_16fa [442];
+  undefined4 uStack_1010;
+  uint local_c;
+  
+  local_c = DAT_00650674 ^ (uint)&piStack_1cbc;
+  local_1c9c = param_2;
+  local_1ca4 = param_3;
+  local_1cb8 = param_1;
+  if (((param_2 == 0) || (*(int *)(param_2 + 4) == 0)) || (param_1[4] == 0)) {
+    __security_check_cookie(local_c ^ (uint)&piStack_1cbc);
+    return;
+  }
+  BVar4 = IsWindow(param_3);
+  if (BVar4 == 0) {
+    param_3 = (HWND)0x0;
+    local_1ca4 = (HWND)0x0;
+  }
+  (*DAT_0065e3e4)(L"CDev916KB::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, nFw=%d",param_3,param_5,
+                  param_6,*(undefined4 *)(param_1[4] + 0x18));
+  iVar8 = *(int *)(param_1[4] + 0x24);
+  uStack_1c90 = 0;
+  iStack_1cb4 = DAT_00659b10;
+  if (local_1ca4 != (HWND)0x0) {
+    PostMessageW(local_1ca4,param_4,0x14,0);
+  }
+  param_1[7] = 1;
+  Sleep(0x1e);
+  if ((param_5 & 1) != 0) {
+    uStack_1b78 = 0;
+    _memset(auStack_1b77,0,0x3ff);
+    uStack_1010._0_1_ = 0;
+    _memset((void *)((int)&uStack_1010 + 1),0,0xfff);
+    puVar11 = &uStack_1010;
+    auStack_1c88[0] = 0xdc;
+    auStack_1c88[1] = 0xe0;
+    auStack_1c88[2] = 0xe4;
+    auStack_1c88[3] = 0xe8;
+    piStack_1cbc = (int *)0x0;
+    piStack_1cb0 = (int *)FUN_00496820(param_1,local_1c9c,&uStack_1b78);
+    if (piStack_1cb0 == (int *)0x0) {
+      (*DAT_0065e3e4)(L"FillMatrix Err");
+      if (iStack_1cb4 == 0) goto LAB_0049759b;
+    }
+    else if (0 < (int)piStack_1cbc) {
+      piVar5 = (int *)((int)((int)piStack_1cbc + ((int)piStack_1cbc >> 0x1f & 7U)) >> 3);
+      uVar9 = (uint)piStack_1cbc & 0x80000007;
+      bVar13 = uVar9 == 0;
+      if ((int)uVar9 < 0) {
+        bVar13 = (uVar9 - 1 | 0xfffffff8) == 0xffffffff;
+      }
+      if (!bVar13) {
+        piVar5 = (int *)((int)piVar5 + 1);
+      }
+      iStack_1cac = 0;
+      piStack_1cbc = piVar5;
+      if (0 < (int)piVar5) {
+        do {
+          uVar3 = auStack_1c88[iStack_1cac];
+          (*DAT_0065e3e4)(L"Macro(0x%X):",uVar3);
+          FUN_00407cd0(puVar11,0x200,0x80,0);
+          iVar6 = FUN_00495da0(uVar3);
+          if (iVar6 == 0) {
+            DVar7 = GetLastError();
+            (*DAT_0065e3e4)(L"SetMacroData(%x) error, err=0x%x",uVar3,DVar7);
+            param_1 = local_1cb8;
+            if (iStack_1cb4 == 0) goto LAB_0049759b;
+          }
+          puVar11 = puVar11 + 0x100;
+          Sleep(0x32);
+          iStack_1cac = iStack_1cac + 1;
+        } while (iStack_1cac < (int)piStack_1cbc);
+      }
+    }
+    (*DAT_0065e3e4)(L"Matrix (Save)-------------------------");
+    piVar5 = local_1cb8;
+    FUN_00496ba0();
+    if ((piStack_1cb0 != (int *)0x0) && (iVar6 = FUN_00495a10(), iVar6 == 0)) {
+      DVar7 = GetLastError();
+      (*DAT_0065e3e4)(L"SetKeyMatrix error, err=0x%x",DVar7);
+      param_1 = local_1cb8;
+      if (iStack_1cb4 == 0) goto LAB_0049759b;
+    }
+    Sleep(0x32);
+    param_2 = local_1c9c;
+    param_1 = piVar5;
+  }
+  uStack_1c78 = 0;
+  _memset(auStack_1c77,0,0xfd);
+  uStack_1ca8 = (uint)((uint)*(byte *)(iVar8 + 0x2ebc) == *(uint *)(param_2 + 0x243c));
+  uStack_1c8c = param_5 & 2;
+  if (uStack_1c8c != 0) {
+    Sleep(0x1e);
+    iVar6 = FUN_00495860(param_1);
+    if (iVar6 == 0) {
+      if (iStack_1cb4 == 0) goto LAB_0049759b;
+    }
+    else if (DAT_0065e3e0 != 0) {
+      FUN_00407cd0(&uStack_1c78,8,0x20,L"Cfg(Load-Global): ");
+      FUN_00407cd0(auStack_1c70,0x7b,8,L"Cfg(Load-Pro1): ");
+    }
+    FUN_00496c20(param_2,auStack_1c70);
+    if ((uStack_1ca8 == 0) && ((param_5 & 0x40) != 0)) {
+      uStack_1b78 = 0;
+      _memset(auStack_1b77,0,0x3ff);
+      piStack_1cb0 = (int *)(uint)*(byte *)(iVar8 + 0x2f91);
+      iVar6 = 0;
+      if (piStack_1cb0 != (int *)0x0) {
+        puVar11 = (undefined4 *)(param_2 + 0x2f90);
+        piStack_1cbc = piStack_1cb0;
+        do {
+          uVar3 = puVar11[-1];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = *puVar11;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 3] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 3] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6 + 3] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = puVar11[1];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 6] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 6] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6 + 6] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = puVar11[2];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 9] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 9] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6 + 9] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = puVar11[3];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 0xc] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 0xc] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6 + 0xc] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = puVar11[4];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 0xf] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 0xf] = (char)((uint)uVar3 >> 8);
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f9a) + iVar6 + 0xf] = (char)((uint)uVar3 >> 0x10);
+          uVar3 = puVar11[5];
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f98) + iVar6 + 0x12] = (char)uVar3;
+          auStack_1b63[(uint)*(byte *)(iVar8 + 0x2f99) + iVar6 + 0x12] = (char)((uint)uVar3 >> 8);
+          iVar10 = (uint)*(byte *)(iVar8 + 0x2f9a) + iVar6;
+          iVar6 = iVar6 + 0x15;
+          puVar11 = puVar11 + 9;
+          piStack_1cbc = (int *)((int)piStack_1cbc + -1);
+          auStack_1b63[iVar10 + 0x12] = (char)((uint)uVar3 >> 0x10);
+        } while (piStack_1cbc != (int *)0x0);
+        piStack_1cbc = (int *)0x0;
+        param_1 = local_1cb8;
+      }
+      iVar6 = ((int)piStack_1cb0 + 1) * 0x15;
+      FUN_00407e70(&uStack_1b78,iVar6,0x15,3);
+      Sleep(0x14);
+      iVar6 = (**(code **)(*param_1 + 0x7c))(&uStack_1b78,iVar6);
+      if ((iVar6 == 0) && ((*DAT_0065e3e4)(L"SetLedRgbTab error"), iStack_1cb4 == 0))
+      goto LAB_0049759b;
+      Sleep(100);
+    }
+  }
+  if (((param_5 & 0x10) != 0) && (uStack_1ca8 != 0)) {
+    piStack_1cb0 = (int *)(uint)*(byte *)(iVar8 + 0x2f9d);
+    bVar1 = *(byte *)(iVar8 + 0x2f9b);
+    bVar2 = *(byte *)(iVar8 + 0x2f9c);
+    uStack_1778._0_1_ = 0;
+    _memset((void *)((int)&uStack_1778 + 1),0,0x761);
+    iStack_1cac = 0;
+    param_1 = local_1cb8;
+    if (*(char *)(iVar8 + 0x2f8c) != '\0') {
+      piStack_1cbc = aiStack_16fa;
+      uStack_1ca8 = (int)&uStack_1778 + (int)piStack_1cb0 * 0x7e;
+      iStack_1c98 = (int)&uStack_1778 + (uint)bVar2 * 0x7e;
+      iStack_1ca0 = (int)&uStack_1778 + (uint)bVar1 * 0x7e;
+      iStack_1c94 = 0x912;
+      do {
+        iVar6 = 0;
+        piVar5 = (int *)(iVar8 + 0x18);
+        if (0 < *(int *)(iVar8 + 0x2d28)) {
+          do {
+            if (*piVar5 != 0) {
+              uVar9 = (uint)*(byte *)((int)piVar5 + 0xd);
+              uVar3 = *(undefined4 *)(local_1c9c + (iStack_1c94 + iVar6) * 4);
+              if ((int)uVar9 < local_1cb8[0xaa]) {
+                *(char *)(iStack_1ca0 + uVar9) = (char)uVar3;
+                *(char *)(iStack_1c98 + uVar9) = (char)((uint)uVar3 >> 8);
+                *(char *)(uStack_1ca8 + uVar9) = (char)((uint)uVar3 >> 0x10);
+              }
+            }
+            iVar6 = iVar6 + 1;
+            piStack_1cb0 = piVar5 + 4;
+            piVar5 = piStack_1cb0;
+          } while (iVar6 < *(int *)(iVar8 + 0x2d28));
+        }
+        if (DAT_0065e3e0 != 0) {
+          (*DAT_0065e3e4)(L"ColorGroup[%d]: ",iStack_1cac);
+          piVar5 = piStack_1cbc;
+          FUN_00407cd0((int)piStack_1cbc + -0x7e,0x40,0,0);
+          FUN_00407cd0(piVar5,0x40,0,0);
+          FUN_00407cd0((int)piVar5 + 0x7e,0x40,0,0);
+        }
+        Sleep(0x1e);
+        _memset((void *)((int)&uStack_1010 + 1),0,0x7ff);
+        puVar11 = &uStack_1778;
+        puVar12 = &uStack_1010;
+        for (iVar6 = 0x1d8; iVar6 != 0; iVar6 = iVar6 + -1) {
+          *puVar12 = *puVar11;
+          puVar11 = puVar11 + 1;
+          puVar12 = puVar12 + 1;
+        }
+        *(undefined2 *)puVar12 = *(undefined2 *)puVar11;
+        iVar6 = FUN_00495950(0xbc);
+        if (iVar6 == 0) {
+          DVar7 = GetLastError();
+          (*DAT_0065e3e4)(L"SetLedMatrix(0x%X), err=0x%x",0xbc,DVar7);
+          param_1 = local_1cb8;
+          if (iStack_1cb4 == 0) goto LAB_0049759b;
+        }
+        Sleep(0x32);
+        iVar6 = FUN_00495950(0xc0);
+        if (iVar6 == 0) {
+          DVar7 = GetLastError();
+          (*DAT_0065e3e4)(L"SetLedMatrix(0x%X), err=0x%x",0xc0,DVar7);
+          param_1 = local_1cb8;
+          if (iStack_1cb4 == 0) goto LAB_0049759b;
+        }
+        Sleep(0x32);
+        iStack_1c94 = iStack_1c94 + 0x90;
+        iStack_1ca0 = iStack_1ca0 + 0x17a;
+        iStack_1c98 = iStack_1c98 + 0x17a;
+        uStack_1ca8 = uStack_1ca8 + 0x17a;
+        piStack_1cbc = (int *)((int)piStack_1cbc + 0x17a);
+        iStack_1cac = iStack_1cac + 1;
+        param_1 = local_1cb8;
+      } while (iStack_1cac < (int)(uint)*(byte *)(iVar8 + 0x2f8c));
+    }
+  }
+  if (uStack_1c8c != 0) {
+    if (DAT_0065e3e0 != 0) {
+      FUN_00407cd0(&uStack_1c78,8,0,L"Cfg(Save-Global): ");
+      FUN_00407cd0(auStack_1c70,0x7b,8,L"Cfg(Save-Pro1): ");
+    }
+    Sleep(0x1e);
+    iVar8 = FUN_004957c0();
+    if (iVar8 == 0) {
+      DVar7 = GetLastError();
+      (*DAT_0065e3e4)(L"SetProfile error, err=0x%x",DVar7);
+      if (iStack_1cb4 == 0) goto LAB_0049759b;
+    }
+  }
+  uStack_1c90 = 1;
+LAB_0049759b:
+  param_1[7] = 0;
+  param_1[8] = 0;
+  if (local_1ca4 == (HWND)0x0) {
+    Sleep(0x1e);
+    __security_check_cookie(local_c ^ (uint)&piStack_1cbc);
+    return;
+  }
+  PostMessageW(local_1ca4,param_4,100,0);
+  Sleep(500);
+  __security_check_cookie(local_c ^ (uint)&piStack_1cbc);
+  return;
+}
+
+
+
+FUNCTION: FUN_00497620 @ 00497620
+
+undefined4 __fastcall FUN_00497620(int param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0xc);
+}
+
+
+
+FUNCTION: FUN_00497630 @ 00497630
+
+void FUN_00497630(undefined4 *param_1)
+
+{
+  char cVar1;
+  byte bVar2;
+  undefined *puVar3;
+  BOOL BVar4;
+  int unaff_EBX;
+  int lParam;
+  LPARAM lParam_00;
+  
+  if (*(char *)(unaff_EBX + 1) == '\n') {
+    if (DAT_0065e3e0 != 0) {
+      FUN_00407cd0();
+    }
+    cVar1 = *(char *)(unaff_EBX + 3);
+    lParam_00 = 0;
+    lParam = 0;
+    if (cVar1 == '\0') {
+      lParam = param_1[1];
+      lParam_00 = 1;
+    }
+    else if (cVar1 == '\x01') {
+      lParam = param_1[2];
+      lParam_00 = 0;
+    }
+    if (*(char *)(unaff_EBX + 5) == '\x02') {
+      bVar2 = *(byte *)(unaff_EBX + 6);
+      puVar3 = &DAT_00622d98;
+      if (cVar1 != '\0') {
+        puVar3 = &DAT_00622da0;
+      }
+      (*DAT_0065e3e4)(L"%s bOnline=%x",puVar3,(uint)bVar2);
+      if (lParam == 0) {
+        PostMessageW((HWND)*param_1,0x459,(WPARAM)param_1,lParam_00);
+        return;
+      }
+      if (*(int *)(lParam + 0x1c) != 0) {
+        *(uint *)(*(int *)(lParam + 0x1c) + 0x238) = (uint)bVar2;
+      }
+    }
+    if ((lParam != 0) && (BVar4 = IsWindow((HWND)*param_1), BVar4 != 0)) {
+      PostMessageW((HWND)*param_1,0x7eb,(uint)*(ushort *)(unaff_EBX + 5),lParam);
+    }
+  }
+  else {
+    if ((param_1[1] != 0) && (*(int *)(param_1[1] + 0x1c) != 0)) {
+      FUN_004932b0(unaff_EBX,0x14);
+    }
+    if ((param_1[2] != 0) && (*(int *)(param_1[2] + 0x1c) != 0)) {
+      FUN_004932b0(unaff_EBX,0x14);
+      return;
+    }
+  }
+  return;
+}
+
+
+
+FUNCTION: FUN_00497750 @ 00497750
+
+void FUN_00497750(undefined4 *param_1)
+
+{
+  undefined2 *puVar1;
+  HANDLE hFile;
+  DWORD DVar2;
+  BOOL BVar3;
+  int local_6c;
+  HANDLE pvStack_68;
+  DWORD DStack_64;
+  _OVERLAPPED _Stack_60;
+  HANDLE pvStack_4c;
+  undefined4 uStack_48;
+  undefined1 auStack_44 [64];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_6c;
+  local_6c = 0;
+  if (param_1 != (undefined4 *)0x0) {
+    if (param_1[1] != 0) {
+      local_6c = param_1[1];
+    }
+    if (param_1[2] != 0) {
+      local_6c = param_1[2];
+    }
+    if (local_6c != 0) {
+      puVar1 = (undefined2 *)(local_6c + 0x28);
+      goto LAB_00497798;
+    }
+  }
+  puVar1 = &DAT_0060c0b0;
+LAB_00497798:
+  (*DAT_0065e3e4)(L"ServiceThread_Combo(%s) Start...",puVar1);
+  hFile = CreateFileW((LPCWSTR)(param_1 + 3),0x120089,3,(LPSECURITY_ATTRIBUTES)0x0,3,0x40000000,
+                      (HANDLE)0x0);
+  if (hFile == (HANDLE)0xffffffff) {
+    DVar2 = GetLastError();
+    (*DAT_0065e3e4)(L"ServiceThread_Combo open err=0x%x",DVar2);
+    __security_check_cookie(local_4 ^ (uint)&local_6c);
+    return;
+  }
+  pvStack_68 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCWSTR)0x0);
+  _Stack_60.Internal = 0;
+  _Stack_60.InternalHigh = 0;
+  _Stack_60.u.s.Offset = 0;
+  _Stack_60.u.s.OffsetHigh = 0;
+  uStack_48 = DAT_00670a90;
+  _Stack_60.hEvent = pvStack_68;
+  pvStack_4c = pvStack_68;
+  do {
+    while( true ) {
+      while( true ) {
+        _memset(auStack_44,0,0x40);
+        BVar3 = ReadFile(hFile,auStack_44,0x14,&DStack_64,&_Stack_60);
+        if (BVar3 == 0) break;
+        FUN_00497630(param_1);
+      }
+      DVar2 = GetLastError();
+      if (DVar2 != 0x3e5) break;
+      DVar2 = WaitForMultipleObjects(2,&pvStack_4c,0,0xffffffff);
+      if (DVar2 == 0) {
+        FUN_00497630(param_1);
+      }
+      else {
+        if (DVar2 == 1) {
+          (*DAT_0065e3e4)(L"ServiceThread_Combo: hObject[1] is signal");
+          BVar3 = CancelIo(hFile);
+          if (BVar3 != 0) {
+            GetOverlappedResult(hFile,&_Stack_60,&DStack_64,1);
+          }
+          goto LAB_00497938;
+        }
+        if (DVar2 == 0xffffffff) {
+          (*DAT_0065e3e4)(L"ServiceThread_Combo: WaitForMultipleObjects err=%d",0x3e5);
+        }
+      }
+    }
+    (*DAT_0065e3e4)(L"ServiceThread_Combo ReadFile Err=%d",DVar2);
+    if (DVar2 == 0x48f) {
+      auStack_44[0] = 0xff;
+      FUN_00497630(param_1);
+      PostMessageW((HWND)*param_1,0x45a,(WPARAM)param_1,0);
+      break;
+    }
+  } while (DVar2 != 6);
+LAB_00497938:
+  CloseHandle(hFile);
+  if (pvStack_68 != (HANDLE)0x0) {
+    CloseHandle(pvStack_68);
+  }
+  (*DAT_0065e3e4)(L"ServiceThread_Combo(%s) exit",local_6c + 0x28);
+  __security_check_cookie(local_4 ^ (uint)&local_6c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00497980 @ 00497980
+
+undefined4 FUN_00497980(char param_1)
+
+{
+  int iVar1;
+  undefined4 unaff_EBX;
+  int iVar2;
+  char *unaff_EDI;
+  
+  if (unaff_EDI == (char *)0x0) {
+    return 0xfffffffd;
+  }
+  iVar2 = 0;
+  iVar1 = FUN_00493380(unaff_EDI,0x14,unaff_EBX,0);
+  while( true ) {
+    if (iVar1 < 1) {
+      return 0xfffffffe;
+    }
+    if (*unaff_EDI == -1) {
+      return 0xfffffffc;
+    }
+    if ((unaff_EDI[2] & 0x80U) != 0) {
+      return 0xfffffffd;
+    }
+    if (param_1 == unaff_EDI[1]) break;
+    iVar2 = iVar2 + 1;
+    if (0x13 < iVar2) {
+      return 0xffffffff;
+    }
+    iVar1 = FUN_00493380(unaff_EDI,0x14,unaff_EBX,0);
+  }
+  return 0;
+}
+
+
+
+FUNCTION: FUN_00497a00 @ 00497a00
+
+undefined4 * FUN_00497a00(undefined4 *param_1)
+
+{
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  local_4 = 0xffffffff;
+  puStack_8 = &LAB_005d7bc8;
+  local_c = ExceptionList;
+  ExceptionList = &local_c;
+  FUN_00493500(DAT_00650674 ^ (uint)&stack0xfffffff0);
+  local_4 = 0;
+  param_1[3] = 0;
+  param_1[4] = 0;
+  *(undefined2 *)(param_1 + 0xb) = 0;
+  *param_1 = CDevComboFilm::vftable;
+  param_1[1] = 0x5588;
+  FUN_00493240();
+  ExceptionList = local_c;
+  return param_1;
+}
+
+
+
+FUNCTION: FUN_00497a70 @ 00497a70
+
+undefined4 __thiscall FUN_00497a70(undefined4 param_1,byte param_2)
+
+{
+  FUN_00497a90();
+  if ((param_2 & 1) != 0) {
+    FUN_004ad638(param_1);
+  }
+  return param_1;
+}
+
+
+
+FUNCTION: FUN_00497a90 @ 00497a90
+
+void __fastcall FUN_00497a90(undefined4 *param_1)
+
+{
+  uint uVar1;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_005d79e8;
+  local_c = ExceptionList;
+  uVar1 = DAT_00650674 ^ (uint)&stack0xffffffec;
+  ExceptionList = &local_c;
+  *param_1 = CDevComboFilm::vftable;
+  local_4 = 0;
+  (*DAT_0065e3e4)(L"CDevComboFilm::ClearHandle",uVar1);
+  if ((HANDLE)param_1[3] != (HANDLE)0x0) {
+    CloseHandle((HANDLE)param_1[3]);
+    param_1[3] = 0;
+  }
+  local_4 = 0xffffffff;
+  *(undefined2 *)(param_1 + 0xb) = 0;
+  *param_1 = CHidDev::vftable;
+  FUN_0046b230();
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+FUNCTION: FUN_00497b20 @ 00497b20
+
+void __fastcall FUN_00497b20(int param_1)
+
+{
+  (*DAT_0065e3e4)(L"CDevComboFilm::ClearHandle");
+  if (*(HANDLE *)(param_1 + 0xc) != (HANDLE)0x0) {
+    CloseHandle(*(HANDLE *)(param_1 + 0xc));
+    *(undefined4 *)(param_1 + 0xc) = 0;
+    *(undefined2 *)(param_1 + 0x2c) = 0;
+    return;
+  }
+  *(undefined2 *)(param_1 + 0x2c) = 0;
+  return;
+}
+
+
+
+FUNCTION: FUN_00497b60 @ 00497b60
+
+undefined4 __fastcall FUN_00497b60(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x10) != 0) {
+    (*DAT_0065e3e4)(L"CDevComboFilm::FindHIDDevice for %s",*(int *)(param_1 + 0x10) + 0x28);
+  }
+  return 0;
+}
+
+
+
+FUNCTION: FUN_00497b80 @ 00497b80
+
+void __fastcall FUN_00497b80(int *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  wchar_t *pwVar6;
+  undefined1 auStack_28c [4];
+  char cStack_288;
+  byte bStack_287;
+  byte bStack_286;
+  byte bStack_285;
+  ushort auStack_284 [2];
+  undefined1 auStack_280 [400];
+  wchar_t awStack_f0 [102];
+  uint uStack_24;
+  void *local_1c;
+  void *local_14;
+  undefined1 *puStack_10;
+  undefined4 uStack_c;
+  
+  uStack_c = 0xffffffff;
+  puStack_10 = &LAB_005de86b;
+  local_14 = ExceptionList;
+  local_1c = (void *)(DAT_00650674 ^ (uint)auStack_28c);
+  ExceptionList = &local_14;
+  (*DAT_0065e3e4)(L"CDevComboFilm::SyncCfg",DAT_00650674 ^ (uint)&stack0xfffffd68);
+  param_1[0x9f] = 1;
+  cVar1 = HidD_GetAttributes(param_1[3],auStack_284);
+  if (cVar1 != '\0') {
+    param_1[6] = (uint)auStack_284[0];
+    (*DAT_0065e3e4)(L"FW Version=0x%x",(uint)auStack_284[0]);
+  }
+  if (*(int *)(param_1[4] + 0x14) != 0) goto LAB_00497ea4;
+  iVar3 = *(int *)(param_1[4] + 0x24);
+  Sleep(0x1e);
+  iVar5 = 0;
+  do {
+    _memset(auStack_280,0,400);
+    iVar2 = (**(code **)(*param_1 + 0x70))(auStack_280,400);
+    if (iVar2 == 0) {
+      (*DAT_0065e3e4)(L"SyncCfg: GetLED failed");
+      Sleep(300);
+    }
+    else {
+      if (((cStack_288 == 'd') && ((bStack_286 & 0xf) != 0)) && ((bStack_286 & 0xf) < 5)) {
+        iVar5 = (bStack_285 >> 4) - 1;
+        if (iVar5 < 0) {
+          iVar5 = 0;
+        }
+        *(int *)(param_1[4] + 0x2e4) = iVar5;
+        (*DAT_0065e3e4)(L"SyncCfg: nSensor=%d, nCurLevel=%d",bStack_287 & 0x1f,iVar5);
+        iVar5 = FUN_00416d50();
+        iVar2 = 0;
+        piVar4 = (int *)(iVar3 + 0x420);
+        goto LAB_00497de0;
+      }
+      (*DAT_0065e3e4)(L"SyncCfg: GetLED Err: read valid data, retry now");
+      FUN_00407cd0(auStack_280,400,10,0);
+      Sleep(300);
+      if ((1 < iVar5) && (param_1[2] != 0)) {
+        FUN_004035a0(L"SyncCfg: GetLED Err");
+        local_14 = (void *)0x0;
+        FUN_00449100(param_1[2]);
+        local_14 = (void *)0xffffffff;
+        piVar4 = (int *)(iVar3 + 0x14);
+        LOCK();
+        iVar5 = *piVar4;
+        *piVar4 = *piVar4 + -1;
+        UNLOCK();
+        if (iVar5 + -1 < 1) {
+          (**(code **)(**(int **)(iVar3 + 8) + 4))((undefined4 *)(iVar3 + 8));
+        }
+        goto LAB_00497ea4;
+      }
+    }
+    iVar5 = iVar5 + 1;
+  } while (iVar5 < 3);
+LAB_00497d25:
+  *(undefined4 *)(param_1[4] + 0x2fc) = 0;
+  if (1 < *(int *)(iVar3 + 0x2680)) {
+    Sleep(0x1e);
+    iVar5 = (**(code **)(*param_1 + 0x88))(&stack0xfffffd6d);
+    if (iVar5 == 0) {
+      pwVar6 = L"SyncCfg: GetOnBoard failed";
+    }
+    else {
+      (*DAT_0065e3e4)(L"SyncCfg: nCurOnBoard=%d",0);
+      if (0 < *(int *)(iVar3 + 0x2680)) {
+        *(undefined4 *)(param_1[4] + 0x2fc) = 0;
+        goto LAB_00497e51;
+      }
+      pwVar6 = L"SyncCfg: Get Wrong OnBoard!!";
+    }
+    (*DAT_0065e3e4)(pwVar6);
+  }
+LAB_00497e51:
+  if (*(char *)(iVar3 + 0x269d) != '\0') {
+    Sleep(0x1e);
+    iVar3 = (**(code **)(*param_1 + 0x20))(&stack0xfffffd6e,&stack0xfffffd6f);
+    if (iVar3 != 0) {
+      *(undefined4 *)(param_1[4] + 0x304) = 0;
+      *(undefined4 *)(param_1[4] + 0x308) = 0;
+    }
+  }
+LAB_00497ea4:
+  ExceptionList = local_1c;
+  __security_check_cookie(uStack_24 ^ (uint)&stack0xfffffd6c);
+  return;
+  while( true ) {
+    iVar2 = iVar2 + 1;
+    piVar4 = piVar4 + 0x224;
+    if (3 < iVar2) break;
+LAB_00497de0:
+    if (iVar5 == *piVar4) {
+      *(int *)(param_1[4] + 0x300) = iVar5;
+      goto LAB_00497d25;
+    }
+  }
+  (*DAT_0065e3e4)(L"SyncCfg: UnSupport Sensor 0x%04x",iVar5);
+  __snwprintf_s(awStack_f0,100,99,L"SyncCfg: UnSupport Sensor 0x%04x",iVar5);
+  FUN_004491c0(param_1[2]);
+  goto LAB_00497ea4;
+}
+
+
+
+FUNCTION: FUN_00497ed0 @ 00497ed0
+
+void FUN_00497ed0(int param_1,wchar_t *param_2,char param_3,int param_4,int param_5,int param_6,
+                 undefined4 param_7)
+
+{
+  byte bVar1;
+  undefined1 uVar2;
+  char cVar3;
+  wchar_t *pwVar4;
+  DWORD DVar5;
+  wchar_t *pwVar6;
+  int iVar7;
+  char cVar8;
+  int iVar9;
+  wchar_t *pwVar10;
+  char cStack_34;
+  char cStack_33;
+  byte bStack_32;
+  byte bStack_31;
+  int iStack_30;
+  size_t sStack_2c;
+  int iStack_28;
+  int iStack_24;
+  int iStack_20;
+  int local_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&cStack_34;
+  local_1c = param_4;
+  if ((*(int *)(param_1 + 0xc) == 0) || (param_5 < 1)) {
+    (*DAT_0065e3e4)(L"CDevComboFilm::SendData param err, m_hDev=%x, nBytesToWrite=%d",
+                    *(int *)(param_1 + 0xc),param_5);
+    __security_check_cookie(local_4 ^ (uint)&cStack_34);
+    return;
+  }
+  FUN_00470f30();
+  *(undefined4 *)(param_1 + 0x24c) = 0;
+  *(undefined4 *)(param_1 + 0x250) = 0;
+  *(undefined4 *)(param_1 + 0x254) = 0;
+  if (*(HANDLE *)(param_1 + 600) != (HANDLE)0x0) {
+    ResetEvent(*(HANDLE *)(param_1 + 600));
+  }
+  (**(code **)(*(int *)(param_1 + 0x25c) + 0x14))();
+  iStack_24 = param_5 / 0xe;
+  iStack_30 = 0;
+  iStack_28 = 0;
+  if (param_5 % 0xe != 0) {
+    iStack_24 = iStack_24 + 1;
+  }
+  if (0 < param_5) {
+    bStack_32 = param_3 << 4;
+    do {
+      sStack_2c = 0xe;
+      if (param_5 - iStack_28 < 0xe) {
+        sStack_2c = param_5 - iStack_28;
+      }
+      bStack_31 = bStack_32 | (byte)sStack_2c;
+      iStack_20 = 0;
+      while( true ) {
+        iVar9 = iStack_28;
+        bVar1 = bStack_31;
+        FUN_004051f0(param_7);
+        uStack_10 = 0;
+        uStack_c = 0;
+        uStack_8 = 0;
+        uStack_18 = ((uint)param_2 & 0xff) << 8;
+        uVar2 = (undefined1)iStack_30;
+        uStack_18 = CONCAT13(uVar2,(undefined3)uStack_18);
+        iStack_30 = iStack_30 + 1;
+        uStack_18 = CONCAT31(uStack_18._1_3_,0x15);
+        uStack_18._0_3_ = CONCAT12((undefined1)iStack_24,(undefined2)uStack_18);
+        uStack_18 = CONCAT13(uVar2,(undefined3)uStack_18);
+        uStack_14 = (uint)bVar1;
+        if (local_1c != 0) {
+          _memcpy((void *)((int)&uStack_14 + 1),(void *)(local_1c + iVar9),sStack_2c);
+        }
+        iVar7 = 0;
+        cVar8 = '\0';
+        cStack_33 = '\0';
+        cStack_34 = '\0';
+        cVar3 = '\0';
+        do {
+          cStack_33 = cStack_33 + *(char *)((int)&uStack_18 + iVar7 + 2);
+          cVar8 = cVar8 + *(char *)((int)&uStack_18 + iVar7);
+          cVar3 = cVar3 + *(char *)((int)&uStack_18 + iVar7 + 1);
+          cStack_34 = cStack_34 + *(char *)((int)&uStack_18 + iVar7 + 3);
+          iVar7 = iVar7 + 4;
+        } while (iVar7 < 0x14);
+        uStack_8 = CONCAT13(cVar3 + cStack_33 + cStack_34 + cVar8,(undefined3)uStack_8);
+        iVar7 = FUN_00494af0(&uStack_18,500);
+        if (iVar7 == 0) {
+          DVar5 = GetLastError();
+          (*DAT_0065e3e4)(L"!! CDevComboFilm::SendData: send package %d err=0x%x",iStack_30 + -1,
+                          DVar5);
+          goto LAB_0049812f;
+        }
+        if (((char)param_2 < '\0') ||
+           (pwVar4 = (wchar_t *)FUN_00497980(param_2), iVar9 = iStack_28, pwVar4 == (wchar_t *)0x0))
+        break;
+        if ((pwVar4 != (wchar_t *)0xfffffffe) && (pwVar4 != (wchar_t *)0xfffffffd)) {
+          pwVar10 = L"!! CDevComboFilm::SendData: read err, cmd=0x%x, nRet=%d, package=%d";
+          pwVar6 = param_2;
+LAB_00498126:
+          (*DAT_0065e3e4)(pwVar10,pwVar6,pwVar4,iStack_30 + -1);
+LAB_0049812f:
+          __security_check_cookie(local_4 ^ (uint)&cStack_34);
+          return;
+        }
+        if ((param_6 == 0) || (4 < iStack_20)) {
+          pwVar6 = L"timeout";
+          if (pwVar4 != (wchar_t *)0xfffffffe) {
+            pwVar6 = L"crc";
+          }
+          pwVar10 = L"!! CDevComboFilm::SendData: %s err, cmd=0x%x, package=%d";
+          pwVar4 = param_2;
+          goto LAB_00498126;
+        }
+        iStack_20 = iStack_20 + 1;
+        iStack_30 = iStack_30 + -1;
+      }
+      iStack_28 = iVar9 + sStack_2c;
+    } while (iStack_28 < param_5);
+  }
+  __security_check_cookie(local_4 ^ (uint)&cStack_34);
+  return;
+}
+
+
+
+FUNCTION: FUN_00498190 @ 00498190
+
+void __thiscall FUN_00498190(int param_1,undefined4 param_2,char param_3,int param_4,size_t param_5)
+
+{
+  int iVar1;
+  DWORD DVar2;
+  uint uVar3;
+  uint _Size;
+  uint uVar4;
+  wchar_t *pwVar5;
+  undefined4 uVar6;
+  undefined1 auStack_30 [3];
+  byte bStack_2d;
+  int local_2c;
+  uint uStack_28;
+  int iStack_24;
+  int iStack_20;
+  int local_1c;
+  undefined1 uStack_18;
+  undefined1 uStack_17;
+  byte bStack_16;
+  byte bStack_15;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  undefined1 uStack_8;
+  undefined2 uStack_7;
+  undefined1 uStack_5;
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)auStack_30;
+  local_1c = param_4;
+  local_2c = param_1;
+  if ((*(int *)(param_1 + 0xc) == 0) || (param_4 == 0)) {
+    __security_check_cookie(local_4 ^ (uint)auStack_30);
+    return;
+  }
+  FUN_00470f30();
+  *(undefined4 *)(param_1 + 0x24c) = 0;
+  *(undefined4 *)(param_1 + 0x250) = 0;
+  *(undefined4 *)(param_1 + 0x254) = 0;
+  if (*(HANDLE *)(param_1 + 600) != (HANDLE)0x0) {
+    ResetEvent(*(HANDLE *)(param_1 + 600));
+  }
+  (**(code **)(*(int *)(param_1 + 0x25c) + 0x14))();
+  bStack_2d = param_3 << 4;
+  iStack_24 = 0;
+LAB_00498210:
+  do {
+    uVar3 = 0;
+    bStack_15 = 0;
+    uStack_10 = 0;
+    uStack_c = 0;
+    uStack_8 = 0;
+    uStack_7 = 0;
+    uStack_5 = 0;
+    uStack_18 = 0x15;
+    uStack_17 = (undefined1)param_2;
+    bStack_16 = 1;
+    uStack_14 = (uint)bStack_2d;
+    uStack_5 = FUN_00494930();
+    iVar1 = FUN_00494af0(&uStack_18,500);
+    if (iVar1 == 0) {
+      DVar2 = GetLastError();
+      (*DAT_0065e3e4)(L"!! ReadData: send err=0x%x, cmd=0x%x",DVar2,param_2);
+LAB_00498354:
+      __security_check_cookie(local_4 ^ (uint)auStack_30);
+      return;
+    }
+    _Size = 0;
+    iStack_20 = 0;
+    uStack_28 = 0;
+LAB_00498280:
+    do {
+      uStack_18 = 0;
+      uStack_17 = 0;
+      bStack_16 = 0;
+      bStack_15 = 0;
+      uStack_14 = 0;
+      uStack_10 = 0;
+      uStack_c = 0;
+      uStack_8 = 0;
+      uStack_7 = 0;
+      uStack_5 = 0;
+      iVar1 = FUN_00497980(param_2);
+      if (iVar1 != 0) {
+        if (iVar1 == -2) {
+          if (iStack_24 < 2) {
+            iStack_24 = iStack_24 + 1;
+            goto LAB_00498210;
+          }
+          uVar6 = *(undefined4 *)(local_2c + 0xc);
+          pwVar5 = L"!! ReadData: timeout, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d";
+        }
+        else {
+          if (iVar1 != -4) goto LAB_00498280;
+          uVar6 = *(undefined4 *)(local_2c + 0xc);
+          pwVar5 = L"!! ReadData: read err, hDev=%x, cmd=0x%x, nPackages=%d, inx=%d, nCopys=%d";
+        }
+        (*DAT_0065e3e4)(pwVar5,uVar6,param_2,uVar3,uStack_28,_Size);
+        goto LAB_00498354;
+      }
+      uStack_28 = (uint)bStack_15;
+      uVar4 = uStack_14 & 0xf;
+      uVar3 = bStack_16 & 0x7f;
+      _Size = param_5;
+      if (((int)uVar4 <= (int)param_5) && (_Size = uVar4, 0xe < uVar4)) {
+        _Size = 0xe;
+      }
+      iVar1 = _Size + iStack_20;
+      if (iVar1 <= (int)param_5) {
+        _memcpy((void *)(local_1c + iStack_20),(void *)((int)&uStack_14 + 1),_Size);
+      }
+      iStack_20 = iVar1;
+    } while (uVar3 != uStack_28 + 1);
+    if ((int)param_5 <= iVar1) {
+      __security_check_cookie(local_4 ^ (uint)auStack_30);
+      return;
+    }
+  } while( true );
+}
+
+
+
+FUNCTION: FUN_004983f0 @ 004983f0
+
+bool __thiscall FUN_004983f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  (*DAT_0065e3e4)(L"CDevComboFilm::SetMatrix layer=%d",param_2);
+  iVar1 = FUN_00497ed0(param_1,(-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 1,
+                       param_2,param_3,param_4,1,0xf);
+  return iVar1 != 0;
+}
+
+
+
+FUNCTION: FUN_00498440 @ 00498440
+
+void __thiscall FUN_00498440(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  (*DAT_0065e3e4)(L"CDevComboFilm::GetMatrix layer=%d",param_2);
+  FUN_00498190((-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 0x41,param_2,param_3,
+               param_4);
+  return;
+}
+
+
+
+FUNCTION: FUN_00498480 @ 00498480
+
+int __thiscall FUN_00498480(uint param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar1 = *(int *)(*(int *)(param_2 + 0x10) + 0x14);
+  iVar4 = (int)(param_1 + ((int)param_1 >> 0x1f & 0x1ffU)) >> 9;
+  param_1 = param_1 & 0x800001ff;
+  if ((int)param_1 < 0) {
+    param_1 = (param_1 - 1 | 0xfffffe00) + 1;
+  }
+  if (param_1 != 0) {
+    iVar4 = iVar4 + 1;
+  }
+  iVar5 = 0;
+  if (0 < iVar4) {
+    do {
+      if ((param_1 == 0) || (uVar2 = param_1, iVar5 != iVar4 + -1)) {
+        uVar2 = 0x200;
+      }
+      iVar3 = FUN_00497ed0(param_2,(-(iVar1 != 1) & 0x10U) + 3,iVar5,param_3,uVar2,6,0xf);
+      if (iVar3 != 1) {
+        return iVar3;
+      }
+      Sleep(100);
+      (*DAT_0065e3e4)(L"WriteMacroData %d",iVar5);
+      iVar5 = iVar5 + 1;
+      param_3 = param_3 + 0x200;
+    } while (iVar5 < iVar4);
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498530 @ 00498530
+
+undefined4 __thiscall FUN_00498530(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  (*DAT_0065e3e4)(L"CDevComboFilm::SetMacro");
+  iVar1 = FUN_00498480(param_1,param_2);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"SetMacro failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498570 @ 00498570
+
+void __thiscall FUN_00498570(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  FUN_00498190((-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 0x43,0,param_2,param_3)
+  ;
+  return;
+}
+
+
+
+FUNCTION: FUN_004985a0 @ 004985a0
+
+undefined4 __thiscall FUN_004985a0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  (*DAT_0065e3e4)(L"CDevComboFilm::SetLED");
+  iVar1 = FUN_00497ed0(param_1,(-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 4,0,
+                       param_2,param_3,1,0xf);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"SetLED failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498600 @ 00498600
+
+void __thiscall FUN_00498600(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  (*DAT_0065e3e4)(L"CDevComboFilm::GetLED");
+  FUN_00498190((-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 0x44,0,param_2,param_3)
+  ;
+  return;
+}
+
+
+
+FUNCTION: FUN_00498640 @ 00498640
+
+undefined4 __fastcall FUN_00498640(int param_1)
+
+{
+  int iVar1;
+  
+  (*DAT_0065e3e4)(L"CDevComboFilm::SetOnBoard");
+  iVar1 = FUN_00497ed0(param_1,(-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 10,0,
+                       &stack0x00000004,1,1,0xf);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"SetOnBoard failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_004986a0 @ 004986a0
+
+undefined4 __thiscall FUN_004986a0(uint param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  undefined4 uStack_4;
+  
+  uStack_4 = param_1;
+  (*DAT_0065e3e4)(L"CDevComboFilm::GetOnBoard");
+  uStack_4 = uStack_4 & 0xffffff;
+  iVar1 = FUN_00498190((-(*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) & 0x10U) + 0x4a,0,
+                       (int)&uStack_4 + 3,1);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"GetOnBoard failed");
+    return 0;
+  }
+  *param_2 = uStack_4._3_1_;
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498710 @ 00498710
+
+undefined4 __thiscall
+FUN_00498710(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00497ed0(param_1,2,param_2,param_3,param_4,1,0xf);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"SetGame failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498750 @ 00498750
+
+void FUN_00498750(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  FUN_00498190(0x42,param_1,param_2,param_3);
+  return;
+}
+
+
+
+FUNCTION: FUN_00498770 @ 00498770
+
+undefined4 __thiscall FUN_00498770(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00497ed0(param_1,9,0,param_2,param_3,1,0xf);
+  if (iVar1 == 0) {
+    (*DAT_0065e3e4)(L"SetLedRgbTab failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_004987b0 @ 004987b0
+
+void FUN_004987b0(undefined4 param_1,undefined4 param_2)
+
+{
+  FUN_00498190(0x49,0,param_1,param_2);
+  return;
+}
+
+
+
+FUNCTION: FUN_004987d0 @ 004987d0
+
+uint __fastcall FUN_004987d0(uint param_1)
+
+{
+  int iVar1;
+  undefined4 local_4;
+  
+  local_4 = param_1 & 0xffff0000;
+  iVar1 = FUN_00498190(7,0,&local_4,2);
+  if (iVar1 == 0) {
+    return 0xffffffff;
+  }
+  if (*(int *)(*(int *)(param_1 + 0x10) + 0x14) != 1) {
+    local_4._0_1_ = local_4._1_1_;
+  }
+  *(uint *)(param_1 + 0x238) = (uint)(byte)local_4;
+  return (uint)(byte)local_4;
+}
+
+
+
+FUNCTION: FUN_00498820 @ 00498820
+
+undefined4 __thiscall
+FUN_00498820(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return 1;
+  }
+  uVar1 = FUN_00497ed0(param_1,0x88,param_4,param_2,param_3,0,10);
+  return uVar1;
+}
+
+
+
+FUNCTION: FUN_00498850 @ 00498850
+
+undefined4 __thiscall
+FUN_00498850(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return 1;
+  }
+  uVar1 = FUN_00497ed0(param_1,0x8e,param_4,param_2,param_3,0,10);
+  return uVar1;
+}
+
+
+
+FUNCTION: FUN_00498880 @ 00498880
+
+void __fastcall FUN_00498880(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_2c4 [4];
+  undefined **local_2c0;
+  undefined4 local_2bc;
+  HANDLE local_2b4;
+  undefined4 local_2b0;
+  undefined2 local_294;
+  undefined4 local_84;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_24;
+  uint local_1c;
+  void *local_14;
+  undefined1 *puStack_10;
+  undefined4 local_c;
+  
+  local_c = 0xffffffff;
+  puStack_10 = &LAB_005d7e5b;
+  local_14 = ExceptionList;
+  local_1c = DAT_00650674 ^ (uint)auStack_2c4;
+  ExceptionList = &local_14;
+  uVar1 = *(undefined4 *)(param_1 + 0x10);
+  FUN_00493500(DAT_00650674 ^ (uint)&stack0xfffffd30);
+  local_2c0 = CDevG5KB::vftable;
+  local_2bc = 0x916;
+  local_24 = 0;
+  local_2b4 = (HANDLE)0x0;
+  local_294 = 0;
+  local_84 = 0;
+  local_30 = 0;
+  local_34 = 0;
+  local_c = 0;
+  local_2b0 = uVar1;
+  FUN_0049b000(&local_2c0,0);
+  local_c = 0xffffffff;
+  local_2c0 = CDevG5KB::vftable;
+  FUN_00498f20();
+  if (local_2b4 != (HANDLE)0x0) {
+    CloseHandle(local_2b4);
+    local_2b4 = (HANDLE)0x0;
+  }
+  local_294 = 0;
+  local_2c0 = CHidDev::vftable;
+  FUN_0046b230();
+  ExceptionList = local_14;
+  __security_check_cookie(local_1c ^ (uint)auStack_2c4);
+  return;
+}
+
+
+
+FUNCTION: FUN_004989a0 @ 004989a0
+
+void __thiscall
+FUN_004989a0(int param_1,int param_2,HWND param_3,undefined4 param_4,undefined4 param_5,
+            undefined4 param_6)
+
+{
+  int iVar1;
+  uint uVar2;
+  BOOL BVar3;
+  int local_574 [3];
+  undefined4 uStack_568;
+  int iStack_334;
+  undefined4 uStack_2c8;
+  int iStack_94;
+  uint local_1c;
+  void *local_14;
+  undefined1 *puStack_10;
+  undefined4 uStack_c;
+  
+  uStack_c = 0xffffffff;
+  puStack_10 = &LAB_005de826;
+  local_14 = ExceptionList;
+  local_1c = DAT_00650674 ^ (uint)local_574;
+  uVar2 = DAT_00650674 ^ (uint)&stack0xfffffa80;
+  ExceptionList = &local_14;
+  local_574[0] = param_2;
+  if (((param_2 != 0) && (*(int *)(param_2 + 4) != 0)) && (*(int *)(param_1 + 0x10) != 0)) {
+    BVar3 = IsWindow(param_3);
+    if (BVar3 == 0) {
+      param_3 = (HWND)0x0;
+    }
+    (*DAT_0065e3e4)(L"CDevComboFilm::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, bBT=%x",param_3,
+                    param_5,param_6,*(undefined4 *)(*(int *)(param_1 + 0x10) + 0x30c),uVar2);
+    if (*(int *)(param_1 + 0x238) == 0) {
+      FUN_00449100(*(undefined4 *)(param_1 + 8));
+    }
+    else {
+      *(undefined4 *)(param_1 + 0x1c) = 1;
+      Sleep(200);
+      iVar1 = *(int *)(param_1 + 0x10);
+      if (*(int *)(iVar1 + 0x14) == 1) {
+        FUN_00498dc0(iVar1);
+        uStack_c = 0;
+        uStack_568 = *(undefined4 *)(param_1 + 8);
+        iStack_334 = param_1;
+        FUN_0049c020(local_574[0],param_3,param_4,param_5,param_6);
+        uStack_c = 0xffffffff;
+        FUN_00498e60();
+      }
+      else if (*(int *)(iVar1 + 0x14) == 0) {
+        FUN_0049d380(iVar1);
+        uStack_c = 1;
+        uStack_2c8 = *(undefined4 *)(param_1 + 8);
+        iStack_94 = param_1;
+        FUN_004a0450(local_574[0],param_3,param_4,param_5,param_6);
+        uStack_c = 0xffffffff;
+        FUN_0049d420();
+      }
+      Sleep(0x32);
+      *(undefined4 *)(param_1 + 0x1c) = 0;
+    }
+  }
+  ExceptionList = local_14;
+  __security_check_cookie(local_1c ^ (uint)local_574);
+  return;
+}
+
+
+
+FUNCTION: FUN_00498b70 @ 00498b70
+
+undefined4 __fastcall FUN_00498b70(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x23c) != 0) {
+    return *(undefined4 *)(*(int *)(param_1 + 0x23c) + 0x284);
+  }
+  return *(undefined4 *)(param_1 + 0x284);
+}
+
+
+
+FUNCTION: FUN_00498b90 @ 00498b90
+
+void FUN_00498b90(int param_1)
+
+{
+  HANDLE hFile;
+  BOOL BVar1;
+  DWORD DVar2;
+  DWORD DStack_64;
+  _OVERLAPPED _Stack_60;
+  HANDLE pvStack_4c;
+  undefined4 uStack_48;
+  undefined1 uStack_44;
+  char cStack_43;
+  char cStack_42;
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&DStack_64;
+  if (param_1 == 0) {
+    __security_check_cookie(local_4 ^ (uint)&DStack_64);
+    return;
+  }
+  (*DAT_0065e3e4)(L"ServiceThread_G5 Start...");
+  _Stack_60.Internal = 0;
+  _Stack_60.InternalHigh = 0;
+  _Stack_60.u.s.Offset = 0;
+  _Stack_60.u.s.OffsetHigh = 0;
+  _Stack_60.hEvent = *(HANDLE *)(param_1 + 0x28c);
+  uStack_48 = *(undefined4 *)(param_1 + 0x290);
+  pvStack_4c = _Stack_60.hEvent;
+LAB_00498c07:
+  do {
+    while( true ) {
+      while (hFile = *(HANDLE *)(param_1 + 0xc), hFile == (HANDLE)0x0) {
+        Sleep(200);
+      }
+      _memset(&uStack_44,0,0x40);
+      BVar1 = ReadFile(hFile,&uStack_44,8,&DStack_64,&_Stack_60);
+      if (BVar1 == 0) break;
+LAB_00498c44:
+      if (DAT_0065e3e0 != 0) {
+        FUN_00407cd0(&uStack_44,8,0,L"Read(Wired): ");
+      }
+      if ((cStack_43 == '\n') && (cStack_42 == '\x06')) {
+        FUN_004932b0(&uStack_44,8);
+      }
+    }
+    DVar2 = GetLastError();
+    if (DVar2 == 0x3e5) {
+      DVar2 = WaitForMultipleObjects(2,&pvStack_4c,0,0xffffffff);
+      if (DVar2 == 0) goto LAB_00498c44;
+      if (DVar2 == 1) {
+        (*DAT_0065e3e4)(L"ServiceThread_G5: hObject[1] is signal");
+        BVar1 = CancelIo(*(HANDLE *)(param_1 + 0xc));
+        if (BVar1 != 0) {
+          GetOverlappedResult(*(HANDLE *)(param_1 + 0xc),&_Stack_60,&DStack_64,1);
+        }
+LAB_00498d1c:
+        (*DAT_0065e3e4)(L"ServiceThread_G5 Exit");
+        __security_check_cookie(local_4 ^ (uint)&DStack_64);
+        return;
+      }
+      if (DVar2 == 0xffffffff) {
+        (*DAT_0065e3e4)(L"WaitForMultipleObjects Err=%d",0x3e5);
+      }
+      goto LAB_00498c07;
+    }
+    (*DAT_0065e3e4)(L"ServiceThread_G5 Err=%d",DVar2);
+    if ((DVar2 == 0x48f) || (DVar2 == 6)) goto LAB_00498d1c;
+  } while( true );
+}
+
+
+
+FUNCTION: FUN_00498bbc @ 00498bbc
+
+void FUN_00498bbc(undefined4 param_1,ULONG_PTR param_2,ULONG_PTR param_3,undefined4 param_4,
+                 undefined4 param_5,HANDLE param_6,HANDLE param_7,undefined4 param_8,
+                 undefined4 param_9)
+
+{
+  HANDLE hFile;
+  BOOL BVar1;
+  DWORD DVar2;
+  int unaff_EDI;
+  uint in_stack_00000064;
+  
+  (*DAT_0065e3e4)(L"ServiceThread_G5 Start...");
+  param_2 = 0;
+  param_3 = 0;
+  param_4 = 0;
+  param_5 = 0;
+  param_6 = *(HANDLE *)(unaff_EDI + 0x28c);
+  param_8 = *(undefined4 *)(unaff_EDI + 0x290);
+  param_7 = param_6;
+LAB_00498c07:
+  do {
+    while( true ) {
+      while (hFile = *(HANDLE *)(unaff_EDI + 0xc), hFile == (HANDLE)0x0) {
+        Sleep(200);
+      }
+      _memset(&param_9,0,0x40);
+      BVar1 = ReadFile(hFile,&param_9,8,&param_1,(LPOVERLAPPED)&param_2);
+      if (BVar1 == 0) break;
+LAB_00498c44:
+      if (DAT_0065e3e0 != 0) {
+        FUN_00407cd0(&param_9,8,0,L"Read(Wired): ");
+      }
+      if ((param_9._1_1_ == '\n') && (param_9._2_1_ == '\x06')) {
+        FUN_004932b0(&param_9,8);
+      }
+    }
+    DVar2 = GetLastError();
+    if (DVar2 == 0x3e5) {
+      DVar2 = WaitForMultipleObjects(2,&param_7,0,0xffffffff);
+      if (DVar2 == 0) goto LAB_00498c44;
+      if (DVar2 == 1) {
+        (*DAT_0065e3e4)(L"ServiceThread_G5: hObject[1] is signal");
+        BVar1 = CancelIo(*(HANDLE *)(unaff_EDI + 0xc));
+        if (BVar1 != 0) {
+          GetOverlappedResult(*(HANDLE *)(unaff_EDI + 0xc),(LPOVERLAPPED)&param_2,&param_1,1);
+        }
+LAB_00498d1c:
+        (*DAT_0065e3e4)(L"ServiceThread_G5 Exit");
+        __security_check_cookie(in_stack_00000064 ^ (uint)&param_1);
+        return;
+      }
+      if (DVar2 == 0xffffffff) {
+        (*DAT_0065e3e4)(L"WaitForMultipleObjects Err=%d",0x3e5);
+      }
+      goto LAB_00498c07;
+    }
+    (*DAT_0065e3e4)(L"ServiceThread_G5 Err=%d",DVar2);
+    if ((DVar2 == 0x48f) || (DVar2 == 6)) goto LAB_00498d1c;
+  } while( true );
+}
+
+
+
+FUNCTION: FUN_00498d50 @ 00498d50
+
+undefined4 FUN_00498d50(void)
+
+{
+  int iVar1;
+  int iVar2;
+  char *unaff_EDI;
+  
+  if (unaff_EDI == (char *)0x0) {
+    return 0xfffffffd;
+  }
+  iVar2 = 0;
+  iVar1 = FUN_00493380(unaff_EDI,8,8000,0);
+  while( true ) {
+    if (iVar1 < 1) {
+      return 0xfffffffe;
+    }
+    if (*unaff_EDI == -1) {
+      return 0xfffffffc;
+    }
+    if (unaff_EDI[1] == '\n') {
+      return 0;
+    }
+    iVar2 = iVar2 + 1;
+    if (2 < iVar2) break;
+    iVar1 = FUN_00493380(unaff_EDI,8,8000,0);
+  }
+  return 0xffffffff;
+}
+
+
+
+FUNCTION: FUN_00498dc0 @ 00498dc0
+
+void FUN_00498dc0(undefined4 param_1)
+
+{
+  undefined4 *in_EAX;
+  
+  FUN_00493500();
+  in_EAX[0xa7] = 0;
+  in_EAX[3] = 0;
+  in_EAX[0x8f] = 0;
+  in_EAX[0xa4] = 0;
+  in_EAX[0xa3] = 0;
+  *in_EAX = CDevG5KB::vftable;
+  in_EAX[1] = 0x916;
+  in_EAX[4] = param_1;
+  *(undefined2 *)(in_EAX + 0xb) = 0;
+  return;
+}
+
+
+
+FUNCTION: FUN_00498e10 @ 00498e10
+
+undefined4 * __thiscall FUN_00498e10(undefined4 *param_1,byte param_2)
+
+{
+  *param_1 = CDevG5KB::vftable;
+  FUN_00498f20();
+  if ((HANDLE)param_1[3] != (HANDLE)0x0) {
+    CloseHandle((HANDLE)param_1[3]);
+    param_1[3] = 0;
+  }
+  *(undefined2 *)(param_1 + 0xb) = 0;
+  *param_1 = CHidDev::vftable;
+  FUN_0046b230();
+  if ((param_2 & 1) != 0) {
+    FUN_004ad638(param_1);
+  }
+  return param_1;
+}
+
+
+
+FUNCTION: FUN_00498e60 @ 00498e60
+
+void __fastcall FUN_00498e60(undefined4 *param_1)
+
+{
+  *param_1 = CDevG5KB::vftable;
+  FUN_00498f20();
+  if ((HANDLE)param_1[3] != (HANDLE)0x0) {
+    CloseHandle((HANDLE)param_1[3]);
+    param_1[3] = 0;
+  }
+  *(undefined2 *)(param_1 + 0xb) = 0;
+  *param_1 = CHidDev::vftable;
+  FUN_0046b230();
+  return;
+}
+
+
+
+FUNCTION: FUN_00498ea0 @ 00498ea0
+
+undefined4 __fastcall FUN_00498ea0(LPVOID param_1)
+
+{
+  HANDLE pvVar1;
+  LPVOID local_4;
+  
+  if (*(int *)(*(int *)((int)param_1 + 0x10) + 0x310) != 0) {
+    local_4 = param_1;
+    FUN_00493240();
+    pvVar1 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCWSTR)0x0);
+    *(HANDLE *)((int)param_1 + 0x28c) = pvVar1;
+    pvVar1 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCWSTR)0x0);
+    *(HANDLE *)((int)param_1 + 0x290) = pvVar1;
+    local_4 = (LPVOID)0x0;
+    pvVar1 = CreateThread((LPSECURITY_ATTRIBUTES)0x0,0x1000,FUN_00498b90,param_1,0,(LPDWORD)&local_4
+                         );
+    if (pvVar1 != (HANDLE)0x0) {
+      CloseHandle(pvVar1);
+    }
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498f20 @ 00498f20
+
+undefined4 __fastcall FUN_00498f20(int param_1)
+
+{
+  if (*(HANDLE *)(param_1 + 0x28c) != (HANDLE)0x0) {
+    CloseHandle(*(HANDLE *)(param_1 + 0x28c));
+    *(undefined4 *)(param_1 + 0x28c) = 0;
+  }
+  if (*(HANDLE *)(param_1 + 0x290) != (HANDLE)0x0) {
+    SetEvent(*(HANDLE *)(param_1 + 0x290));
+    Sleep(0x14);
+    CloseHandle(*(HANDLE *)(param_1 + 0x290));
+    *(undefined4 *)(param_1 + 0x290) = 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00498f80 @ 00498f80
+
+void __fastcall FUN_00498f80(int param_1)
+
+{
+  if (*(HANDLE *)(param_1 + 0xc) != (HANDLE)0x0) {
+    CloseHandle(*(HANDLE *)(param_1 + 0xc));
+    *(undefined4 *)(param_1 + 0xc) = 0;
+    *(undefined2 *)(param_1 + 0x2c) = 0;
+    return;
+  }
+  *(undefined2 *)(param_1 + 0x2c) = 0;
+  return;
+}
+
+
+
+FUNCTION: FUN_00498fb0 @ 00498fb0
+
+void __fastcall FUN_00498fb0(int *param_1)
+
+{
+  ushort *puVar1;
+  int iVar2;
+  int iVar3;
+  char cVar4;
+  HANDLE hObject;
+  int iVar5;
+  int *piVar6;
+  ushort *puVar7;
+  bool bVar8;
+  int local_38;
+  ushort *local_34;
+  int local_30;
+  uint local_2c;
+  int local_28;
+  int local_24;
+  int local_20;
+  uint local_1c;
+  int local_18;
+  int *local_14;
+  char acStack_10 [6];
+  undefined2 uStack_a;
+  char acStack_8 [4];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_38;
+  local_34 = (ushort *)param_1[4];
+  local_14 = param_1;
+  if (local_34 == (ushort *)0x0) {
+    __security_check_cookie(local_4 ^ (uint)&local_38);
+    return;
+  }
+  local_1c = (uint)*local_34;
+  local_2c = (uint)local_34[1];
+  local_24 = *(int *)(local_34 + 0xc);
+  local_20 = 0;
+  local_28 = 0;
+  local_18 = 0;
+  local_30 = -1;
+  local_38 = 0;
+  piVar6 = &DAT_0065fa88;
+  do {
+    if ((local_1c == piVar6[2]) && (local_2c == piVar6[3])) {
+      if (local_24 == 0x18) {
+        bVar8 = *piVar6 == 0xff00;
+LAB_00499079:
+        if (((!bVar8) || (piVar6[1] != 1)) || (piVar6[-1] != 0x208)) {
+LAB_0049924d:
+          if (((*piVar6 == 0xc) && (piVar6[1] == 1)) && (piVar6[-3] == 3)) {
+            local_20 = 1;
+          }
+          else if (((*piVar6 == 0xff02) && (piVar6[1] == 2)) &&
+                  ((piVar6[-3] == 0x14 && ((piVar6[-2] == 0x14 && (piVar6[-4] == 0x13)))))) {
+            local_28 = 1;
+          }
+          goto LAB_00499291;
+        }
+      }
+      else {
+        if ((local_24 != 0x1a) || (*piVar6 != 0xff02)) goto LAB_0049924d;
+        if ((piVar6[1] != 2) || ((piVar6[-1] != 0x208 || (piVar6[-3] != 8)))) {
+          bVar8 = true;
+          goto LAB_00499079;
+        }
+      }
+      hObject = CreateFileW((LPCWSTR)(piVar6 + -0x86),0x12019f,3,(LPSECURITY_ATTRIBUTES)0x0,3,
+                            0x40000000,(HANDLE)0x0);
+      (*DAT_0065e3e4)(L"CDevG5KB::FindHIDDevice CreateFile %s",piVar6 + -0x86);
+      puVar1 = local_34;
+      if (hObject != (HANDLE)0xffffffff) {
+        puVar7 = local_34 + 4;
+        if ((((char)*puVar7 != '\0') || ((char)local_34[6] != '\0')) ||
+           (*(char *)((int)local_34 + 0xd) != '\0')) {
+          acStack_10[0] = '\0';
+          acStack_10[1] = 0;
+          acStack_10[2] = 0;
+          acStack_10[3] = 0;
+          acStack_10[4] = 0;
+          acStack_10[5] = 0;
+          iVar5 = FUN_0049a430(hObject);
+          param_1 = local_14;
+          if (iVar5 != 0) {
+            iVar5 = 0;
+            while ((acStack_10 + iVar5)[(int)puVar7 - (int)acStack_10] == acStack_10[iVar5]) {
+              iVar5 = iVar5 + 1;
+              if (5 < iVar5) goto LAB_0049912a;
+            }
+            (*DAT_0065e3e4)(L"Psd unmatch: gVar.nPsd=%x,%x,%x,%x,%x,%x, nDevPsd=%x,%x,%x,%x,%x,%x",
+                            (char)*puVar7,*(undefined1 *)((int)puVar1 + 9),(char)puVar1[5],
+                            *(undefined1 *)((int)puVar1 + 0xb),(char)puVar1[6],
+                            *(undefined1 *)((int)puVar1 + 0xd),acStack_10[0],acStack_10[1],
+                            acStack_10[2],acStack_10[3],acStack_10[4],acStack_10[5]);
+            CloseHandle(hObject);
+            local_18 = 1;
+            param_1 = local_14;
+            goto LAB_00499291;
+          }
+        }
+LAB_0049912a:
+        local_30 = local_38;
+        goto LAB_00499132;
+      }
+    }
+LAB_00499291:
+    hObject = (HANDLE)0x0;
+    local_38 = local_38 + 1;
+    piVar6 = piVar6 + 0x8b;
+    if (0x66a847 < (int)piVar6) {
+LAB_00499132:
+      (*DAT_0065e3e4)(L"CDevG5KB::FindHIDDevice for %s, hDev=%x, nFw=%d, id=%04x_%04x",
+                      local_34 + 0x14,hObject,local_24,local_1c,local_2c);
+      iVar3 = local_20;
+      iVar2 = local_28;
+      iVar5 = local_30;
+      if ((hObject != (HANDLE)0x0) && (local_30 != -1)) {
+        *(undefined4 *)(&DAT_0065fa98 + local_30 * 0x22c) = 1;
+        (**(code **)(*param_1 + 0x18))();
+        param_1[3] = (int)hObject;
+        param_1[0x8d] = 1;
+        param_1[10] = 0;
+        param_1[9] = 0;
+        param_1[6] = 0;
+        param_1[5] = 0;
+        _wcsncpy_s((wchar_t *)(param_1 + 0xb),0x104,&DAT_0065f870 + iVar5 * 0x116,0xffffffff);
+        cVar4 = HidD_GetAttributes(param_1[3],acStack_10);
+        if (cVar4 != '\0') {
+          param_1[6] = (uint)CONCAT11(acStack_10[1],acStack_10[0]);
+        }
+        __security_check_cookie
+                  (CONCAT22(uStack_a,CONCAT11(acStack_10[5],acStack_10[4])) ^ (uint)&stack0xffffffc0
+                  );
+        return;
+      }
+      (*DAT_0065e3e4)(L"CDevG5KB::FindHIDDevice bFindMedida=%x, bFindWireless=%x",local_20,local_28)
+      ;
+      if (((iVar3 != 0) && (iVar2 == 0)) && (local_18 == 0)) {
+        __security_check_cookie(local_4 ^ (uint)&local_38);
+        return;
+      }
+      __security_check_cookie(local_4 ^ (uint)&local_38);
+      return;
+    }
+  } while( true );
+}
+
+
+
+FUNCTION: FUN_00499310 @ 00499310
+
+undefined4 __fastcall FUN_00499310(int *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  undefined1 uStack_e;
+  undefined1 uStack_d;
+  ushort local_c [6];
+  
+  if (param_1[6] < 1) {
+    cVar1 = HidD_GetAttributes(param_1[3],local_c);
+    if (cVar1 == '\0') {
+      (*DAT_0065e3e4)(L"GetVersionNumber failed!");
+    }
+    else {
+      param_1[6] = (uint)local_c[0];
+      (*DAT_0065e3e4)(L"FW Version=0x%x",(uint)local_c[0]);
+    }
+  }
+  if ((*(int *)(param_1[4] + 0x24) != 0) &&
+     (*(char *)(*(int *)(param_1[4] + 0x24) + 0x2d3a) != '\0')) {
+    Sleep(0x14);
+    puVar3 = &uStack_d;
+    uStack_e = 0;
+    uStack_d = 0;
+    iVar2 = (**(code **)(*param_1 + 0x20))(&uStack_e);
+    if (iVar2 != 0) {
+      *(uint *)(param_1[4] + 0x304) = (uint)puVar3 >> 0x10 & 0xff;
+      *(uint *)(param_1[4] + 0x308) = (uint)puVar3 >> 0x18;
+    }
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_004993c0 @ 004993c0
+
+void __thiscall
+FUN_004993c0(int param_1,int param_2,DWORD param_3,int param_4,undefined1 param_5,undefined1 param_6
+            ,uint param_7,undefined4 param_8)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_220;
+  int local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c;
+  undefined1 local_20b;
+  undefined1 local_20a;
+  undefined1 local_209;
+  undefined1 local_208;
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 local_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_220;
+  local_210 = param_2;
+  iVar5 = 0;
+  local_220 = param_3;
+  local_21c = param_1;
+  if ((param_3 == 0) || ((int)param_7 < 1)) {
+    pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_004995cc:
+    (*DAT_0065e3e4)(pwVar7,param_3);
+  }
+  else if ((param_4 == 1) || (param_4 == 2)) {
+    local_214 = (int)(param_7 + ((int)param_7 >> 0x1f & 0x1ffU)) >> 9;
+    uVar3 = param_7 & 0x800001ff;
+    bVar6 = uVar3 == 0;
+    local_218 = 0;
+    if ((int)uVar3 < 0) {
+      bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+    }
+    if (!bVar6) {
+      local_214 = local_214 + 1;
+    }
+    if (0 < (int)param_7) {
+      do {
+        iVar4 = local_21c;
+        _Size = param_7 - iVar5;
+        if (0x1ff < (int)_Size) {
+          _Size = 0x200;
+        }
+        FUN_004051f0(param_8);
+        _memset(&local_20c,0,0x208);
+        local_20c = ((*(int *)(*(int *)(local_210 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+        local_208 = (undefined1)local_214;
+        local_20b = param_5;
+        local_207 = (undefined1)local_218;
+        local_218 = local_218 + 1;
+        local_20a = param_6;
+        local_209 = 0;
+        local_206 = (undefined1)_Size;
+        local_205 = (undefined1)(_Size >> 8);
+        if ((param_4 == 1) && (iVar4 != 0)) {
+          _memcpy(local_204,(void *)(iVar4 + iVar5),_Size);
+        }
+        iVar4 = 3;
+        do {
+          cVar1 = HidD_SetFeature(local_220,&local_20c,0x208);
+          if (cVar1 != '\0') break;
+          iVar4 = iVar4 + -1;
+          FUN_004051f0(0x46);
+        } while (0 < iVar4);
+        if (iVar4 < 0) {
+          param_3 = GetLastError();
+          pwVar7 = L"CDevG5KB::AccessData err=%d";
+          goto LAB_004995cc;
+        }
+        if (param_4 == 2) {
+          FUN_004051f0(param_8);
+          cVar1 = HidD_GetFeature(local_220,&local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_21c + iVar5),local_204,_Size);
+        }
+        iVar5 = iVar5 + _Size;
+      } while (iVar5 < (int)param_7);
+    }
+  }
+  else {
+    (*DAT_0065e3e4)(L"CDevG5KB::AccessData nOper err");
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_220);
+  return;
+}
+
+
+
+FUNCTION: FUN_00499600 @ 00499600
+
+uint __thiscall FUN_00499600(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x00499614. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x5c))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,3,param_2,param_4,0x14);
+  return (uint)(iVar2 != 0);
+}
+
+
+
+FUNCTION: FUN_00499640 @ 00499640
+
+void __thiscall FUN_00499640(int param_1,undefined4 param_2,int param_3,uint param_4)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  int local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [3];
+  undefined1 local_209;
+  undefined1 local_208;
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  iVar4 = 0;
+  local_210 = param_3;
+  if (*(int *)(param_1 + 0x23c) == 0) {
+    local_21c = *(int *)(param_1 + 0xc);
+    if ((local_21c == 0) || ((int)param_4 < 1)) {
+      (*DAT_0065e3e4)(L"CDevG5KB::AccessData Param err, hDev=%x",local_21c);
+    }
+    else {
+      local_218 = (int)(param_4 + ((int)param_4 >> 0x1f & 0x1ffU)) >> 9;
+      uVar3 = param_4 & 0x800001ff;
+      bVar6 = uVar3 == 0;
+      local_214 = 0;
+      if ((int)uVar3 < 0) {
+        bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+      }
+      if (!bVar6) {
+        local_218 = local_218 + 1;
+      }
+      if (0 < (int)param_4) {
+        do {
+          _Size = param_4 - iVar4;
+          if (0x1ff < (int)_Size) {
+            _Size = 0x200;
+          }
+          FUN_004051f0(0x14);
+          _memset(local_20c,0,0x208);
+          local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+          local_208 = (undefined1)local_218;
+          local_207 = (undefined1)local_214;
+          local_214 = local_214 + 1;
+          local_20c[1] = 0x83;
+          local_20c[2] = (undefined1)param_2;
+          local_209 = 0;
+          local_206 = (undefined1)_Size;
+          local_205 = (undefined1)(_Size >> 8);
+          iVar5 = 3;
+          do {
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+            if (cVar1 != '\0') break;
+            iVar5 = iVar5 + -1;
+            FUN_004051f0(0x46);
+          } while (0 < iVar5);
+          if (iVar5 < 0) {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData err=%d",DVar2);
+            break;
+          }
+          FUN_004051f0(0x14);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+          iVar4 = iVar4 + _Size;
+        } while (iVar4 < (int)param_4);
+      }
+    }
+  }
+  else {
+    (**(code **)(**(int **)(param_1 + 0x23c) + 0x60))(param_2,param_3,param_4);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00499850 @ 00499850
+
+undefined4 __thiscall FUN_00499850(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x00499864. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 100))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,5,0,param_3,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"SetMacro failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_004998a0 @ 004998a0
+
+void __thiscall FUN_004998a0(int param_1,int param_2,uint param_3)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [5];
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  iVar4 = 0;
+  local_210 = param_2;
+  if (*(int *)(param_1 + 0x23c) == 0) {
+    DVar2 = *(DWORD *)(param_1 + 0xc);
+    local_21c = DVar2;
+    if ((DVar2 == 0) || ((int)param_3 < 1)) {
+      pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_00499a80:
+      (*DAT_0065e3e4)(pwVar7,DVar2);
+      (*DAT_0065e3e4)(L"GetMacro failed");
+    }
+    else {
+      local_218 = (int)(param_3 + ((int)param_3 >> 0x1f & 0x1ffU)) >> 9;
+      uVar3 = param_3 & 0x800001ff;
+      bVar6 = uVar3 == 0;
+      local_214 = 0;
+      if ((int)uVar3 < 0) {
+        bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+      }
+      if (!bVar6) {
+        local_218 = local_218 + 1;
+      }
+      if (0 < (int)param_3) {
+        do {
+          _Size = param_3 - iVar4;
+          if (0x1ff < (int)_Size) {
+            _Size = 0x200;
+          }
+          FUN_004051f0(0x14);
+          _memset(local_20c,0,0x208);
+          local_207 = (undefined1)local_214;
+          local_214 = local_214 + 1;
+          local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+          local_20c[1] = 0x85;
+          local_20c[2] = 0;
+          local_20c[3] = 0;
+          local_20c[4] = (undefined1)local_218;
+          local_206 = (undefined1)_Size;
+          local_205 = (undefined1)(_Size >> 8);
+          iVar5 = 3;
+          do {
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+            if (cVar1 != '\0') break;
+            iVar5 = iVar5 + -1;
+            FUN_004051f0(0x46);
+          } while (0 < iVar5);
+          if (iVar5 < 0) {
+            DVar2 = GetLastError();
+            pwVar7 = L"CDevG5KB::AccessData err=%d";
+            goto LAB_00499a80;
+          }
+          FUN_004051f0(0x14);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+          iVar4 = iVar4 + _Size;
+        } while (iVar4 < (int)param_3);
+      }
+    }
+  }
+  else {
+    (**(code **)(**(int **)(param_1 + 0x23c) + 0x68))(param_2,param_3);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00499aa0 @ 00499aa0
+
+undefined4 __thiscall FUN_00499aa0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x00499ab4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x6c))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,4,0,param_3,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"SetLED failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00499af0 @ 00499af0
+
+void __thiscall FUN_00499af0(int param_1,int param_2,uint param_3)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [5];
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  iVar4 = 0;
+  local_210 = param_2;
+  if (*(int *)(param_1 + 0x23c) == 0) {
+    DVar2 = *(DWORD *)(param_1 + 0xc);
+    local_21c = DVar2;
+    if ((DVar2 == 0) || ((int)param_3 < 1)) {
+      pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_00499cd0:
+      (*DAT_0065e3e4)(pwVar7,DVar2);
+      (*DAT_0065e3e4)(L"GetLED failed");
+    }
+    else {
+      local_218 = (int)(param_3 + ((int)param_3 >> 0x1f & 0x1ffU)) >> 9;
+      uVar3 = param_3 & 0x800001ff;
+      bVar6 = uVar3 == 0;
+      local_214 = 0;
+      if ((int)uVar3 < 0) {
+        bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+      }
+      if (!bVar6) {
+        local_218 = local_218 + 1;
+      }
+      if (0 < (int)param_3) {
+        do {
+          _Size = param_3 - iVar4;
+          if (0x1ff < (int)_Size) {
+            _Size = 0x200;
+          }
+          FUN_004051f0(0x14);
+          _memset(local_20c,0,0x208);
+          local_207 = (undefined1)local_214;
+          local_214 = local_214 + 1;
+          local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+          local_20c[1] = 0x84;
+          local_20c[2] = 0;
+          local_20c[3] = 0;
+          local_20c[4] = (undefined1)local_218;
+          local_206 = (undefined1)_Size;
+          local_205 = (undefined1)(_Size >> 8);
+          iVar5 = 3;
+          do {
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+            if (cVar1 != '\0') break;
+            iVar5 = iVar5 + -1;
+            FUN_004051f0(0x46);
+          } while (0 < iVar5);
+          if (iVar5 < 0) {
+            DVar2 = GetLastError();
+            pwVar7 = L"CDevG5KB::AccessData err=%d";
+            goto LAB_00499cd0;
+          }
+          FUN_004051f0(0x14);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+          iVar4 = iVar4 + _Size;
+        } while (iVar4 < (int)param_3);
+      }
+    }
+  }
+  else {
+    (**(code **)(**(int **)(param_1 + 0x23c) + 0x70))(param_2,param_3);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00499cf0 @ 00499cf0
+
+undefined4 __thiscall
+FUN_00499cf0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x00499d04. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x74))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,6,param_2,param_4,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"SetGame failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_00499d50 @ 00499d50
+
+void __thiscall FUN_00499d50(int param_1,undefined4 param_2,int param_3,uint param_4)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [3];
+  undefined1 local_209;
+  undefined1 local_208;
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  iVar4 = 0;
+  local_210 = param_3;
+  if (*(int *)(param_1 + 0x23c) == 0) {
+    DVar2 = *(DWORD *)(param_1 + 0xc);
+    local_21c = DVar2;
+    if ((DVar2 == 0) || ((int)param_4 < 1)) {
+      pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_00499f33:
+      (*DAT_0065e3e4)(pwVar7,DVar2);
+      (*DAT_0065e3e4)(L"GetGame failed");
+    }
+    else {
+      local_218 = (int)(param_4 + ((int)param_4 >> 0x1f & 0x1ffU)) >> 9;
+      uVar3 = param_4 & 0x800001ff;
+      bVar6 = uVar3 == 0;
+      local_214 = 0;
+      if ((int)uVar3 < 0) {
+        bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+      }
+      if (!bVar6) {
+        local_218 = local_218 + 1;
+      }
+      if (0 < (int)param_4) {
+        do {
+          _Size = param_4 - iVar4;
+          if (0x1ff < (int)_Size) {
+            _Size = 0x200;
+          }
+          FUN_004051f0(0x14);
+          _memset(local_20c,0,0x208);
+          local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+          local_208 = (undefined1)local_218;
+          local_207 = (undefined1)local_214;
+          local_214 = local_214 + 1;
+          local_20c[1] = 0x86;
+          local_20c[2] = (undefined1)param_2;
+          local_209 = 0;
+          local_206 = (undefined1)_Size;
+          local_205 = (undefined1)(_Size >> 8);
+          iVar5 = 3;
+          do {
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+            if (cVar1 != '\0') break;
+            iVar5 = iVar5 + -1;
+            FUN_004051f0(0x46);
+          } while (0 < iVar5);
+          if (iVar5 < 0) {
+            DVar2 = GetLastError();
+            pwVar7 = L"CDevG5KB::AccessData err=%d";
+            goto LAB_00499f33;
+          }
+          FUN_004051f0(0x14);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+          iVar4 = iVar4 + _Size;
+        } while (iVar4 < (int)param_4);
+      }
+    }
+  }
+  else {
+    (**(code **)(**(int **)(param_1 + 0x23c) + 0x78))(param_2,param_3,param_4);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_00499f60 @ 00499f60
+
+void FUN_00499f60(int param_1,uint param_2)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  int unaff_EDI;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [5];
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  local_210 = param_1;
+  DVar2 = *(DWORD *)(unaff_EDI + 0xc);
+  iVar4 = 0;
+  local_21c = DVar2;
+  if ((DVar2 == 0) || ((int)param_2 < 1)) {
+    pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_0049a120:
+    (*DAT_0065e3e4)(pwVar7,DVar2);
+    (*DAT_0065e3e4)(L"GetRealData failed");
+  }
+  else {
+    local_218 = (int)(param_2 + ((int)param_2 >> 0x1f & 0x1ffU)) >> 9;
+    uVar3 = param_2 & 0x800001ff;
+    bVar6 = uVar3 == 0;
+    local_214 = 0;
+    if ((int)uVar3 < 0) {
+      bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+    }
+    if (!bVar6) {
+      local_218 = local_218 + 1;
+    }
+    if (0 < (int)param_2) {
+      do {
+        _Size = param_2 - iVar4;
+        if (0x1ff < (int)_Size) {
+          _Size = 0x200;
+        }
+        FUN_004051f0(0x14);
+        _memset(local_20c,0,0x208);
+        local_207 = (undefined1)local_214;
+        local_214 = local_214 + 1;
+        local_20c[0] = ((*(int *)(*(int *)(unaff_EDI + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+        local_20c[1] = 0x88;
+        local_20c[2] = 0;
+        local_20c[3] = 0;
+        local_20c[4] = (undefined1)local_218;
+        local_206 = (undefined1)_Size;
+        local_205 = (undefined1)(_Size >> 8);
+        iVar5 = 3;
+        do {
+          cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+          if (cVar1 != '\0') break;
+          iVar5 = iVar5 + -1;
+          FUN_004051f0(0x46);
+        } while (0 < iVar5);
+        if (iVar5 < 0) {
+          DVar2 = GetLastError();
+          pwVar7 = L"CDevG5KB::AccessData err=%d";
+          goto LAB_0049a120;
+        }
+        FUN_004051f0(0x14);
+        cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+        if (cVar1 == '\0') {
+          DVar2 = GetLastError();
+          (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+        }
+        _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+        iVar4 = iVar4 + _Size;
+      } while (iVar4 < (int)param_2);
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049a140 @ 0049a140
+
+undefined4 __thiscall FUN_0049a140(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x0049a154. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x7c))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,10,0,param_3,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"SetLedRgbTab failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_0049a190 @ 0049a190
+
+void __thiscall FUN_0049a190(int param_1,int param_2,uint param_3)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  uint uVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  DWORD local_21c;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [5];
+  undefined1 local_207;
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21c;
+  iVar4 = 0;
+  local_210 = param_2;
+  if (*(int *)(param_1 + 0x23c) == 0) {
+    DVar2 = *(DWORD *)(param_1 + 0xc);
+    local_21c = DVar2;
+    if ((DVar2 == 0) || ((int)param_3 < 1)) {
+      pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_0049a370:
+      (*DAT_0065e3e4)(pwVar7,DVar2);
+      (*DAT_0065e3e4)(L"GetLedRgbTab failed");
+    }
+    else {
+      local_218 = (int)(param_3 + ((int)param_3 >> 0x1f & 0x1ffU)) >> 9;
+      uVar3 = param_3 & 0x800001ff;
+      bVar6 = uVar3 == 0;
+      local_214 = 0;
+      if ((int)uVar3 < 0) {
+        bVar6 = (uVar3 - 1 | 0xfffffe00) == 0xffffffff;
+      }
+      if (!bVar6) {
+        local_218 = local_218 + 1;
+      }
+      if (0 < (int)param_3) {
+        do {
+          _Size = param_3 - iVar4;
+          if (0x1ff < (int)_Size) {
+            _Size = 0x200;
+          }
+          FUN_004051f0(0x14);
+          _memset(local_20c,0,0x208);
+          local_207 = (undefined1)local_214;
+          local_214 = local_214 + 1;
+          local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+          local_20c[1] = 0x8a;
+          local_20c[2] = 0;
+          local_20c[3] = 0;
+          local_20c[4] = (undefined1)local_218;
+          local_206 = (undefined1)_Size;
+          local_205 = (undefined1)(_Size >> 8);
+          iVar5 = 3;
+          do {
+            cVar1 = HidD_SetFeature(local_21c,local_20c,0x208);
+            if (cVar1 != '\0') break;
+            iVar5 = iVar5 + -1;
+            FUN_004051f0(0x46);
+          } while (0 < iVar5);
+          if (iVar5 < 0) {
+            DVar2 = GetLastError();
+            pwVar7 = L"CDevG5KB::AccessData err=%d";
+            goto LAB_0049a370;
+          }
+          FUN_004051f0(0x14);
+          cVar1 = HidD_GetFeature(local_21c,local_20c,0x208);
+          if (cVar1 == '\0') {
+            DVar2 = GetLastError();
+            (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+          }
+          _memcpy((void *)(local_210 + iVar4),auStack_204,_Size);
+          iVar4 = iVar4 + _Size;
+        } while (iVar4 < (int)param_3);
+      }
+    }
+  }
+  else {
+    (**(code **)(**(int **)(param_1 + 0x23c) + 0x80))(param_2,param_3);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_21c);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049a390 @ 0049a390
+
+undefined4 __fastcall FUN_0049a390(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x0049a3a4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x34))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,0x11,0,1,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"ResetDevice failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_0049a3e0 @ 0049a3e0
+
+undefined4 __thiscall FUN_0049a3e0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  if (*(int *)(param_1 + 0x23c) != 0) {
+                    /* WARNING: Could not recover jumptable at 0x0049a3f4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x23c) + 0x54))();
+    return uVar1;
+  }
+  iVar2 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,0xb,0,param_3,0x14);
+  if (iVar2 == 0) {
+    (*DAT_0065e3e4)(L"SetScreenParam failed");
+    return 0;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_0049a430 @ 0049a430
+
+void __thiscall FUN_0049a430(int param_1,int param_2)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  size_t _Size;
+  int iVar3;
+  int iVar4;
+  int unaff_EDI;
+  wchar_t *pwVar5;
+  int local_218;
+  int local_214;
+  int local_210;
+  char local_20c [6];
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_218;
+  iVar3 = 0;
+  local_218 = param_2;
+  local_210 = param_1;
+  if (param_2 == 0) {
+    DVar2 = 0;
+    pwVar5 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_0049a5a5:
+    (*DAT_0065e3e4)(pwVar5,DVar2);
+    (*DAT_0065e3e4)(L"GetPassword failed");
+  }
+  else {
+    local_214 = 0;
+    do {
+      _Size = 6 - iVar3;
+      if (0x1ff < (int)_Size) {
+        _Size = 0x200;
+      }
+      FUN_004051f0(0x14);
+      _memset(local_20c,0,0x208);
+      local_20c[0] = ((*(int *)(*(int *)(unaff_EDI + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+      local_20c[5] = (char)local_214;
+      local_214 = local_214 + 1;
+      local_20c[1] = 0x82;
+      local_20c[2] = 1;
+      local_20c[3] = 0;
+      local_20c[4] = 1;
+      local_206 = (undefined1)_Size;
+      local_205 = (undefined1)(_Size >> 8);
+      iVar4 = 3;
+      do {
+        cVar1 = HidD_SetFeature(local_218,local_20c,0x208);
+        if (cVar1 != '\0') break;
+        iVar4 = iVar4 + -1;
+        FUN_004051f0(0x46);
+      } while (0 < iVar4);
+      if (iVar4 < 0) {
+        DVar2 = GetLastError();
+        pwVar5 = L"CDevG5KB::AccessData err=%d";
+        goto LAB_0049a5a5;
+      }
+      FUN_004051f0(0x14);
+      cVar1 = HidD_GetFeature(local_218,local_20c,0x208);
+      if (cVar1 == '\0') {
+        DVar2 = GetLastError();
+        (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar2);
+      }
+      _memcpy((void *)(local_210 + iVar3),auStack_204,_Size);
+      iVar3 = iVar3 + _Size;
+    } while (iVar3 < 6);
+  }
+  __security_check_cookie(local_4 ^ (uint)&local_218);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049a5c0 @ 0049a5c0
+
+void __thiscall FUN_0049a5c0(int param_1,byte *param_2,undefined1 *param_3)
+
+{
+  byte bVar1;
+  char cVar2;
+  DWORD DVar3;
+  size_t _Size;
+  int iVar4;
+  int iVar5;
+  bool bVar6;
+  wchar_t *pwVar7;
+  byte local_220 [4];
+  int local_21c;
+  int local_218;
+  byte *local_214;
+  undefined1 *local_210;
+  char local_20c [6];
+  undefined1 local_206;
+  undefined1 local_205;
+  undefined1 auStack_204 [512];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)local_220;
+  local_214 = param_2;
+  local_21c = *(int *)(param_1 + 0xc);
+  iVar4 = 0;
+  local_210 = param_3;
+  local_220[0] = 0;
+  local_220[1] = 0;
+  if (local_21c == 0) {
+    DVar3 = 0;
+    pwVar7 = L"CDevG5KB::AccessData Param err, hDev=%x";
+LAB_0049a78d:
+    (*DAT_0065e3e4)(pwVar7,DVar3);
+    (*DAT_0065e3e4)(L"CDevG5KB::ReadPower failed");
+  }
+  else {
+    local_218 = 0;
+    do {
+      _Size = 2 - iVar4;
+      if (0x1ff < (int)_Size) {
+        _Size = 0x200;
+      }
+      FUN_004051f0(0x14);
+      _memset(local_20c,0,0x208);
+      local_20c[0] = ((*(int *)(*(int *)(param_1 + 0x10) + 0x18) != 0x18) - 1U & 0xfd) + 9;
+      local_20c[5] = (char)local_218;
+      local_218 = local_218 + 1;
+      local_20c[1] = 0x87;
+      local_20c[2] = 2;
+      local_20c[3] = 0;
+      local_20c[4] = 1;
+      local_206 = (undefined1)_Size;
+      local_205 = (undefined1)(_Size >> 8);
+      iVar5 = 3;
+      do {
+        cVar2 = HidD_SetFeature(local_21c,local_20c,0x208);
+        if (cVar2 != '\0') break;
+        iVar5 = iVar5 + -1;
+        FUN_004051f0(0x46);
+      } while (0 < iVar5);
+      if (iVar5 < 0) {
+        DVar3 = GetLastError();
+        pwVar7 = L"CDevG5KB::AccessData err=%d";
+        goto LAB_0049a78d;
+      }
+      FUN_004051f0(0x14);
+      cVar2 = HidD_GetFeature(local_21c,local_20c,0x208);
+      if (cVar2 == '\0') {
+        DVar3 = GetLastError();
+        (*DAT_0065e3e4)(L"CDevG5KB::AccessData read err=%d",DVar3);
+      }
+      _memcpy(local_220 + iVar4,auStack_204,_Size);
+      bVar1 = local_220[1];
+      iVar4 = iVar4 + _Size;
+    } while (iVar4 < 2);
+    (*DAT_0065e3e4)(L"CDevG5KB::ReadPower  %d, %d",local_220[0],local_220[1]);
+    if (local_214 != (byte *)0x0) {
+      *local_214 = local_220[0];
+    }
+    if (local_210 != (undefined1 *)0x0) {
+      bVar6 = (bVar1 & 0xf0) != 0;
+      if ((bVar6) && ((bVar1 & 0xf) != 0)) {
+        bVar6 = false;
+      }
+      *local_210 = bVar6;
+    }
+  }
+  __security_check_cookie(local_4 ^ (uint)local_220);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049a7b0 @ 0049a7b0
+
+bool __thiscall FUN_0049a7b0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return false;
+  }
+  iVar1 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,8,0,param_3,7);
+  return iVar1 != 0;
+}
+
+
+
+FUNCTION: FUN_0049a7e0 @ 0049a7e0
+
+bool __thiscall FUN_0049a7e0(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return false;
+  }
+  iVar1 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,0xe,0,param_3,7);
+  return iVar1 != 0;
+}
+
+
+
+FUNCTION: FUN_0049a810 @ 0049a810
+
+bool __thiscall FUN_0049a810(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return false;
+  }
+  iVar1 = FUN_004993c0(param_1,*(undefined4 *)(param_1 + 0xc),1,0xf,0,param_3,7);
+  return iVar1 != 0;
+}
+
+
+
+FUNCTION: FUN_0049a840 @ 0049a840
+
+undefined4 __thiscall FUN_0049a840(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    return 0;
+  }
+  uVar1 = FUN_00499f60(param_2,param_3);
+  return uVar1;
+}
+
+
+
+FUNCTION: FUN_0049a870 @ 0049a870
+
+void __fastcall FUN_0049a870(int *param_1)
+
+{
+  int iVar1;
+  undefined1 local_84;
+  undefined1 local_83;
+  undefined1 uStack_82;
+  uint uStack_c;
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_84;
+  local_84 = 0;
+  _memset(&local_83,0,0x7f);
+  Sleep(0x1e);
+  iVar1 = (**(code **)(*param_1 + 0x70))(&local_84,0x80);
+  if (iVar1 != 0) {
+    local_83 = 0;
+    if (local_4 != 0xffffffff) {
+      uStack_82 = *(undefined1 *)(*(int *)(param_1[4] + 0x24) + 0x2fd6 + local_4 * 0x28);
+    }
+    Sleep(0x1e);
+    (**(code **)(*param_1 + 0x6c))(&stack0xffffff74,0x80);
+  }
+  __security_check_cookie(uStack_c ^ (uint)&stack0xffffff74);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049a920 @ 0049a920
+
+uint FUN_0049a920(uint *param_1,int param_2)
+
+{
+  char cVar1;
+  byte bVar2;
+  uint uVar3;
+  byte bVar4;
+  uint uVar5;
+  int iVar6;
+  byte bVar7;
+  undefined8 uVar8;
+  
+  uVar3 = (int)*param_1 >> 0x18 & 0xff;
+  bVar4 = 0;
+  uVar5 = *param_1 & 0xffffff;
+  if (uVar3 == 1) {
+    switch(uVar5) {
+    case 0x11:
+      uVar3 = 0x10101;
+      break;
+    case 0x12:
+      uVar3 = 0x10301;
+      break;
+    case 0x13:
+      uVar3 = 0x10201;
+      break;
+    case 0x14:
+      uVar3 = 0x10401;
+      break;
+    case 0x15:
+      uVar3 = 0x10501;
+      break;
+    case 0x16:
+      uVar3 = 0x32020101;
+      break;
+    case 0x17:
+      uVar3 = 0x32030101;
+      break;
+    default:
+      goto switchD_0049a94f_caseD_18;
+    case 0x19:
+      uVar3 = 0x801;
+      break;
+    case 0x1a:
+      uVar3 = 0x901;
+      break;
+    case 0x1b:
+      uVar3 = 0x32ff0701;
+      break;
+    case 0x1c:
+      uVar3 = 0x32ff0601;
+    }
+    if ((param_2 != 0) && (*(int *)(param_2 + 0x14) == 1)) {
+      if (uVar5 == 0x14) {
+        return 0x10501;
+      }
+      if (uVar5 == 0x15) {
+        return 0x10401;
+      }
+    }
+  }
+  else {
+    if ((uVar3 == 4) || (uVar3 == 3)) {
+      switch(uVar5) {
+      case 0x21:
+switchD_0049aa48_caseD_88:
+        return 0x83010002;
+      case 0x22:
+switchD_0049aa48_caseD_89:
+        return 0xcd000002;
+      case 0x23:
+switchD_0049aa48_caseD_8a:
+        return 0xb7000002;
+      case 0x24:
+switchD_0049aa48_caseD_8b:
+        return 0xb6000002;
+      case 0x25:
+switchD_0049aa48_caseD_8c:
+        return 0xb5000002;
+      case 0x26:
+switchD_0049aa48_caseD_8d:
+        return 0xe9000002;
+      case 0x27:
+switchD_0049aa48_caseD_8e:
+        return 0xea000002;
+      case 0x28:
+switchD_0049aa48_caseD_8f:
+        return 0xe2000002;
+      case 0x29:
+        return 0x6f000002;
+      case 0x2a:
+        return 0x70000002;
+      case 0x30:
+        return 0x8a010002;
+      case 0x31:
+switchD_0049aa48_caseD_99:
+        return 0x92010002;
+      case 0x32:
+switchD_0049aa48_caseD_9a:
+        return 0x94010002;
+      case 0x33:
+        return 0x21020002;
+      case 0x34:
+switchD_0049aa48_caseD_9b:
+        return 0x23020002;
+      case 0x35:
+        return 0x24020002;
+      case 0x36:
+        return 0x25020002;
+      case 0x37:
+        return 0x26020002;
+      case 0x38:
+        return 0x27020002;
+      case 0x39:
+        return 0x2a020002;
+      }
+    }
+    else {
+      if (uVar3 == 2) {
+        bVar4 = (byte)param_1[1];
+        if (bVar4 == 0) {
+          if (*(char *)((int)param_1 + 5) == -6) {
+            return 0xd;
+          }
+          if (*(char *)((int)param_1 + 5) == -5) {
+            return 0x10d;
+          }
+        }
+        bVar2 = *(byte *)((int)param_1 + 5);
+        if ((bVar2 == 0) || (5 < bVar2)) {
+          switch(bVar2) {
+          case 0x40:
+            return 0x2c000000;
+          default:
+            bVar2 = FUN_00482180();
+            uVar3 = FUN_00482180();
+            bVar7 = (bVar4 & 1) != 0;
+            if ((bVar4 & 2) != 0) {
+              bVar7 = bVar7 | 2;
+            }
+            if ((bVar4 & 4) != 0) {
+              bVar7 = bVar7 | 4;
+            }
+            if ((bVar4 & 8) != 0) {
+              bVar7 = bVar7 | 8;
+            }
+            if ((bVar4 & 0x10) != 0) {
+              bVar7 = bVar7 | 0x10;
+            }
+            if ((bVar4 & 0x20) != 0) {
+              bVar7 = bVar7 | 0x20;
+            }
+            if ((bVar4 & 0x40) != 0) {
+              bVar7 = bVar7 | 0x40;
+            }
+            if ((char)bVar4 < '\0') {
+              bVar7 = bVar7 | 0x80;
+            }
+            return (((uVar3 & 0xff) << 8 | (uint)bVar2) << 8 | (uint)bVar7) << 8;
+          case 0x88:
+            goto switchD_0049aa48_caseD_88;
+          case 0x89:
+            goto switchD_0049aa48_caseD_89;
+          case 0x8a:
+            goto switchD_0049aa48_caseD_8a;
+          case 0x8b:
+            goto switchD_0049aa48_caseD_8b;
+          case 0x8c:
+            goto switchD_0049aa48_caseD_8c;
+          case 0x8d:
+            goto switchD_0049aa48_caseD_8d;
+          case 0x8e:
+            goto switchD_0049aa48_caseD_8e;
+          case 0x8f:
+            goto switchD_0049aa48_caseD_8f;
+          case 0x99:
+            goto switchD_0049aa48_caseD_99;
+          case 0x9a:
+            goto switchD_0049aa48_caseD_9a;
+          case 0x9b:
+            goto switchD_0049aa48_caseD_9b;
+          }
+        }
+        goto switchD_0049acab_caseD_ad;
+      }
+      if (uVar3 == 5) {
+        uVar3 = param_1[1];
+        uVar8 = FUN_00479f30();
+        iVar6 = (int)((ulonglong)uVar8 >> 0x20);
+        if ((int)uVar8 != 0) {
+          cVar1 = *(char *)(iVar6 + 0xf);
+          uVar3 = 0;
+          bVar4 = 1;
+          if (cVar1 == '\0') {
+            uVar3 = 1;
+            bVar4 = *(byte *)(iVar6 + 0xe);
+          }
+          else if (cVar1 == '\x02') {
+            uVar3 = 4;
+          }
+          else if (cVar1 == '\x01') {
+            uVar3 = 2;
+          }
+          return ((uint)bVar4 << 8 | uVar3) << 8 | 3;
+        }
+        (*DAT_0065e3e4)(L"keyinfo_to_hardware_code can\'t find macro id 0x%x",uVar3);
+      }
+      else if (uVar3 == 6) {
+        switch(uVar5) {
+        case 0x43:
+          return 0x1d0100;
+        case 0x48:
+          return 0x160100;
+        case 0x51:
+          return 0x3d0400;
+        case 0x52:
+          return 0xf0800;
+        case 0x54:
+          return 0x150800;
+        case 0x55:
+          return 0x70800;
+        case 0x56:
+          return 0x2e0100;
+        case 0x57:
+          return 0x2d0100;
+        case 0x5a:
+          return 0x4c0500;
+        case 0x60:
+          return 7;
+        case 0x61:
+          return 0x1000007;
+        case 0x62:
+          return 0x2000007;
+        case 99:
+          return 0x4000007;
+        case 100:
+          return 0x2000010;
+        case 0x65:
+          return 0x4000010;
+        case 0x66:
+          return 0x7000005;
+        case 0x67:
+          return 0x7000006;
+        case 0x68:
+          return 0x7000007;
+        case 0x69:
+          return 0x7000008;
+        case 0x6a:
+          return 0x7000009;
+        case 0xa2:
+switchD_0049abaa_caseD_a2:
+          return 0;
+        }
+      }
+      else {
+        if (uVar3 == 9) {
+          if (uVar5 != 0) {
+            uVar3 = FUN_00468420();
+            return uVar3;
+          }
+switchD_0049acab_caseD_ad:
+          return param_1[2];
+        }
+        if (uVar3 == 8) {
+          switch(uVar5) {
+          case 0xa2:
+          case 0xa7:
+            goto switchD_0049abaa_caseD_a2;
+          case 0xa4:
+            switch(*(ushort *)((int)param_1 + 10) & 0xff) {
+            case 0xf0:
+              uVar3 = 1;
+              bVar4 = 1;
+              break;
+            case 0xf1:
+              uVar3 = 1;
+              bVar4 = 2;
+              break;
+            case 0xf2:
+              uVar3 = 1;
+              bVar4 = 3;
+              break;
+            case 0xf3:
+              uVar3 = 1;
+              bVar4 = 4;
+              break;
+            case 0xf4:
+              uVar3 = 1;
+              bVar4 = 5;
+              break;
+            default:
+              uVar3 = 0;
+            }
+            return ((((int)param_1[2] >> 8 & 0xffU) << 8 | (uint)(byte)param_1[2]) << 8 |
+                   (uint)bVar4) << 8 | uVar3;
+          case 0xa6:
+            return (param_1[2] - 1) * 0x1000000 | 0x505;
+          case 0xa8:
+            return 0x105;
+          case 0xa9:
+            return 0x205;
+          case 0xaa:
+            return 0x405;
+          case 0xab:
+            return 0xe;
+          case 0xad:
+            goto switchD_0049acab_caseD_ad;
+          case 0xae:
+            return 8;
+          }
+        }
+      }
+    }
+switchD_0049a94f_caseD_18:
+    uVar3 = 0xffffffff;
+  }
+  return uVar3;
+}
+
+
+
+FUNCTION: FUN_0049b000 @ 0049b000
+
+/* WARNING: Function: __alloca_probe replaced with injection: alloca_probe */
+
+void __thiscall FUN_0049b000(int param_1,int param_2,void *param_3)
+
+{
+  wchar_t *_Src;
+  ushort uVar1;
+  char cVar2;
+  byte bVar3;
+  size_t sVar4;
+  int iVar5;
+  byte bVar6;
+  ushort *puVar7;
+  ushort *puVar8;
+  int iStack_1018;
+  int iStack_1014;
+  ushort *puStack_1010;
+  void *local_100c;
+  int local_1008;
+  byte abStack_1004 [4096];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&iStack_1018;
+  local_100c = param_3;
+  local_1008 = param_1;
+  if (param_1 == 0) {
+    __security_check_cookie(local_4 ^ (uint)&iStack_1018);
+    return;
+  }
+  _memset(abStack_1004 + 1,0,0xfff);
+  _Src = (wchar_t *)(param_1 + 0x14);
+  if (_Src == (wchar_t *)0x0) {
+    sVar4 = 0;
+  }
+  else {
+    sVar4 = _wcsnlen(_Src,0x1e);
+  }
+  sVar4 = sVar4 * 2;
+  abStack_1004[0] = (byte)sVar4;
+  _memcpy(abStack_1004 + 1,_Src,sVar4);
+  iStack_1018 = 0;
+  sVar4 = sVar4 + 1;
+  if (0 < *(int *)(param_1 + 0x58)) {
+    puVar7 = (ushort *)(param_1 + 0x5c);
+    do {
+      iStack_1018 = iStack_1018 + 1;
+      uVar1 = *puVar7;
+      puVar8 = puVar7 + 6;
+      puStack_1010 = puVar8;
+      if (uVar1 == 0) break;
+      cVar2 = '\0';
+      switch(uVar1) {
+      case 0x10:
+      case 0xa0:
+        bVar3 = 0xe1;
+        break;
+      case 0x11:
+      case 0xa2:
+        bVar3 = 0xe0;
+        break;
+      case 0x12:
+      case 0xa4:
+        bVar3 = 0xe2;
+        break;
+      default:
+        goto switchD_0049b0d8_caseD_13;
+      case 0x5b:
+        bVar3 = 0xe3;
+        break;
+      case 0x5c:
+        bVar3 = 0xe7;
+        break;
+      case 0xa1:
+        bVar3 = 0xe5;
+        break;
+      case 0xa3:
+        bVar3 = 0xe4;
+        break;
+      case 0xa5:
+        bVar3 = 0xe6;
+        break;
+      case 0xf0:
+        bVar3 = 1;
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf1:
+        bVar3 = 2;
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf2:
+        bVar3 = 4;
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf3:
+        bVar3 = 8;
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf4:
+        bVar3 = 0x10;
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf5:
+        bVar3 = (byte)puVar7[4];
+        goto LAB_0049b22a;
+      case 0xf6:
+        bVar3 = -(char)puVar7[4];
+LAB_0049b22a:
+        cVar2 = '\x05';
+        goto LAB_0049b22c;
+      case 0xf8:
+        bVar3 = (byte)puVar7[4];
+        cVar2 = '\x03';
+        goto LAB_0049b22c;
+      case 0xf9:
+        bVar3 = (byte)puVar7[4];
+        cVar2 = '\x04';
+LAB_0049b22c:
+        if (bVar3 != 0) goto LAB_0049b0e3;
+switchD_0049b0d8_caseD_13:
+        iVar5 = 0;
+        do {
+          if ((byte)(&DAT_0061a289)[iVar5 * 2] == uVar1) {
+            bVar3 = (&DAT_0061a288)[iVar5 * 2];
+            goto LAB_0049b254;
+          }
+          iVar5 = iVar5 + 1;
+        } while (iVar5 < 0x73);
+        bVar3 = 0;
+        goto LAB_0049b254;
+      }
+      cVar2 = '\x01';
+LAB_0049b0e3:
+      if ((*(int *)(param_2 + 0x10) == 0) || (*(int *)(*(int *)(param_2 + 0x10) + 0x14) != 1)) {
+LAB_0049b254:
+        if (bVar3 != 0) goto LAB_0049b10d;
+        (*DAT_0065e3e4)(L"StMacro_To_HdMacro: get wrong hid");
+      }
+      else {
+        if (uVar1 == 0xf3) {
+          bVar3 = 0x10;
+        }
+        else {
+          if (uVar1 != 0xf4) goto LAB_0049b254;
+          bVar3 = 8;
+        }
+LAB_0049b10d:
+        iStack_1014 = *(int *)(puVar7 + 2);
+        if (0xfffff < iStack_1014) {
+          iStack_1014 = 0xfffff;
+        }
+        bVar6 = (byte)((uint)iStack_1014 >> 0x10) & 0xf | cVar2 << 4;
+        abStack_1004[sVar4] = bVar6;
+        if ((((cVar2 != '\x03') && (cVar2 != '\x04')) && (cVar2 != '\x05')) && (puVar7[1] == 0)) {
+          abStack_1004[sVar4] = bVar6 | 0x80;
+        }
+        abStack_1004[sVar4 + 1] = (byte)((uint)iStack_1014 >> 8);
+        abStack_1004[sVar4 + 2] = (byte)iStack_1014;
+        abStack_1004[sVar4 + 3] = bVar3;
+        sVar4 = sVar4 + 4;
+      }
+      puVar7 = puVar8;
+    } while (iStack_1018 < *(int *)(local_1008 + 0x58));
+  }
+  if (local_100c != (void *)0x0) {
+    _memcpy(local_100c,abStack_1004,sVar4);
+  }
+  __security_check_cookie(local_4 ^ (uint)&iStack_1018);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049b048 @ 0049b048
+
+void FUN_0049b048(int param_1,int param_2,ushort *param_3,void *param_4,int param_5,
+                 undefined1 param_6)
+
+{
+  wchar_t *_Src;
+  ushort uVar1;
+  char cVar2;
+  char cVar3;
+  size_t sVar4;
+  int iVar5;
+  byte bVar6;
+  ushort *puVar7;
+  ushort *puVar8;
+  int unaff_EDI;
+  uint in_stack_00001018;
+  int in_stack_00001020;
+  
+  _memset(&stack0x00000019,0,0xfff);
+  _Src = (wchar_t *)(unaff_EDI + 0x14);
+  if (_Src == (wchar_t *)0x0) {
+    sVar4 = 0;
+  }
+  else {
+    sVar4 = _wcsnlen(_Src,0x1e);
+  }
+  sVar4 = sVar4 * 2;
+  param_6 = (undefined1)sVar4;
+  _memcpy(&stack0x00000019,_Src,sVar4);
+  param_1 = 0;
+  sVar4 = sVar4 + 1;
+  if (0 < *(int *)(unaff_EDI + 0x58)) {
+    puVar7 = (ushort *)(unaff_EDI + 0x5c);
+    do {
+      param_1 = param_1 + 1;
+      uVar1 = *puVar7;
+      puVar8 = puVar7 + 6;
+      param_3 = puVar8;
+      if (uVar1 == 0) break;
+      cVar2 = '\0';
+      switch(uVar1) {
+      case 0x10:
+      case 0xa0:
+        cVar3 = -0x1f;
+        break;
+      case 0x11:
+      case 0xa2:
+        cVar3 = -0x20;
+        break;
+      case 0x12:
+      case 0xa4:
+        cVar3 = -0x1e;
+        break;
+      default:
+        goto switchD_0049b0d8_caseD_13;
+      case 0x5b:
+        cVar3 = -0x1d;
+        break;
+      case 0x5c:
+        cVar3 = -0x19;
+        break;
+      case 0xa1:
+        cVar3 = -0x1b;
+        break;
+      case 0xa3:
+        cVar3 = -0x1c;
+        break;
+      case 0xa5:
+        cVar3 = -0x1a;
+        break;
+      case 0xf0:
+        cVar3 = '\x01';
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf1:
+        cVar3 = '\x02';
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf2:
+        cVar3 = '\x04';
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf3:
+        cVar3 = '\b';
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf4:
+        cVar3 = '\x10';
+        cVar2 = '\x02';
+        goto LAB_0049b0e3;
+      case 0xf5:
+        cVar3 = (char)puVar7[4];
+        goto LAB_0049b22a;
+      case 0xf6:
+        cVar3 = -(char)puVar7[4];
+LAB_0049b22a:
+        cVar2 = '\x05';
+        goto LAB_0049b22c;
+      case 0xf8:
+        cVar3 = (char)puVar7[4];
+        cVar2 = '\x03';
+        goto LAB_0049b22c;
+      case 0xf9:
+        cVar3 = (char)puVar7[4];
+        cVar2 = '\x04';
+LAB_0049b22c:
+        if (cVar3 != '\0') goto LAB_0049b0e3;
+switchD_0049b0d8_caseD_13:
+        iVar5 = 0;
+        do {
+          if ((byte)(&DAT_0061a289)[iVar5 * 2] == uVar1) {
+            cVar3 = (&DAT_0061a288)[iVar5 * 2];
+            goto LAB_0049b254;
+          }
+          iVar5 = iVar5 + 1;
+        } while (iVar5 < 0x73);
+        cVar3 = '\0';
+        goto LAB_0049b254;
+      }
+      cVar2 = '\x01';
+LAB_0049b0e3:
+      if ((*(int *)(in_stack_00001020 + 0x10) == 0) ||
+         (*(int *)(*(int *)(in_stack_00001020 + 0x10) + 0x14) != 1)) {
+LAB_0049b254:
+        if (cVar3 != '\0') goto LAB_0049b10d;
+        (*DAT_0065e3e4)(L"StMacro_To_HdMacro: get wrong hid");
+      }
+      else {
+        if (uVar1 == 0xf3) {
+          cVar3 = '\x10';
+        }
+        else {
+          if (uVar1 != 0xf4) goto LAB_0049b254;
+          cVar3 = '\b';
+        }
+LAB_0049b10d:
+        param_2 = *(int *)(puVar7 + 2);
+        if (0xfffff < param_2) {
+          param_2 = 0xfffff;
+        }
+        bVar6 = (byte)((uint)param_2 >> 0x10) & 0xf | cVar2 << 4;
+        (&param_6)[sVar4] = bVar6;
+        if ((((cVar2 != '\x03') && (cVar2 != '\x04')) && (cVar2 != '\x05')) && (puVar7[1] == 0)) {
+          (&param_6)[sVar4] = bVar6 | 0x80;
+        }
+        (&stack0x00000019)[sVar4] = (char)((uint)param_2 >> 8);
+        (&stack0x0000001a)[sVar4] = (char)param_2;
+        (&stack0x0000001b)[sVar4] = cVar3;
+        sVar4 = sVar4 + 4;
+      }
+      puVar7 = puVar8;
+    } while (param_1 < *(int *)(param_5 + 0x58));
+  }
+  if (param_4 != (void *)0x0) {
+    _memcpy(param_4,&param_6,sVar4);
+  }
+  __security_check_cookie(in_stack_00001018 ^ (uint)&param_1);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049b3c0 @ 0049b3c0
+
+void __fastcall FUN_0049b3c0(undefined4 param_1)
+
+{
+  FUN_0049b000(param_1,0);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049b3d0 @ 0049b3d0
+
+/* WARNING: Function: __alloca_probe replaced with injection: alloca_probe */
+/* WARNING: Type propagation algorithm not settling */
+
+void __fastcall
+FUN_0049b3d0(int param_1,int *param_2,int *param_3,int param_4,void *param_5,int *param_6)
+
+{
+  size_t _Size;
+  ushort uVar1;
+  undefined4 uVar2;
+  void *pvVar3;
+  int iVar4;
+  uint uVar5;
+  int *extraout_EDX;
+  int iVar6;
+  int *extraout_EDX_00;
+  int iVar7;
+  short sVar8;
+  uint *puVar9;
+  int iVar10;
+  byte *pbVar11;
+  uint _Size_00;
+  int local_21d4;
+  uint local_21d0;
+  int local_21cc;
+  uint *local_21c8;
+  uint *local_21c4;
+  int local_21c0;
+  byte *pbStack_21bc;
+  int local_21b8;
+  int *local_21b4;
+  undefined1 *puStack_21b0;
+  int iStack_21ac;
+  int *local_21a8;
+  int local_21a4;
+  int *local_21a0;
+  void *local_219c;
+  int *local_2198;
+  ushort auStack_2194 [200];
+  undefined1 uStack_2004;
+  undefined1 auStack_2003 [8191];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_21d4;
+  local_219c = param_5;
+  local_21b4 = param_3;
+  local_21a0 = param_6;
+  local_21cc = param_1;
+  local_21a8 = param_2;
+  if (((param_4 == 0) || (param_1 == 0)) || (param_3[4] == 0)) goto LAB_0049b630;
+  local_21a4 = *param_2;
+  iVar7 = param_3[0xa5];
+  iVar4 = *(int *)(param_3[4] + 0x24);
+  iVar10 = iVar4 + 0x18;
+  local_2198 = (int *)0x0;
+  local_21c0 = iVar10;
+  if (*(char *)(iVar4 + 0x2f96) != '\0') {
+    Sleep(0x1e);
+  }
+  puVar9 = (uint *)(param_4 + 0x38);
+  local_21b8 = iVar7 * 4;
+  local_21d0 = 0;
+  local_21d4 = local_21cc;
+  local_21c4 = puVar9;
+  do {
+    local_21c8 = puVar9;
+    if ((*(uint *)(iVar10 + 0x2d3c) & 1 << ((byte)local_21d0 & 0x1f)) == 0) {
+      iVar7 = 0;
+      pbVar11 = (byte *)(iVar10 + 0xc);
+      do {
+        if (*puVar9 != 0) {
+          iVar4 = (**(code **)(*param_3 + 0x98))(puVar9,param_3[4]);
+          uVar5 = (uint)*pbVar11;
+          if ((iVar4 == -1) || (0x8f < uVar5)) {
+            FUN_00449770(L"Invaild keycode, Layer=%d, Key[%d](Major=%x, Minor=%x, Combo{modify=%x, vk1=%x, vk2=%x}, Parameter=%x), MatrixInx=%d, "
+                         ,local_21d0,iVar7,(int)*puVar9 >> 0x18 & 0xff,*puVar9 & 0xffffff,
+                         (char)puVar9[1],*(undefined1 *)((int)puVar9 + 5),
+                         *(undefined1 *)((int)puVar9 + 6),puVar9[2],uVar5);
+            param_2 = extraout_EDX;
+            goto LAB_0049b630;
+          }
+          *(int *)(local_21d4 + uVar5 * 4) = iVar4;
+        }
+        iVar7 = iVar7 + 1;
+        puVar9 = puVar9 + 4;
+        pbVar11 = pbVar11 + 0x10;
+      } while (iVar7 < 0x90);
+      iVar10 = local_21c0;
+      if (*(char *)(local_21c0 + 0x2f7d) != '\0') {
+        *(undefined4 *)(local_21d4 + -4 + local_21b8) = 0xa55a0000;
+      }
+    }
+    local_21d4 = local_21d4 + local_21b8;
+    local_21d0 = local_21d0 + 1;
+    puVar9 = local_21c8 + 0x240;
+  } while ((int)local_21d0 < 4);
+  uStack_2004 = 0;
+  local_21c8 = puVar9;
+  _memset(auStack_2003,0,0x1fff);
+  auStack_2194[0] = 0;
+  _memset(auStack_2194 + 1,0,0x18e);
+  iVar7 = 0;
+  puStack_21b0 = &uStack_2004;
+  iStack_21ac = 1;
+  local_21d0 = 0;
+  local_21d4 = 0;
+  local_21c8 = local_21c4;
+  do {
+    iVar4 = local_21d4;
+    if ((*(uint *)(local_21c0 + 0x2d3c) & 1 << ((byte)local_21d4 & 0x1f)) == 0) {
+      iVar10 = 0;
+      pbStack_21bc = (byte *)(local_21c0 + 0xc);
+      local_21c4 = local_21c8;
+      do {
+        if (*(char *)((int)local_21c4 + 3) == '\x05') {
+          iVar6 = DAT_006709a8;
+          if (local_21c4[1] != 0xffff0100) {
+            iVar6 = FUN_00479c80(*(undefined4 *)(DAT_006709a8 + 0x10),local_21c4[1]);
+          }
+          if ((iVar6 == 0) || (iVar6 = *(int *)(iVar6 + 0x14), iVar6 == 0)) {
+            (*DAT_0065e3e4)(L"Key[%d][%d] Set To Macro NULL",iVar4,iVar10);
+          }
+          else {
+            (*DAT_0065e3e4)(L"Key[%d][%d] Set To Macro %s(0x%08x), Macro_Buffer_ID=%d",iVar4,iVar10,
+                            iVar6 + 0x14,*(undefined4 *)(iVar6 + 4),*(undefined4 *)(iVar6 + 0x50));
+            uVar5 = (uint)*pbStack_21bc;
+            if (uVar5 < 0x90) {
+              if (*(int *)(iVar6 + 0x50) < 1) {
+                if (local_21a4 <= (int)(local_21d0 & 0xffff)) {
+                  (*DAT_0065e3e4)(L"!!!!Macro buffer too small");
+                  iVar4 = local_21d4;
+                  break;
+                }
+                *(int *)(iVar6 + 0x50) = iStack_21ac;
+                iStack_21ac = iStack_21ac + 1;
+                (*DAT_0065e3e4)(L"New Assign Buffer_ID= %d",*(undefined4 *)(iVar6 + 0x50));
+                iVar4 = FUN_0049b000(local_21b4,puStack_21b0);
+                auStack_2194[iVar7 * 2] = (short)local_21d0;
+                local_21d0 = local_21d0 + iVar4;
+                auStack_2194[iVar7 * 2U + 1] = (short)iVar4;
+                iVar7 = iVar7 + 1;
+                puStack_21b0 = puStack_21b0 + iVar4;
+              }
+              *(undefined1 *)(local_21cc + 3 + uVar5 * 4) = 0;
+              puVar9 = (uint *)(local_21cc + uVar5 * 4);
+              *puVar9 = *puVar9 | *(int *)(iVar6 + 0x50) * 0x1000000 - 0x1000000U;
+              iVar4 = local_21d4;
+            }
+            else {
+              MessageBoxW((HWND)0x0,L"Matrix inx warning",L"Warning",0);
+              iVar4 = local_21d4;
+            }
+          }
+        }
+        pbStack_21bc = pbStack_21bc + 0x10;
+        iVar10 = iVar10 + 1;
+        local_21c4 = local_21c4 + 4;
+      } while (iVar10 < 0x90);
+    }
+    pvVar3 = local_219c;
+    local_21cc = local_21cc + local_21b8;
+    local_21c8 = local_21c8 + 0x240;
+    local_21d4 = iVar4 + 1;
+  } while (local_21d4 < 4);
+  if (iVar7 < 1) {
+LAB_0049b838:
+    param_2 = (int *)0x1;
+  }
+  else {
+    iVar10 = 0;
+    iVar6 = 0;
+    iVar4 = 0;
+    local_21b4 = (int *)0x0;
+    _Size = iVar7 * 4;
+    sVar8 = (short)_Size;
+    if (1 < iVar7) {
+      do {
+        uVar1 = auStack_2194[iVar4 * 2U + 1];
+        auStack_2194[iVar4 * 2] = auStack_2194[iVar4 * 2] + sVar8;
+        auStack_2194[iVar4 * 2U + 2] = auStack_2194[iVar4 * 2U + 2] + sVar8;
+        iVar10 = iVar10 + (uint)uVar1;
+        uVar2 = iVar4 * 2;
+        iVar4 = iVar4 + 2;
+        iVar6 = iVar6 + (uint)auStack_2194[uVar2 + 3];
+      } while (iVar4 < iVar7 + -1);
+    }
+    uVar5 = 0;
+    if (iVar4 < iVar7) {
+      auStack_2194[iVar4 * 2] = auStack_2194[iVar4 * 2] + sVar8;
+      uVar5 = (uint)auStack_2194[iVar4 * 2U + 1];
+    }
+    _Size_00 = local_21d0 & 0xffff;
+    if (iVar6 + iVar10 + uVar5 == _Size_00) {
+      _memcpy(local_219c,auStack_2194,_Size);
+      _memcpy((void *)((int)pvVar3 + _Size),&uStack_2004,_Size_00);
+      *local_21a8 = _Size_00 + _Size;
+      if (local_21a0 != (int *)0x0) {
+        *local_21a0 = iVar7;
+      }
+      goto LAB_0049b838;
+    }
+    (*DAT_0065e3e4)(L"!!!!nTotalSize!=nAddr");
+    param_2 = local_2198;
+  }
+  if (DAT_006709a8 != 0) {
+    FUN_00479f60(*(undefined4 *)(DAT_006709a8 + 0x10));
+    param_2 = extraout_EDX_00;
+  }
+LAB_0049b630:
+  __security_check_cookie(local_4 ^ (uint)&local_21d4,param_2);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049b860 @ 0049b860
+
+void FUN_0049b860(int param_1,uint param_2,uint param_3)
+
+{
+  int unaff_EBX;
+  int iVar1;
+  uint uVar2;
+  wchar_t local_cc [100];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)local_cc;
+  if (DAT_0065e3e0 != 0) {
+    iVar1 = 0;
+    uVar2 = 1;
+    do {
+      if (((param_2 & uVar2) == 0) && ((param_3 & uVar2) != 0)) {
+        __snwprintf_s(local_cc,100,99,L"Key Layer%d ---------------------",iVar1 + 1);
+        (*DAT_0065e3e4)(local_cc);
+        FUN_00407e70(param_1 + *(int *)(unaff_EBX + 0x294) * iVar1 * 4,
+                     *(int *)(unaff_EBX + 0x294) * 4,0x28,4);
+      }
+      iVar1 = iVar1 + 1;
+      uVar2 = uVar2 << 1 | (uint)((int)uVar2 < 0);
+    } while (iVar1 < 4);
+  }
+  __security_check_cookie(local_4 ^ (uint)local_cc);
+  return;
+}
+
+
+
+FUNCTION: FUN_0049b910 @ 0049b910
+
+undefined4 FUN_0049b910(int param_1,byte param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  char cVar3;
+  int iVar4;
+  uint uVar5;
+  byte bVar6;
+  undefined1 uVar7;
+  int in_EAX;
+  undefined1 uVar8;
+  int iVar9;
+  char *pcVar10;
+  byte *pbVar11;
+  int unaff_ESI;
+  uint uVar12;
+  byte *local_c;
+  uint local_8;
+  int local_4;
+  
+  iVar4 = *(int *)(*(int *)(in_EAX + 0x10) + 0x24);
+  bVar6 = *(byte *)(param_1 + 0x243c);
+  iVar9 = iVar4 + 0x18;
+  if (((param_2 & 0x20) != 0) && (*(int *)(iVar4 + 0x2d95) != 0)) {
+    (*DAT_0065e3e4)(L"ResetItem:");
+    pcVar10 = (char *)(iVar4 + 0x2d96);
+    local_c = (byte *)0x2;
+    do {
+      uVar12 = (uint)(byte)pcVar10[-1];
+      cVar3 = *pcVar10;
+      if ((uVar12 != 0) || (cVar3 != '\0')) {
+        (*DAT_0065e3e4)(L"Cfg[%d]=%02x",uVar12,cVar3);
+        *(char *)(uVar12 + unaff_ESI) = cVar3;
+      }
+      pcVar10 = pcVar10 + 2;
+      local_c = (byte *)((int)local_c + -1);
+    } while (local_c != (byte *)0x0);
+  }
+  if ((param_2 & 2) != 0) {
+    local_c = (byte *)(iVar4 + 0x2fd6);
+    *(undefined1 *)(unaff_ESI + 0x21) = *(undefined1 *)(iVar4 + (uint)bVar6 * 0x28 + 0x2fd6);
+    local_8 = 1;
+    pbVar11 = (byte *)(param_1 + 0x2f88);
+    local_4 = 0x13;
+    do {
+      if (((*(uint *)(iVar4 + 0x2d44) & local_8) == 0) && (*local_c != 0)) {
+        uVar8 = *(undefined1 *)(pbVar11[1] + 0x2e10 + iVar9);
+        if (pbVar11[2] == 0) {
+          bVar6 = 0;
+        }
+        else {
+          bVar6 = *(byte *)(iVar4 + 0x2fa1);
+        }
+        iVar1 = (uint)*local_c * 2;
+        bVar6 = bVar6 & 0xf | *(char *)(*pbVar11 + 0x2df0 + iVar9) << 4;
+        *(undefined1 *)(iVar1 + 0x53 + unaff_ESI) = uVar8;
+        *(byte *)(iVar1 + 0x54 + unaff_ESI) = bVar6;
+        if (*(byte *)(unaff_ESI + 0x21) == *local_c) {
+          *(undefined1 *)(unaff_ESI + 0x22) = uVar8;
+          *(byte *)(unaff_ESI + 0x23) = bVar6;
+          *(byte *)(unaff_ESI + 6) = pbVar11[3];
+        }
+      }
+      local_c = local_c + 0x28;
+      pbVar11 = pbVar11 + 0x24;
+      local_8 = local_8 << 1 | (uint)((int)local_8 < 0);
+      local_4 = local_4 + -1;
+    } while (local_4 != 0);
+    if (*(char *)(iVar4 + 0x2d81) != '\0') {
+      uVar12 = (uint)*(byte *)(param_1 + 0x3344);
+      iVar1 = iVar4 + 0x3394 + uVar12 * 0x28;
+      if (*(char *)(iVar4 + 0x339b + uVar12 * 0x28) != '\0') {
+        iVar2 = param_1 + 0x243c + uVar12 * 0x24;
+        uVar5 = *(uint *)(iVar2 + 0xf10);
+        uVar8 = 0;
+        if (uVar5 < 0xff0001) {
+          if (uVar5 == 0xff0000) {
+            uVar8 = 2;
+          }
+          else if (uVar5 == 0xff) {
+            uVar8 = 1;
+          }
+          else if (uVar5 == 0xff00) {
+            uVar8 = 0;
+          }
+          else {
+            uVar8 = 0;
+            if (uVar5 == 0xffff) {
+              uVar8 = 3;
+            }
+          }
+        }
+        else if (uVar5 == 0xff00ff) {
+          uVar8 = 5;
+        }
+        else if (uVar5 == 0xffff00) {
+          uVar8 = 4;
+        }
+        else if (uVar5 == 0xffffff) {
+          uVar8 = 6;
+        }
+        if (*(char *)(iVar2 + 0xf0e) != '\0') {
+          uVar8 = 7;
+        }
+        *(undefined1 *)(unaff_ESI + 0x26) = uVar8;
+      }
+      *(undefined1 *)(unaff_ESI + 0x25) = *(undefined1 *)(iVar1 + 2);
+      if (*(char *)(iVar1 + 4) != '\0') {
+        *(undefined1 *)(unaff_ESI + 0x27) = *(undefined1 *)(param_1 + 0x3349 + uVar12 * 0x24);
+      }
+      if (*(char *)(iVar1 + 3) != '\0') {
+        *(undefined1 *)(unaff_ESI + 0x28) =
+             *(undefined1 *)(param_1 + 0x243c + (uVar12 * 9 + 0x3c3) * 4);
+      }
+    }
+  }
+  iVar1 = *(int *)(iVar4 + 0x2d40);
+  if (iVar1 != 0) {
+    *(undefined1 *)(unaff_ESI + 2) = *(undefined1 *)(param_1 + 0x3340);
+    *(byte *)(unaff_ESI + 3) =
+         (((ushort)((uint)iVar1 >> 0x10) & 0xff) == *(ushort *)(param_1 + 0x3340)) - 1U & 10;
+  }
+  if (*(int *)(param_1 + 0x3334) == 0) {
+    uVar8 = (undefined1)*(undefined4 *)(param_1 + 0x3338);
+  }
+  else {
+    uVar8 = 0;
+  }
+  *(undefined1 *)(unaff_ESI + 8) = uVar8;
+  if (*(short *)(param_1 + 0x333c) == 0) {
+    uVar7 = *(undefined1 *)(*(ushort *)(param_1 + 0x333e) + 0x2dd4 + iVar9);
+  }
+  else {
+    uVar7 = 0;
+  }
+  *(undefined1 *)(unaff_ESI + 9) = uVar7;
+  *(undefined1 *)(unaff_ESI + 5) = 0;
+  if ((*(byte *)(iVar4 + 0x2d94) & 1) != 0) {
+    *(byte *)(unaff_ESI + 0xb) = *(byte *)(param_1 + 0x3330) & 1;
+  }
+  (*DAT_0065e3e4)(L"FillCfg_LowDaly: Cfg[2](Debounce)=%d, Cfg[8](Tap)=%d, Cfg[9](Sleep)=%d",
+                  *(undefined1 *)(unaff_ESI + 2),uVar8,uVar7);
+  return 1;
+}
+
+
+
+FUNCTION: FUN_0049bbf0 @ 0049bbf0
+
+undefined4 FUN_0049bbf0(int param_1,int param_2,uint param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  byte bVar3;
+  int iVar4;
+  undefined1 uVar5;
+  int iVar6;
+  int unaff_EBX;
+  uint uVar7;
+  byte *pbVar8;
+  undefined1 *puVar9;
+  int iVar10;
+  char *pcVar11;
+  byte *pbVar12;
+  int iStack_c;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 0x10) + 0x24);
+  bVar3 = *(byte *)(param_2 + 0x243c);
+  iVar10 = iVar2 + 0x18;
+  if (((param_3 & 0x20) != 0) && (*(int *)(iVar2 + 0x2d95) != 0)) {
+    (*DAT_0065e3e4)(L"ResetItem:");
+    pcVar11 = (char *)(iVar2 + 0x2d96);
+    iStack_c = 2;
+    do {
+      uVar7 = (uint)(byte)pcVar11[-1];
+      cVar1 = *pcVar11;
+      if ((uVar7 != 0) || (cVar1 != '\0')) {
+        (*DAT_0065e3e4)(L"Cfg[%d]=%02x",uVar7,cVar1);
+        *(char *)(unaff_EBX + uVar7) = cVar1;
+      }
+      pcVar11 = pcVar11 + 2;
+      iStack_c = iStack_c + -1;
+    } while (iStack_c != 0);
+  }
+  if ((param_3 & 2) != 0) {
+    *(bool *)(unaff_EBX + 9) = *(byte *)(iVar2 + 0x2ebc) == bVar3;
+    *(undefined1 *)(unaff_EBX + 10) = *(undefined1 *)(iVar2 + (uint)bVar3 * 0x28 + 0x2fd6);
+    pbVar12 = (byte *)(unaff_EBX + 0x3b);
+    *(char *)(unaff_EBX + 0xb) = *(char *)(iVar2 + 0x2f8e) + *(char *)(param_2 + 0x2440);
+    *(undefined1 *)(unaff_EBX + 0x39) = 0xff;
+    *(undefined1 *)(unaff_EBX + 0x38) = 0xff;
+    pbVar8 = (byte *)(param_2 + 0x2f88);
+    param_3 = 0x13;
+    do {
+      cVar1 = *(char *)(*pbVar8 + 0x2df0 + iVar10);
+      if (pbVar8[2] == 0) {
+        bVar3 = 0;
+      }
+      else {
+        bVar3 = *(byte *)(iVar2 + 0x2fa1);
+      }
+      pbVar12[-1] = *(byte *)(pbVar8[1] + 0x2e10 + iVar10);
+      *pbVar12 = bVar3 & 0xf | cVar1 << 4;
+      pbVar12 = pbVar12 + 2;
+      pbVar8 = pbVar8 + 0x24;
+      param_3 = param_3 + -1;
+    } while (param_3 != 0);
+  }
+  if (*(int *)(iVar2 + 0x2d40) != 0) {
+    *(undefined1 *)(unaff_EBX + 3) = *(undefined1 *)(param_2 + 0x3340);
+  }
+  if (*(int *)(param_2 + 0x3334) == 0) {
+    uVar5 = (undefined1)*(undefined4 *)(param_2 + 0x3338);
+  }
+  else {
+    uVar5 = 0;
+  }
+  *(undefined1 *)(unaff_EBX + 0x16) = uVar5;
+  if (*(char *)(iVar2 + 0x2d58) == '\x01') {
+    *(bool *)(unaff_EBX + 0x17) = *(char *)(param_2 + 0x3342) == '\0';
+  }
+  if (*(short *)(param_2 + 0x333c) == 0) {
+    uVar5 = *(undefined1 *)(*(ushort *)(param_2 + 0x333e) + 0x2dd4 + iVar10);
+  }
+  else {
+    uVar5 = 0;
+  }
+  *(undefined1 *)(unaff_EBX + 0x18) = uVar5;
+  if (*(int *)(iVar2 + 0x2d9c) != 0) {
+    uVar5 = 0;
+    iVar6 = 0;
+    do {
+      uVar7 = (uint)*(byte *)(iVar2 + 0x2da0 + iVar6);
+      if (uVar7 != 0) {
+        iVar4 = uVar7 * 0x10;
+        if (*(int *)(iVar4 + 0x38 + param_2) != *(int *)(iVar4 + iVar10)) {
+          uVar5 = *(undefined1 *)(iVar2 + 0x2d9c);
+          break;
+        }
+        if (((char)((uint)*(int *)(iVar4 + iVar10) >> 0x18) == '\x02') &&
+           (*(int *)(iVar4 + 0x3c + param_2) != *(int *)(iVar4 + 4 + iVar10))) {
+          uVar5 = *(undefined1 *)(iVar2 + 0x2d9c);
+          break;
+        }
+      }
+      iVar6 = iVar6 + 1;
+    } while (iVar6 < 4);
+    (*DAT_0065e3e4)(L"nWheelMode=%d",uVar5);
+    *(undefined1 *)(unaff_EBX + 0x1a) = uVar5;
+  }
+  if (*(char *)(iVar2 + 0x2d81) != '\0') {
+    uVar7 = (uint)*(byte *)(param_2 + 0x3344);
+    iVar10 = iVar2 + 0x3394 + uVar7 * 0x28;
+    iVar6 = param_2 + 0x243c + uVar7 * 0x24;
+    iVar4 = *(int *)(iVar6 + 0xf10);
+    uVar5 = 0;
+    if (*(int *)(*(int *)(param_1 + 0x10) + 0x18) == 0x1a) {
+      if (iVar4 != 0xff00) {
+        if (iVar4 == 0xff) {
+          uVar5 = 1;
+        }
+        else if (iVar4 == 0xff0000) {
+          uVar5 = 2;
+        }
+        else if (iVar4 == 0xffff) {
+          uVar5 = 3;
+        }
+        else if (iVar4 == 0xffff00) {
+          uVar5 = 4;
+        }
+        else if (iVar4 == 0xff00ff) {
+          uVar5 = 5;
+        }
+        else if (iVar4 == 0xffffff) {
+          uVar5 = 6;
+        }
+      }
+      if (*(char *)(iVar6 + 0xf0e) != '\0') {
+        uVar5 = 7;
+      }
+      *(undefined1 *)(unaff_EBX + 0x32) = uVar5;
+      puVar9 = (undefined1 *)(param_2 + 0x243c + (uVar7 * 9 + 0x3c3) * 4);
+      *(undefined1 *)(unaff_EBX + 0x33) = *(undefined1 *)(iVar6 + 0xf0d);
+      *(undefined1 *)(unaff_EBX + 0x34) = *puVar9;
+      *(undefined1 *)(unaff_EBX + 0x35) = *(undefined1 *)(iVar10 + 2);
+    }
+    else {
+      if (iVar4 == 0xff00) {
+        uVar5 = 1;
+      }
+      else if (iVar4 == 0xff) {
+        uVar5 = 0;
+      }
+      else if (iVar4 == 0xff0000) {
+        uVar5 = 2;
+      }
+      else if (iVar4 == 0xffff) {
+        uVar5 = 3;
+      }
+      else if (iVar4 == 0xffff00) {
+        uVar5 = 5;
+      }
+      else if (iVar4 == 0xff00ff) {
+        uVar5 = 4;
+      }
+      else if (iVar4 == 0xffffff) {
+        uVar5 = 6;
+      }
+      if (*(char *)(iVar6 + 0xf0e) != '\0') {
+        uVar5 = 7;
+      }
+      *(undefined1 *)(unaff_EBX + 0x12) = *(undefined1 *)(iVar10 + 2);
+      *(undefined1 *)(unaff_EBX + 0x13) = uVar5;
+      puVar9 = (undefined1 *)(param_2 + 0x243c + (uVar7 * 9 + 0x3c3) * 4);
+      *(undefined1 *)(unaff_EBX + 0x14) = *(undefined1 *)(iVar6 + 0xf0d);
+      *(undefined1 *)(unaff_EBX + 0x15) = *puVar9;
+    }
+    (*DAT_0065e3e4)(L"SideLED: mode=%d, nLight=%d, nSpeed=%d, nColor=%d",*(undefined1 *)(iVar10 + 2)
+                    ,*(undefined1 *)(iVar6 + 0xf0d),*puVar9,uVar5);
+  }
+  if ((*(int *)(param_1 + 0x20) != 0) && (uVar7 = *(uint *)(iVar2 + 0x2d64), uVar7 != 0)) {
+    *(char *)((uVar7 & 0xff) + unaff_EBX) = (char)(uVar7 >> 8);
+    (*DAT_0065e3e4)(L"Cfg[%d] = 0x%x",uVar7 & 0xff,(int)uVar7 >> 8 & 0xff);
+  }
+  if (*(char *)(iVar2 + 0x2f95) != '\0') {
+    *(undefined1 *)(unaff_EBX + 0x7e) = 0x5a;
+    *(undefined1 *)(unaff_EBX + 0x7f) = 0xa5;
+  }
+  return 1;
+}
+
+
+
+FUNCTION: FUN_0049bfe0 @ 0049bfe0
+
+int __fastcall FUN_0049bfe0(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = 0;
+  param_1 = param_1 + 0x20;
+  iVar2 = 0x18;
+  do {
+    if (*(char *)(param_1 + -0x1d) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    if (*(char *)(param_1 + -0xd) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    if (*(char *)(param_1 + 3) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    if (*(char *)(param_1 + 0x13) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    if (*(char *)(param_1 + 0x23) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    if (*(char *)(param_1 + 0x33) == '\x05') {
+      iVar1 = iVar1 + 1;
+    }
+    param_1 = param_1 + 0x60;
+    iVar2 = iVar2 + -1;
+  } while (iVar2 != 0);
+  return iVar1;
+}
+
+
+
+FUNCTION: FUN_0049c020 @ 0049c020
+
+/* WARNING: Function: __alloca_probe replaced with injection: alloca_probe */
+/* WARNING: Type propagation algorithm not settling */
+
+void __thiscall
+FUN_0049c020(int *param_1,int param_2,HWND param_3,UINT param_4,uint param_5,undefined4 param_6)
+
+{
+  byte bVar1;
+  byte bVar2;
+  code *pcVar3;
+  BOOL BVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  byte *pbVar8;
+  int iVar9;
+  undefined2 *puVar10;
+  undefined4 *puVar11;
+  int *piVar12;
+  uint uVar13;
+  int *piVar14;
+  uint uVar15;
+  UINT Msg;
+  WPARAM wParam;
+  undefined4 uVar16;
+  DWORD DVar17;
+  int local_3bb8;
+  byte *pbStack_3bb4;
+  byte *pbStack_3bb0;
+  int iStack_3bac;
+  HWND local_3ba8;
+  int *local_3ba4;
+  undefined2 *puStack_3ba0;
+  byte *pbStack_3b9c;
+  int iStack_3b98;
+  uint uStack_3b94;
+  DWORD local_3b90;
+  undefined4 uStack_3b8c;
+  uint uStack_3b88;
+  undefined1 uStack_3b84;
+  undefined1 auStack_3b83 [125];
+  char cStack_3b06;
+  char cStack_3b05;
+  undefined2 uStack_3b04;
+  undefined1 uStack_390a;
+  undefined1 uStack_3909;
+  undefined2 uStack_3904;
+  byte abStack_3901 [4349];
+  undefined2 uStack_2804;
+  ushort auStack_2802 [5119];
+  uint local_4;
+  
+  local_4 = DAT_00650674 ^ (uint)&local_3bb8;
+  local_3bb8 = param_2;
+  local_3ba8 = param_3;
+  local_3ba4 = param_1;
+  if (((param_2 == 0) || (*(int *)(param_2 + 4) == 0)) || (param_1[4] == 0)) goto LAB_0049cc13;
+  BVar4 = IsWindow(param_3);
+  if (BVar4 == 0) {
+    param_3 = (HWND)0x0;
+    local_3ba8 = (HWND)0x0;
+  }
+  iVar9 = *(int *)(param_1[4] + 0x24);
+  bVar1 = *(byte *)(iVar9 + 0x2f94);
+  param_1[0xa6] = (uint)bVar1;
+  param_1[0xa5] = (uint)bVar1;
+  DVar17 = DAT_00659b04;
+  pcVar3 = *(code **)(*param_1 + 0x90);
+  local_3b90 = DAT_00659b04;
+  param_1[0xa0] = (int)param_3;
+  (*pcVar3)();
+  uStack_3b8c = 0;
+  iStack_3b98 = DAT_00659b10;
+  if (param_1[0x8f] == 0) {
+    (*DAT_0065e3e4)(L"CDevG5KB::ApplySetting: hWnd=%x, nFlag=%x, nData=%x, nFw=%d, nMatrixLen=%d, bApplyNoDev=%d"
+                    ,param_3,param_5,param_6,*(undefined4 *)(param_1[4] + 0x18),param_1[0xa5],
+                    DAT_00659b10);
+  }
+  if (param_3 != (HWND)0x0) {
+    PostMessageW(param_3,param_4,0x14,0);
+  }
+  uVar15 = 1;
+  param_1[7] = 1;
+  Sleep(DVar17);
+  if (((param_5 & 0x20) == 0) || (param_1[8] = 1, *(char *)(iVar9 + 0x2d90) == '\0')) {
+LAB_0049c17e:
+    if ((param_5 & 1) != 0) {
+      abStack_3901[0x7fd] = 0;
+      _memset(abStack_3901 + 0x7fe,0,0x8ff);
+      uStack_2804._0_1_ = 0;
+      _memset(abStack_3901 + 0x10fe,0,0x27ff);
+      uStack_3b94 = *(uint *)(*(int *)(param_1[4] + 0x24) + 4);
+      iStack_3bac = 0;
+      if (0x2800 < uStack_3b94) {
+        MessageBoxW(local_3ba8,L"nMacroBufferSize > sizeof(bMacro)",L"",0);
+      }
+      iVar5 = FUN_0049b3d0(param_1,local_3bb8,abStack_3901 + 0x10fd,&iStack_3bac);
+      if ((iVar5 == 0) && ((*DAT_0065e3e4)(L"FillMatrix Err"), iStack_3b98 == 0)) goto LAB_0049cbc8;
+      (*DAT_0065e3e4)(L"Matrix (Save)-------------------------");
+      puStack_3ba0 = (undefined2 *)0x0;
+      pbStack_3bb0 = (byte *)0x4;
+      do {
+        if (((*(uint *)(iVar9 + 0x2d54) & uVar15) == 0) &&
+           ((*(uint *)(local_3bb8 + 0x30) & uVar15) != 0)) {
+          iVar5 = FUN_0049bfe0();
+          puStack_3ba0 = (undefined2 *)((int)puStack_3ba0 + iVar5);
+        }
+        puVar10 = puStack_3ba0;
+        uVar15 = uVar15 << 1 | (uint)((int)uVar15 < 0);
+        pbStack_3bb0 = pbStack_3bb0 + -1;
+      } while (pbStack_3bb0 != (byte *)0x0);
+      (*DAT_0065e3e4)(L"nKeyDirty=0x%x, nMacroNum=%d, nNeedWriteMacro=%d",
+                      *(undefined4 *)(local_3bb8 + 0x30),iStack_3bac,puStack_3ba0);
+      if (0 < (int)puVar10) {
+        iVar5 = 0;
+        pbStack_3bb4 = (byte *)(local_3bb8 + 0x38);
+        uVar15 = 1;
+        do {
+          if ((((*(uint *)(iVar9 + 0x2d54) & uVar15) == 0) && (iVar5 != *(int *)(local_3bb8 + 0x34))
+              ) && (iVar6 = FUN_0049bfe0(), 0 < iVar6)) {
+            *(uint *)(local_3bb8 + 0x30) = *(uint *)(local_3bb8 + 0x30) | uVar15;
+          }
+          pbStack_3bb4 = pbStack_3bb4 + 0x900;
+          iVar5 = iVar5 + 1;
+          uVar15 = uVar15 << 1 | (uint)((int)uVar15 < 0);
+        } while (iVar5 < 4);
+      }
+      FUN_0049b860(abStack_3901 + 0x7fd,*(undefined4 *)(iVar9 + 0x2d54),
+                   *(undefined4 *)(local_3bb8 + 0x30));
+      iVar5 = param_1[0xa5];
+      pbStack_3bb4 = abStack_3901 + 0x7fd;
+      iVar6 = 0;
+      do {
+        uVar15 = 1 << ((byte)iVar6 & 0x1f);
+        if (((*(uint *)(iVar9 + 0x2d54) & uVar15) == 0) &&
+           ((*(uint *)(local_3bb8 + 0x30) & uVar15) != 0)) {
+          iVar7 = (**(code **)(*param_1 + 0x5c))(iVar6,pbStack_3bb4,iVar5 * 4);
+          if ((iVar7 == 0) && ((*DAT_0065e3e4)(L"SetMatrix Err, layer=%d",iVar6), iStack_3b98 == 0))
+          goto LAB_0049cbc8;
+          iVar7 = (**(code **)(*param_1 + 0x94))();
+          if (iVar7 != 0) goto LAB_0049c4f5;
+          Sleep(0x32);
+        }
+        uVar15 = uStack_3b94;
+        pbStack_3bb4 = pbStack_3bb4 + iVar5 * 4;
+        iVar6 = iVar6 + 1;
+      } while (iVar6 < 4);
+      *(undefined4 *)(local_3bb8 + 0x30) = 0;
+      if ((0 < iStack_3bac) && (0 < (int)puStack_3ba0)) {
+        if (DAT_0065e3e0 != 0) {
+          (*DAT_0065e3e4)(L"Macro data: (total size=%d)",uStack_3b94);
+          FUN_00407cd0(abStack_3901 + 0x10fd,uVar15,0x20,0);
+          pbStack_3bb4 = (byte *)0x0;
+          if (0 < iStack_3bac) {
+            do {
+              uStack_3904 = 0;
+              uVar13 = (uint)*(ushort *)(abStack_3901 + (int)pbStack_3bb4 * 4 + 0x10ff);
+              uVar15 = (uint)*(ushort *)(abStack_3901 + (int)pbStack_3bb4 * 4 + 0x10fd);
+              FUN_00407ff0(L"Macro[%d]: addr=0x%x(%d), size=0x%x(%d include name size), name=",
+                           pbStack_3bb4,uVar15,uVar15,uVar13,uVar13);
+              pbVar8 = (byte *)(uint)abStack_3901[uVar15 + 0x10fd];
+              pbStack_3b9c = abStack_3901 + uVar15 + 0x10fe;
+              pbStack_3bb0 = pbVar8;
+              FUN_00408040(pbStack_3b9c);
+              FUN_00407ff0(L", data=\n");
+              FUN_004080e0(pbVar8 + (int)pbStack_3b9c,(uVar13 - (int)pbVar8) + -1);
+              (*DAT_0065e3e4)(&uStack_3904);
+              pbStack_3bb4 = pbStack_3bb4 + 1;
+            } while ((int)pbStack_3bb4 < iStack_3bac);
+          }
+        }
+        Sleep(local_3b90);
+        piVar12 = local_3ba4;
+        iVar5 = (**(code **)(*local_3ba4 + 100))(abStack_3901 + 0x10fd,uStack_3b94);
+        if ((iVar5 == 0) && (iStack_3b98 == 0)) goto LAB_0049cbc8;
+        iVar5 = (**(code **)(*piVar12 + 0x94))();
+        if (iVar5 != 0) {
+LAB_0049c4f5:
+          wParam = 0;
+          Msg = 0x42d;
+          goto LAB_0049cbba;
+        }
+        Sleep(0x32);
+        param_1 = local_3ba4;
+      }
+    }
+    uStack_3b88 = (uint)((uint)*(byte *)(iVar9 + 0x2ebc) == *(uint *)(local_3bb8 + 0x243c));
+    if ((((param_5 & 0x10) != 0) && (uStack_3b88 != 0)) || ((param_5 & 0x20) != 0)) {
+      pbStack_3bb0 = (byte *)(uint)*(byte *)(iVar9 + 0x2f9d);
+      bVar1 = *(byte *)(iVar9 + 0x2f9b);
+      bVar2 = *(byte *)(iVar9 + 0x2f9c);
+      uStack_3904 = uStack_3904 & 0xff00;
+      _memset((void *)((int)&uStack_3904 + 1),0,0x761);
+      (*DAT_0065e3e4)(L"bDirtyFlag = 0x%x",*(undefined4 *)(local_3bb8 + 0x2444));
+      iStack_3bac = 0;
+      if (*(char *)(iVar9 + 0x2f8c) != '\0') {
+        puStack_3ba0 = &uStack_3904;
+        pbStack_3bb0 = (byte *)(&uStack_3904 + (int)pbStack_3bb0 * 0x3f);
+        pbStack_3bb4 = (byte *)(&uStack_3904 + (uint)bVar1 * 0x3f);
+        pbStack_3b9c = (byte *)(&uStack_3904 + (uint)bVar2 * 0x3f);
+        uStack_3b94 = 0x912;
+        do {
+          piVar12 = local_3ba4;
+          if ((*(uint *)(local_3bb8 + 0x2444) & 1 << ((byte)iStack_3bac & 0x1f)) != 0) {
+            iVar5 = 0;
+            piVar14 = (int *)(iVar9 + 0x18);
+            if (0 < *(int *)(iVar9 + 0x2d28)) {
+              do {
+                if (*piVar14 != 0) {
+                  uVar16 = *(undefined4 *)(local_3bb8 + (iVar5 + uStack_3b94) * 4);
+                  uVar15 = (uint)*(byte *)((int)piVar14 + 0xd);
+                  if ((int)uVar15 < local_3ba4[0xa6]) {
+                    pbStack_3bb4[uVar15] = (byte)uVar16;
+                    pbStack_3b9c[uVar15] = (byte)((uint)uVar16 >> 8);
+                    pbStack_3bb0[uVar15] = (byte)((uint)uVar16 >> 0x10);
+                  }
+                }
+                iVar5 = iVar5 + 1;
+                piVar14 = piVar14 + 4;
+              } while (iVar5 < *(int *)(iVar9 + 0x2d28));
+            }
+            puVar10 = puStack_3ba0;
+            if (DAT_0065e3e0 != 0) {
+              (*DAT_0065e3e4)(L"ColorGroup[%d]: ",iStack_3bac);
+              puVar10 = puStack_3ba0;
+              FUN_00407cd0(puStack_3ba0,0x40,0,0);
+              FUN_00407cd0(puVar10 + 0x3f,0x40,0,0);
+              FUN_00407cd0(puVar10 + 0x7e,0x40,0,0);
+            }
+            Sleep(local_3b90);
+            iVar5 = (**(code **)(*piVar12 + 0x74))(iStack_3bac,puVar10,0x17a);
+            if ((iVar5 == 0) && (piVar12 = local_3ba4, iStack_3b98 == 0)) goto LAB_0049cbc8;
+            iVar5 = (**(code **)(*piVar12 + 0x94))();
+            if (iVar5 != 0) goto LAB_0049c9ab;
+          }
+          uStack_3b94 = uStack_3b94 + 0x90;
+          pbStack_3bb4 = pbStack_3bb4 + 0x17a;
+          pbStack_3bb0 = pbStack_3bb0 + 0x17a;
+          puStack_3ba0 = puStack_3ba0 + 0xbd;
+          pbStack_3b9c = pbStack_3b9c + 0x17a;
+          iStack_3bac = iStack_3bac + 1;
+          param_1 = local_3ba4;
+        } while (iStack_3bac < (int)(uint)*(byte *)(iVar9 + 0x2f8c));
+      }
+      *(undefined4 *)(local_3bb8 + 0x2444) = 0;
+    }
+    if ((param_5 & 0x102) == 0) {
+LAB_0049cbc0:
+      uStack_3b8c = 1;
+    }
+    else {
+      if ((uStack_3b88 == 0) && ((param_5 & 0x40) != 0)) {
+        uStack_3904 = uStack_3904 & 0xff00;
+        _memset((void *)((int)&uStack_3904 + 1),0,0x3ff);
+        pbStack_3bb0 = (byte *)(iVar9 + 0x2fd6);
+        pbStack_3b9c = (byte *)0x0;
+        puVar11 = (undefined4 *)(local_3bb8 + 0x2f90);
+        do {
+          if ((*(uint *)(iVar9 + 0x2d44) & 1 << ((byte)pbStack_3b9c & 0x1f)) == 0) {
+            uVar16 = puVar11[-1];
+            iVar5 = (uint)*pbStack_3bb0 * 0x15 + -0x3904;
+            *(char *)((int)&uStack_3904 + (uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x3904) =
+                 (char)uVar16;
+            *(char *)((int)&uStack_3904 + (uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x3904) =
+                 (char)((uint)uVar16 >> 8);
+            *(char *)((int)&uStack_3904 + (uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x3904) =
+                 (char)((uint)uVar16 >> 0x10);
+            uVar16 = *puVar11;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x3904] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x3904] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x3904] =
+                 (byte)((uint)uVar16 >> 0x10);
+            uVar16 = puVar11[1];
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x3907] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x3907] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x3907] =
+                 (byte)((uint)uVar16 >> 0x10);
+            uVar16 = puVar11[2];
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x390a] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x390a] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x390a] =
+                 (byte)((uint)uVar16 >> 0x10);
+            uVar16 = puVar11[3];
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x390d] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x390d] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x390d] =
+                 (byte)((uint)uVar16 >> 0x10);
+            uVar16 = puVar11[4];
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x3910] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x3910] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x3910] =
+                 (byte)((uint)uVar16 >> 0x10);
+            uVar16 = puVar11[5];
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f98) + iVar5 + 0x3913] = (byte)uVar16;
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f99) + iVar5 + 0x3913] =
+                 (byte)((uint)uVar16 >> 8);
+            abStack_3901[(uint)*(byte *)(iVar9 + 0x2f9a) + iVar5 + 0x3913] =
+                 (byte)((uint)uVar16 >> 0x10);
+          }
+          pbStack_3bb0 = pbStack_3bb0 + 0x28;
+          pbStack_3b9c = pbStack_3b9c + 1;
+          puVar11 = puVar11 + 9;
+        } while ((int)pbStack_3b9c < 0x13);
+        Sleep(0x78);
+        FUN_00407e70(&uStack_3904,0x1a4,0x15,3);
+        if (*(char *)(iVar9 + 0x2f95) == '\0') {
+          uVar16 = 0x1a4;
+          puVar10 = &uStack_3904;
+        }
+        else {
+          uStack_3b04._0_1_ = 0;
+          _memset((undefined1 *)((int)&uStack_3b04 + 1),0,0x1ff);
+          _memcpy(&uStack_3b04,&uStack_3904,0x1a4);
+          uStack_390a = 0x5a;
+          uStack_3909 = 0xa5;
+          uVar16 = 0x200;
+          puVar10 = &uStack_3b04;
+        }
+        iVar5 = (**(code **)(*param_1 + 0x7c))(puVar10,uVar16);
+        iVar6 = (**(code **)(*param_1 + 0x94))();
+        if (iVar6 != 0) {
+          wParam = 0;
+          Msg = 0x42d;
+          goto LAB_0049cbba;
+        }
+        if ((iVar5 == 0) && ((*DAT_0065e3e4)(L"SetLedRgbTab error"), iStack_3b98 == 0))
+        goto LAB_0049cbc8;
+      }
+      Sleep(local_3b90);
+      uStack_3b84 = 0;
+      _memset(auStack_3b83,0,0x7f);
+      iVar5 = 0;
+      if (iStack_3b98 == 0) {
+        while( true ) {
+          _memset(&uStack_3b84,0,0x80);
+          iVar6 = (**(code **)(*param_1 + 0x70))(&uStack_3b84,0x80);
+          if (iVar6 == 0) break;
+          iVar6 = (**(code **)(*param_1 + 0x94))();
+          if (iVar6 != 0) goto LAB_0049c9ab;
+          if (DAT_0065e3e0 != 0) {
+            FUN_00407cd0(&uStack_3b84,0x80,10,L"Cfg(Load): ");
+          }
+          if ((cStack_3b06 == 'Z') && (cStack_3b05 == -0x5b)) goto LAB_0049cb00;
+          iVar5 = iVar5 + 1;
+          if (4 < iVar5) {
+            (*DAT_0065e3e4)(L"!!!Failed, Get wrong led profile data.");
+            goto LAB_0049cbc8;
+          }
+          (*DAT_0065e3e4)(L"!!!Get wrong led profile data, retry now.");
+          Sleep(100);
+        }
+        (*DAT_0065e3e4)(L"GetLED failed");
+      }
+      else {
+LAB_0049cb00:
+        if (*(char *)(iVar9 + 0x2d8f) == '\x01') {
+          FUN_0049b910(local_3bb8,param_5);
+        }
+        else {
+          FUN_0049bbf0(param_1,local_3bb8,param_5);
+        }
+        Sleep((-(uint)((param_5 & 0x40) != 0) & 0x28) + 0x3c);
+        if (DAT_0065e3e0 != 0) {
+          FUN_00407cd0(&uStack_3b84,0x80,10,L"Cfg(Save): ");
+        }
+        iVar9 = (**(code **)(*param_1 + 0x6c))(&uStack_3b84,0x80);
+        if ((iVar9 != 0) || (iStack_3b98 != 0)) {
+          iVar9 = (**(code **)(*param_1 + 0x94))();
+          if (iVar9 == 0) {
+            if (local_3ba8 == (HWND)0x0) goto LAB_0049cbc0;
+            wParam = 0x28;
+            Msg = param_4;
+          }
+          else {
+            wParam = 0;
+            Msg = 0x42d;
+          }
+LAB_0049cbba:
+          PostMessageW(local_3ba8,Msg,wParam,0);
+          goto LAB_0049cbc0;
+        }
+      }
+    }
+  }
+  else {
+    (*DAT_0065e3e4)(L"Reset using cmd");
+    iVar5 = (**(code **)(*param_1 + 0x34))(0);
+    if ((iVar5 != 0) || (iStack_3b98 != 0)) {
+      param_5 = 0;
+      goto LAB_0049c17e;
+    }
+  }
+LAB_0049cbc8:
+  piVar12 = local_3ba4;
+  local_3ba4[7] = 0;
+  local_3ba4[8] = 0;
+  if (local_3ba8 == (HWND)0x0) {
+    DVar17 = 0x1e;
+  }
+  else {
+    PostMessageW(local_3ba8,param_4,100,0);
+    DVar17 = 500;
+  }
+  Sleep(DVar17);
+  (**(code **)(*piVar12 + 0x90))();
+LAB_0049cc13:
+  __security_check_cookie(local_4 ^ (uint)&local_3bb8);
+  return;
+LAB_0049c9ab:
+  wParam = 0;
+  Msg = 0x42d;
+  goto LAB_0049cbba;
+}
+
+
+

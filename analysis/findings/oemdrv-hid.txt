@@ -1,0 +1,28 @@
+### HID APIs ###
+DevG5MS_ServiceThread ReadFile Err=%d
+HidD_FreePreparsedData
+HidD_GetAttributes
+HidD_GetFeature
+HidD_GetHidGuid
+HidD_GetPreparsedData
+HidD_SetFeature
+HidP_GetCaps
+HidP_GetSpecificButtonCaps
+HidP_GetSpecificValueCaps
+Load dse: ReadFile err=%d
+load gsetting: ReadFile err=%d
+Load pro: ReadFile err=%d
+load register: ReadFile err=%d
+ReadFile
+save gsetting: WriteFile err=%d
+Save pro: WriteFile err=%d
+save register: WriteFile err=%d
+ServiceThread_Combo ReadFile Err=%d
+ServiceThread ReadFile Err=%d
+SetupDiGetClassDevsW
+WriteFile
+
+### VID/PID hints ###
+
+### Report IDs mentioned ###
+0#0<0X0a0g0p0u0
