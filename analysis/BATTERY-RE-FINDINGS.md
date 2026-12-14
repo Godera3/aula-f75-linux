@@ -11,10 +11,15 @@ are labelled per section.
   `06 87 02 00 01 00 02 00` (520-byte Feature report 0x06, SET then GET) →
   response `06 87 02 00 01 00 02 00 64 11` → **level = resp[8] = 0x64 = 100 %**,
   status byte = resp[9] = 0x11.
-- **2.4G dongle (`3554:fa09`): the OEM code has an explicit dongle path for the
-  same query — Feature report ID 0x09 instead of 0x06** (inferred, §3). Live
-  verification is pending: the dongle was not plugged in during this session.
-  Exact command to run when it is: `python3 analysis/battery_read.py wireless`.
+- **2.4G dongle (`3554:fa09`): the feature-report path does NOT exist on the
+  dongle — verified live (§4). The OEM's rid rule picks 0x09 for the dongle, but
+  the dongle's interface-1 descriptor declares only feature report **0x06
+  (8 bytes)**, so rid 0x09 returns EPIPE. Battery over 2.4G arrives as an
+  **unsolicited input report `13 0a .. 05 <level> ..`** (event 5 = power,
+  level at byte 6, `0xff` = charging) on interrupt IN ep 0x82 — parsed by
+  OemDrv.exe `OnDeviceBehavior` `FUN_0045b880`. The dongle's feature 0x06
+  caches the last level at byte[3] (`06 87 02 64 64 64 59 35`, 0x64 = 100 %).
+  Command: `python3 analysis/battery_read.py wireless [listen_seconds]`.
 
 ## 1. Where the logic lives in the OEM binary (static, observed in Ghidra dump)
 
@@ -122,25 +127,79 @@ Observed transport quirks (all live):
   report 0x05 during probing) made the device re-enumerate (USB reset). It
   recovered by itself with `usbhid` rebound, but do not probe wrong lengths.
 
-## 4. Wireless (dongle) answer
+## 4. Wireless (dongle 3554:fa09) — live verified 2026-12-14
 
-**Inferred (static):** yes, the dongle supports the battery query —
-`CDevG5KB::ReadPower` selects report **0x09** when the opened interface is the
-dongle one (caps field 0x1a), with the identical 520-byte `87 02 00 01 00 02 00`
-payload and the same resp[8]/resp[9] layout. `KB.ini` lists the dongle VID/PID
-for this model and `FindHIDDevice` has a wireless match (usage page 0xff02,
-report 0x13, feature report 0x208).
+Dongle present as `Bus 001 Device 008: ID 3554:fa09 Compx 2.4G Wireless Receiver`
+(`/sys/bus/usb/devices/1-5`). Two interfaces, neither usbhid-bound at probe time:
 
-**Not yet observed live** — the dongle (`3554:fa09`) was not connected during
-this session. When it is plugged in:
+- iface 0: boot-keyboard-like, ep 0x81 IN 8 B, 77-byte descriptor (no report IDs)
+- iface 1: vendor, ep 0x82 IN 25 B, 218-byte descriptor (dumped live via
+  `ctrl_transfer(0x81, 0x06, 0x2200, iface, 255)`):
 
 ```
-cd /home/gabriel/github-repos/aula-f75-linux && python3 analysis/battery_read.py wireless
-# expected request:  09 87 02 00 01 00 02 00 ... (520 B, wValue=(0x03<<8)|0x09)
-# expected response: 09 87 02 00 01 00 02 00 <level> <status>   (level at [8])
-# also: cat /sys/class/hidraw/hidraw*/device/report_descriptor for the 3554:fa09
-#       interface to confirm a 0x09 feature report of 0x208 bytes exists
+06 02 ff 09 02 a1 01 85 13 ... 81 00 09 02 91 00 c0   <- input 0x13 (19 B) + output 0x13 (19 B)
+05 0c 09 01 a1 01 85 05 ...                            <- consumer input 0x05 (2 B)
+05 01 09 80 a1 01 85 03 ...                            <- 1-byte input 0x03
+05 01 09 06 a1 01 85 04 ... 81 02 ...                 <- keyboard input 0x04 (0xa0 bits)
+05 01 09 02 ... 85 07 ... 81 06 ...                   <- mouse input 0x07 (6 B)
+06 04 ff 09 02 a1 01 85 06 09 02 15 00 26 ff 00 75 08 95 07 b1 02 c0
+                                                    <- FEATURE 0x06, 7 data bytes (8 B total) — the ONLY feature report
 ```
+
+**Observed live (all commands are libusb control transfers on iface 1,
+wIndex=1, run 2026-12-14, dongle at bus 1 addr 8):**
+
+| probe | result |
+|---|---|
+| GET feature rid 0x09 (OEM dongle rid), any length | **EPIPE (errno 32)** on iface 0 and 1 — report does not exist |
+| GET feature rid 0x06, wLength 8/16/20/25/64/520 | `06 87 02 64 64 64 59 35` (+ `f3` beyond byte 8) — stable over 240 s |
+| SET feature 0x06, 8 B, cmd sweep 0x00–0x12 | all OK; GET then echoes the cmd at byte[1]: `06 <cmd> 02 64 64 64 59 35` |
+| SET feature 0x06, 520 B (OEM length) | **Errno 110 timeout** — wrong length for this 8 B report (do not retry) |
+| GET feature rid 0x03 / 0x05 | `03 00` / `05 00 00` OK |
+| GET feature rids 0x01,0x02,0x04,0x07,0x08,0x0a–0x0c | EPIPE |
+| idle IN 0x82 | sparse status frames `13 0a 01 00 04 02 01 00...00 25` (checksum = sum of bytes 0..18 & 0xff; 0x13+0x0a+01+00+04+02+01 = 0x25 ✓) and once `... 04 02 00 ... 24` |
+| output report 0x13 (SET_REPORT wValue=0x0213, 20 B, e.g. `13 0a 01 00 04 05 00 ...` / light-effect `13 09 25 ...`) | ACKed (20 B), no IN response while the keyboard is asleep |
+| 150 s capture on ep 0x81+0x82 while keys were pressed on the F75 | **zero frames** — the keyboard was not communicating with this dongle at that time |
+
+Interpretation of feature 0x06: byte[1] = echo of the last SET command,
+byte[2] = 0x02 constant, bytes[3..7] = `64 64 64 59 35` constant across all
+commands and over minutes — byte[3] = 0x64 = 100 % matches the keyboard's
+full charge seen wired, so this is the dongle's **cached last battery level**,
+but it is not refreshed while no keyboard answers, so treat it as "last known".
+
+**Where the live wireless battery actually comes from (inferred, static):**
+`OemDrv.exe` reads 20-byte input reports on the dongle interface
+(`ServiceThread_Combo` `FUN_00497750` → parser `FUN_00497630`,
+decompiled-all.txt line ~101850): frames with byte[1] == 0x0a are status
+events posted as message 0x7eb with wParam = byte[5] | byte[6]<<8. The handler
+`OnDeviceBehavior` `FUN_0045b880` @ 0x45b880 (line ~61001) decodes:
+
+- event **2** → online flag = byte[6] (observed live: `13 0a 01 00 04 02 01 ...`)
+- event **5** → `nPower = byte[6]`, `bCharging = (byte[6] == 0xff)`, then
+  `FUN_0045bba0` logs `SetBattery: nPower=%x, bCharging=%d` and repaints the
+  tray icon. So the battery frame is **`13 0a <slot> .. 05 <level> .. <cksum>`**.
+
+No event-05 frame appears in any pcap (all wireless pcaps contain only
+`13 0a 01 00 04 07 ..` status + `13 04/44 0a ..` key data + `13 09 25 ..`
+light-effect frames — because `KB.ini` has `ShowPower=0`), and none was seen
+live because the keyboard was asleep/unpaired during the captures. Capturing
+one needs the F75 awake on 2.4G — see the verification card in §8.
+
+Command and output (2026-12-14, keyboard asleep, dongle live):
+
+```
+$ python3 analysis/battery_read.py wireless 8
+device: wireless 3554:fa09
+GET feature 0x09 (OEM dongle rid): errno 32 EPIPE - the dongle declares no feature report 0x09
+feature 0x06 GET (8B): 06 87 02 64 64 64 59 35  (byte[3] = cached level)
+listening 8s on ep 0x82 for input report 0x13 event 0x05 ...
+  IN 0x82: 13 0a 01 00 04 02 01 00 00 00 00 00 00 00 00 00 00 00 00 25
+  battery = 100%  (source: feature 0x06 byte[3] (cached, keyboard may be asleep))
+exit=0
+```
+
+With the keyboard awake the same command should additionally print the live
+event-05 frame and prefer it over the cached value.
 
 ## 5. Scope items 2 and 3
 
@@ -169,11 +228,24 @@ root: `python3 analysis/battery_read.py [wired|wireless|auto]`.
 
 ## 7. Next probes
 
-1. Plug in the 2.4G dongle → `python3 analysis/battery_read.py wireless`;
-   compare level/status while discharging vs charging; dump the dongle
-   interface-1 report descriptor to confirm report 0x09 / 0x208.
-2. Decode status byte semantics: expect e.g. 0x10 = charging, 0x00/low values
-   = discharging at level < 100 (OEM rule: charging ⟺ high nibble set, low
-   nibble clear).
+1. Wake the F75 on 2.4G (power switch on, 2.4G mode, keypress produces
+   `13 44/13 04` frames on ep 0x82) → `python3 analysis/battery_read.py wireless 60`
+   → expect an `13 0a .. 05 <level> ..` frame; compare level with feature-0x06
+   byte[3] cache and with the wired read while discharging vs charging.
+2. Decode status byte semantics on wired: expect e.g. 0x10 = charging
+   (OEM rule: charging ⟺ high nibble set, low nibble clear); observed 0x11 at 100 %.
 3. Identify the 6-byte `0x82` AccessData payload (`00 10 00 00 00 00` wired).
-4. Optional: `CDev3632` cmd `0x4a` path for older AULA keyboards.
+4. Event 7 status frame (`13 0a 01 00 04 07 00 ..`, seen in sleep pcaps) —
+   unhandled by OnDeviceBehavior; probably sleep/offline notification.
+5. Optional: `CDev3632` cmd `0x4a` path for older AULA keyboards.
+
+## 8. Verification card (wireless live battery frame)
+
+- `WAIT FOR:` F75 awake and paired to the dongle — a keypress must produce
+  `13 44/13 04 ...` frames on ep 0x82 (currently it does not: keyboard asleep/off).
+- `DO:` `cd /home/gabriel/github-repos/aula-f75-linux && python3 analysis/battery_read.py wireless 60`
+- `PASS:` output contains `IN 0x82: 13 0a .. 05 <level> ..` and
+  `battery = <level>% (source: input report 0x13 event 0x05 (live))`, and the
+  level matches feature-0x06 byte[3].
+- `UNDO:` none — read-only (control transfers + interrupt reads only; the
+  PoC releases the interface and Session restores usbhid).
