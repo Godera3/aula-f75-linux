@@ -1,0 +1,16 @@
+# Template launcher - nothing is installed for you. To add it to your menu:
+#   sed "s|@GUI_DIR@|$PWD|g" aula-f75-control.desktop.in \
+#       > ~/.local/share/applications/aula-f75-control.desktop
+# (run from frontend/gui so $PWD is the folder that contains run.sh)
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AULA F75 Control Center
+GenericName=Keyboard Lighting
+Comment=RGB effects, colour, brightness, battery and sleep for the AULA F75
+Exec=@GUI_DIR@/run.sh
+Path=@GUI_DIR@
+Icon=@GUI_DIR@/aula_f75_gui/assets/icon.svg
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+Keywords=keyboard;rgb;aula;f75;lighting;battery;
