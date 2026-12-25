@@ -1,118 +1,116 @@
-# AULA F75 Control — Frontend
+# AULA F75 Control Center — GUI
 
-A PyQt6 GUI for the AULA F75 keyboard. The frontend uses the `aula_f75`
-package directly via `backend.py`, which provides a thin adapter between
-the GUI and the shared driver library.
+Single-window PyQt6 control center for the AULA F75 keyboard: live 75%
+keyboard preview, all 17 decoded lighting effects, colour, brightness,
+colourful mode, wireless sleep, connection badge and battery. Built directly
+on the repo's `aula_f75` library — no subprocesses, no CLI parsing.
 
-## Install
+More detail (control-by-control behaviour, live-data sources, known limits)
+lives in [`frontend/README.md`](../README.md). This file covers running the
+GUI.
 
-```bash
-cd keyboard/frontend/gui
-pip install -r requirements.txt      # PyQt6
-```
+## Requirements
 
-Requires Python 3.10+ (uses `X | None` type syntax) and a desktop session
-with `pkexec`/Polkit available — standard on Mint Cinnamon.
+- Python 3.10+ and PyQt6 — `pip install -r requirements.txt`
+- `pyusb` for any real hardware access (also in `requirements.txt`)
+- The udev rule `99-aula-f75.rules` installed (see below)
 
 ## Run
 
 ```bash
-python3 aula_f75.py      # from keyboard/frontend/gui
-# or, from keyboard/frontend/ (uses the local venv):
-./run.sh
+cd frontend/gui
+./run.sh                      # normal run
+./run.sh --demo wireless      # no hardware, fake 2.4G connection
 ```
 
-On first run with the keyboard plugged in, you'll see a **"Needs setup"**
-status and a banner with an **Install permission rule** button. Click it and
-authenticate once via the graphical prompt. The install runs
-`udevadm control --reload-rules && udevadm trigger`, so it takes effect
-immediately (a replug is not required). After that, the app needs no further
-authentication — see "Why no `sudo`" below.
+`run.sh` picks the interpreter from `$AULA_PYTHON`, then a `.venv` / `venv`
+next to it or in `../`, otherwise `python3`. Equivalent without the script:
 
-## Why no `sudo`
+```bash
+python3 -m aula_f75_gui       # from frontend/gui/
+```
 
-The backend's documented contract calls for `sudo python3 aula-f75.py ...`
-on every command. That doesn't work from a GUI: `subprocess.run(["sudo",
-...])` has no terminal attached, so it either hangs waiting for a password
-on stdin or fails immediately depending on the sudo timestamp cache and
-`askpass` configuration.
+The package inserts the repo root on `sys.path` itself, so it runs from a
+checkout without installing anything.
 
-Instead, this app ships a `udev` rule
-(`99-aula-f75.rules`) that grants your user's session direct read/write
-access to the keyboard's USB device nodes, for both connection modes
-(`258a:010c` wired, `3554:fa09` wireless). Once installed:
+## USB permission (udev rule)
 
-- The backend runs as your normal user — **no `sudo` required**.
-  `backend.py` imports and calls the `aula_f75` package directly.
-- The *only* privileged operation in the whole app is writing that one
-  rule file to `/etc/udev/rules.d/`, which happens once, via `pkexec` (a
-  proper graphical Polkit prompt, not a hung terminal sudo).
-- `USBPermissionChecker` checks actual device-node permissions at startup
-  and on a 4-second poll, so the UI can tell "not plugged in" apart from
-  "plugged in, but the rule isn't installed yet" — they show different
-  banners and the second one offers the install button; the first just
-  asks you to plug the keyboard in.
-
-If you'd rather install the rule manually instead of using the in-app
-button:
+The app runs unprivileged but needs write access to the keyboard's USB nodes
+(`258a:010c` wired, `3554:fa09` dongle). Install the rule once:
 
 ```bash
 sudo cp 99-aula-f75.rules /etc/udev/rules.d/
-sudo udevadm control --reload-rules
-sudo udevadm trigger
-# then unplug/replug the keyboard
+sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
-If `pkexec` isn't available on your system (`policykit-1` not installed),
-`apt install policykit-1` or use the manual steps above.
+A replug is not required. If the rule is missing, the keyboard is still
+detected and the badge turns amber (**NO USB ACCESS**) with a toast pointing
+back here. The GUI has no in-app install button — installing the rule is the
+only privileged step, and it is done by hand.
 
-## Architecture
+## Demo mode (no hardware)
 
-```
-frontend/
-├── run.sh             launcher (uses the local venv/)
-└── gui/
-    ├── aula_f75.py        entry point
-    ├── main_window.py     layout, all UI state transitions
-    ├── backend.py          owns every subprocess call + udev install + permission checks
-    ├── workers.py           QThread wrappers so subprocess calls never block the GUI
-    ├── widgets.py           EffectSwatch (live animated preview), ToggleSwitch
-    ├── effects.py            static table of the 16 effects (code, name, alias, anim style)
-    ├── theme.py               palette / stylesheet, single source for all colors
-    └── 99-aula-f75.rules       udev rule template, installed via the in-app button
+```bash
+./run.sh --demo wired --battery 78
+./run.sh --demo none                       # start disconnected
+QT_QPA_PLATFORM=offscreen python3 -m aula_f75_gui \
+    --screenshot out.png --state rainbow --demo wireless --battery 78
 ```
 
-All backend calls run on a `QThread` (see `workers.py`); `subprocess.run`
-blocks, and the GUI thread would freeze on every click without this. Each
-worker emits a `CommandResult` or an error string back to the main thread.
+| Flag | Effect |
+|---|---|
+| `--demo wired\|wireless\|none` | fake a connection, nothing is ever sent to hardware |
+| `--battery N`, `--charging` | demo battery level / charging state |
+| `--screenshot out.png` | render the window to PNG and exit (needs `QT_QPA_PLATFORM=offscreen` headless) |
+| `--state fixed-green\|rainbow\|colorful` | preset UI state (for screenshots) |
+| `--press 0x07,0xE1` | ripple these HID usages before the shot |
+| `--toast "text"` | show a toast in the screenshot |
 
-`main_window.py` keeps connection state in one place
-(`_apply_connection_state`) — that's the single function that decides
-what's enabled, what banner shows, and what the status pill says. A
-4-second poll timer re-checks device permissions in the background so
-plugging in or unplugging the keyboard updates the UI without restarting
-the app.
+`screenshots.sh` re-renders the four committed screenshots in `screenshots/`
+offscreen.
 
-### A bug worth knowing about (found during testing, since fixed)
+## Battery
 
-The connection state was originally initialized to `DISCONNECTED` and
-deduplicated against incoming poll results to avoid redundant UI updates.
-That broke the very first poll: if the real first result also happened to
-be `DISCONNECTED` (e.g. keyboard not plugged in yet), the dedup check saw
-"new state equals current state" and skipped the UI update entirely — the
-status pill stayed stuck on its initial "Checking…" placeholder forever.
-Fixed by using `None` as the "not yet known" sentinel instead of
-`DISCONNECTED`, so the first real result is always applied. Caught by
-actually running the app under `QT_QPA_PLATFORM=offscreen` and diffing two
-screenshots, not by reading the code.
+- **Wired**: feature report 0x06 — `SET [06 87 02 00 01 00 02 00]` (520 B),
+  then poll `GET` until the board answers; level is `resp[8]`, status
+  `resp[9]`. Polled every 5 minutes and on connect.
+- **Dongle**: the cached level in feature 0x06 `byte[3]`, read over hidraw
+  first (so usbhid stays bound and the knob keeps working) with a libusb
+  fallback. Polled every 2 minutes.
+- **Live**: unsolicited input reports `13 0a .. .. .. 05 <level>` on the
+  vendor interface update the header the moment the board reports
+  (`0xFF` = charging). Click the battery indicator to re-read it now.
 
-## Backend
+## Wireless-only settings
 
-The backend is the **real driver** from the shared `aula_f75` package. The
-frontend imports this package directly via `backend.py` (no subprocesses,
-no CLI string parsing). The GUI ships its own effect metadata and delegates
-all USB operations to the library. The only privileged operation is installing
-the udev rule (via `pkexec`).
+Colour, brightness and sleep go through the 2.4G dongle's parameter
+sequence; on a wired connection the preview still updates and a toast
+explains nothing was sent. Colourful mode works on both (the wired path
+patches the fixed-on fragment). Self Define (0x15) is wired-only and is
+locked while on the dongle.
+
+## Tests
+
+```bash
+cd frontend/gui && QT_QPA_PLATFORM=offscreen python3 -m pytest -q tests
+```
+
+No hardware or display needed.
+
+## Code layout (`aula_f75_gui/`)
+
+| File | Role |
+|---|---|
+| `app.py` | main window, state, debouncing, toasts, CLI flags |
+| `backend.py` | the only hardware module: library calls, battery reads, sysfs scan, hidraw reader |
+| `workers.py` | `DeviceWorker` (serial, coalescing job queue) and `MonitorWorker` (connection + live input), both `QThread` |
+| `keyboard_preview.py` | QPainter 75% board with bloom, legends, ripples |
+| `fx.py` | stateless per-key effect renderers |
+| `widgets.py` | hand-painted widget kit |
+| `theme.py` | colours, type and motion tokens |
+
+`_legacy/` holds the retired pre-`aula_f75_gui` implementation for reference
+only — see `_legacy/README.md`.
 
 ## License
 
