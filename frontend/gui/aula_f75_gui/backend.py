@@ -41,8 +41,9 @@ def _find_repo_root() -> Path | None:
 
 REPO_ROOT = _find_repo_root()
 if REPO_ROOT is not None and str(REPO_ROOT) not in sys.path:
-    # Front of the path: frontend/gui/ also contains a legacy *script* called
-    # aula_f75.py that would otherwise shadow the package.
+    # The GUI lives in frontend/gui/ but the library lives at the repo root;
+    # put the root on the path so `aula_f75` resolves however the app is
+    # launched (run.sh, -m, or a desktop file).
     sys.path.insert(0, str(REPO_ROOT))
 _stale = sys.modules.get("aula_f75")
 if _stale is not None and not hasattr(_stale, "__path__"):
@@ -94,7 +95,6 @@ else:  # last-resort fallback so the UI can still render
     EFFECTS = [EffectInfo(0x01, "Fixed On", "fixed-on", False)]
 
 EFFECT_BY_CODE = {e.code: e for e in EFFECTS}
-EFFECT_BY_ALIAS = {e.alias: e for e in EFFECTS}
 
 WIRED = ("258a", "010c")
 WIRELESS = ("3554", "fa09")
@@ -251,11 +251,15 @@ def _battery_wired(dev) -> Battery:
     # SET feature 0x06 (520 B): 06 87 02 00 01 00 02 00, then poll GET.
     buf = bytearray(520)
     buf[0:8] = bytes([0x06, READ_POWER, 0x02, 0x00, 0x01, 0x00, 0x02, 0x00])
-    dev.ctrl_transfer(0x21, 0x09, 0x0306, _device.VENDOR_IFACE, bytes(buf), 5000)
+    sent = dev.ctrl_transfer(0x21, 0x09, 0x0306, _device.VENDOR_IFACE, bytes(buf), 5000)
+    if sent != len(buf):
+        raise BackendError(f"short SET_REPORT: {sent}/{len(buf)}")
     r = b""
     for _ in range(20):
         time.sleep(0.05)
-        r = bytes(dev.ctrl_transfer(0xA1, 0x01, 0x0306, _device.VENDOR_IFACE, 520, 1000))
+        # 5000 ms, same as analysis/battery_read.py:get_feature — a 1000 ms
+        # timeout on a slow GET would abort the whole 20-poll with a USBError.
+        r = bytes(dev.ctrl_transfer(0xA1, 0x01, 0x0306, _device.VENDOR_IFACE, 520, 5000))
         if len(r) >= 10 and r[1] == READ_POWER and (r[8] or r[9]):
             break
     if len(r) < 10 or r[1] != READ_POWER:

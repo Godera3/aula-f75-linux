@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
 """
-cli.py
-======
+cli_main.py
+===========
 Thin command-line front end for the `aula_f75` package. All protocol logic
 lives in the package; this file only parses arguments and maps exceptions to
 exit codes.
 
-    python3 cli.py list
-    python3 cli.py rainbow
-    python3 cli.py fixed-on
-    python3 cli.py color ff0000
-    python3 cli.py brightness 5
-    python3 cli.py colorful on
-    python3 cli.py sleep on 40
+Installed entry point (pyproject `[project.scripts]`):
+
+    aula-f75 list
+    aula-f75 rainbow
+    aula-f75 color ff0000
+    aula-f75 brightness 5
+    aula-f75 colorful on
+    aula-f75 sleep on 40
+
+Without the installed script:
+
+    python3 -m aula_f75.cli_main <command> ...
 """
 from __future__ import annotations
 
@@ -46,10 +51,10 @@ def _cmd_list(_args) -> None:
         print(f"  0x{value:02x}  sleep-{name}")
     print("  or:  aula-f75 sleep on <minutes>")
     print()
-    print("Adjustments (wireless only):")
-    print("  aula-f75 color <hex>        set fixed-on colour, e.g. ff0000, 00ff00, 0000ff")
-    print("  aula-f75 brightness <0-9>   set brightness level (default 9, captured 5)")
-    print("  aula-f75 colorful on|off     toggle colourful mode")
+    print("Adjustments:")
+    print("  aula-f75 color <hex>        set fixed-on colour, e.g. ff0000, 00ff00, 0000ff (wireless only)")
+    print("  aula-f75 brightness <0-9>   set brightness level (default 9, captured 5) (wireless only)")
+    print("  aula-f75 colorful on|off    toggle colourful mode (wired and wireless)")
 
 
 def _cmd_sleep(args) -> None:
@@ -96,7 +101,7 @@ def _build_parser() -> argparse.ArgumentParser:
     sp.add_argument("level", type=int)
     sp.set_defaults(fn=lambda a: set_brightness(a.level))
 
-    sp = sub.add_parser("colorful", help="colourful mode on/off (wireless only)")
+    sp = sub.add_parser("colorful", help="colourful mode on/off (wired and wireless)")
     sp.add_argument("mode", choices=["on", "off"])
     sp.set_defaults(fn=lambda a: set_colorful(a.mode == "on"))
 

@@ -1151,9 +1151,11 @@ class SegmentedControl(QWidget):
 class Stepper(QWidget):
     valueChanged = pyqtSignal(int)
 
-    def __init__(self, minimum=1, maximum=255, value=10, suffix=" min", parent=None):
+    def __init__(self, minimum=1, maximum=255, value=10, suffix=" min",
+                 skip=frozenset(), parent=None):
         super().__init__(parent)
         self._min, self._max, self._value, self._suffix = minimum, maximum, value, suffix
+        self._skip = frozenset(skip)
         self.setFixedHeight(34)
         self.setMinimumWidth(120)
         self.setMouseTracking(True)
@@ -1182,8 +1184,31 @@ class Stepper(QWidget):
     def value(self):
         return self._value
 
-    def setValue(self, v, emit=False):
+    def _resolve(self, v: int) -> int:
+        """Clamp to range, then walk upward past any skipped value."""
         v = max(self._min, min(self._max, int(v)))
+        if v not in self._skip:
+            return v
+        for _ in range(self._max - self._min + 2):
+            v += 1
+            if v > self._max:
+                v = self._min
+            if v not in self._skip:
+                return v
+        return v
+
+    def _step(self, delta: int) -> None:
+        """Move `delta` positions, jumping over skipped values in the
+        direction of travel (stepping down from 4 must not bounce back up)."""
+        v = self._value + delta
+        guard = self._max - self._min + 2
+        while guard and v in self._skip:
+            v += delta
+            guard -= 1
+        self.setValue(max(self._min, min(self._max, v)), emit=True)
+
+    def setValue(self, v, emit=False):
+        v = self._resolve(v)
         if v != self._value:
             self._value = v
             self.update()
@@ -1212,13 +1237,13 @@ class Stepper(QWidget):
         z = self._zone(e.position().x())
         if z:
             self._pressed = z
-            self.setValue(self._value + z, emit=True)
+            self._step(z)
             self._repeat.start(380)
             self.update()
 
     def _on_repeat(self):
         self._repeat.setInterval(55)
-        self.setValue(self._value + self._pressed, emit=True)
+        self._step(self._pressed)
 
     def mouseReleaseEvent(self, e):
         self._pressed = 0
@@ -1226,14 +1251,14 @@ class Stepper(QWidget):
         self.update()
 
     def wheelEvent(self, e):
-        self.setValue(self._value + (1 if e.angleDelta().y() > 0 else -1), emit=True)
+        self._step(1 if e.angleDelta().y() > 0 else -1)
 
     def keyPressEvent(self, e):
         k = e.key()
         if k in (Qt.Key.Key_Up, Qt.Key.Key_Right, Qt.Key.Key_Plus):
-            self.setValue(self._value + 1, emit=True)
+            self._step(1)
         elif k in (Qt.Key.Key_Down, Qt.Key.Key_Left, Qt.Key.Key_Minus):
-            self.setValue(self._value - 1, emit=True)
+            self._step(-1)
         else:
             super().keyPressEvent(e)
 

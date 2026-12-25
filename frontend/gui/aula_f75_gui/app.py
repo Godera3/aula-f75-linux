@@ -390,7 +390,10 @@ class MainWindow(QWidget):
         lab.setStyleSheet(f"color:{theme.TEXT_DIM.name()}; background:transparent;")
         row.addWidget(lab)
         row.addStretch(1)
-        self.sleep_step = Stepper(1, 255, self.sleep_minutes, " min")
+        # Skip 3: the sleep protocol reserves 0x03 for "default timeout",
+        # so a custom value of 3 minutes would silently send the wrong code.
+        self.sleep_step = Stepper(1, 255, self.sleep_minutes, " min",
+                                  skip=frozenset({SLEEP_DEFAULT}))
         self.sleep_step.setFixedWidth(150)
         self.sleep_step.valueChanged.connect(self._on_sleep_minutes)
         row.addWidget(self.sleep_step)
@@ -412,6 +415,10 @@ class MainWindow(QWidget):
         self.strip.setOn(self.colorful, animate=False)
         self.sleep_seg.setCurrentIndex(self.sleep_mode, animate=False)
         self.sleep_step.setValue(self.sleep_minutes)
+        # A persisted value of 3 (the reserved 0x03 code) was just resolved
+        # upward by the stepper — adopt the resolved value so a later commit
+        # can never send 3.
+        self.sleep_minutes = self.sleep_step.value()
         self.sleep_step.setEnabled(self.sleep_mode == 2)
         self._sync_badge()
 
